@@ -59,9 +59,9 @@ jobs:
                   # A GitHub Pages deploy takes about 2 minutes, and a newer push
                   # cancels a deploy that hasn't finished. Without this wait, pushing
                   # every 2 minutes cancelled every deploy and the live site froze.
-                  # Wait (up to 6 minutes) for this push's deploy before going on.
+                  # Wait (up to 10 minutes) for this push's deploy before going on.
                   sleep 20
-                  for _ in $(seq 34); do
+                  for _ in $(seq 58); do
                     st=$(gh run list -R "$GITHUB_REPOSITORY" -w pages-build-deployment -L 1 --json status --jq '.[0].status' 2>/dev/null) || st=unknown
                     [ "$st" = completed ] && break
                     sleep 10

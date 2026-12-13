@@ -1,0 +1,51 @@
+# Watchdog for the live bracket. Every 15 minutes during the tournament it reads
+# the bracket.json that is actually live on GitHub Pages (what therotationvb.com
+# shows). If a match is live and that file is more than 20 minutes old, it opens
+# a GitHub issue, which GitHub emails to the repo owner. It closes the issue once
+# the live file is fresh again. It only reports; it never changes the bracket.
+name: Bracket watchdog
+
+on:
+  schedule:
+    - cron: "*/15 * 3-21 12 *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the live bracket is fresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          curl -fsS "https://therotationvb.github.io/therotation-stats/bracket.json?t=$(date +%s)" -o live.json \
+            || { echo '{"generatedUtc":"1970-01-01T00:00+00:00","games":[]}' > live.json; echo "Could not fetch the live file."; }
+          verdict=$(python3 - <<'EOF'
+          import json, time
+          from datetime import datetime
+          d = json.load(open("live.json"))
+          age = (time.time() - datetime.fromisoformat(d["generatedUtc"]).timestamp()) / 60
+          now = time.time()
+          live = any(g["state"] == "live" or (g["state"] == "pre" and g.get("epoch") and g["epoch"] < now - 900)
+                     for g in d.get("games", []) if len(g.get("teams") or []) == 2)
+          print(f"{'stale' if live and age > 20 else 'ok'} {age:.0f}")
+          EOF
+          )
+          set -- $verdict
+          echo "Live bracket is $2 minutes old: $1"
+          title="Live bracket scores are not updating"
+          open=$(gh issue list -R "$REPO" --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ "$1" = stale ] && [ -z "$open" ]; then
+            gh issue create -R "$REPO" --title "$title" --body "A match is live, but the bracket.json on GitHub Pages (what therotationvb.com/bracket shows) is $2 minutes old.
+
+          Check Actions: is \"Update bracket\" running, and are \"pages build and deployment\" runs succeeding? To restart: Actions -> Update bracket -> cancel the running one -> Run workflow.
+
+          This issue closes itself once the live scores are fresh again."
+          elif [ "$1" = ok ] && [ -n "$open" ]; then
+            gh issue close "$open" -R "$REPO" --comment "Live scores are fresh again ($2 minutes old)."
+          fi
