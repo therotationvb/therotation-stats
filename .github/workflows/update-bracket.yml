@@ -4,7 +4,8 @@
 #
 # GitHub starts scheduled jobs late or skips them for hours when it is busy, so
 # this doesn't rely on the schedule. One run stays on for the whole tournament:
-# it refreshes the bracket every 2 minutes while a match is live or starts within
+# it refreshes the bracket about every 2-3 minutes (each
+# push waits for its Pages deploy to finish) while a match is live or starts within
 # 90 minutes, and every 10 minutes otherwise. GitHub ends a run after 6 hours, so
 # shortly before that each run starts the next one itself. It stops once every
 # match is final. The schedule below is only a backup in case the chain breaks.
@@ -54,12 +55,27 @@ jobs:
               if [ -n "$(git status --porcelain -- bracket.json)" ]; then
                 git add bracket.json
                 git commit -q -m "Update bracket"
-                git push -q origin HEAD:main || echo "Push failed; will retry next pass."
+                if git push -q origin HEAD:main; then
+                  # A GitHub Pages deploy takes about 2 minutes, and a newer push
+                  # cancels a deploy that hasn't finished. Without this wait, pushing
+                  # every 2 minutes cancelled every deploy and the live site froze.
+                  # Wait (up to 6 minutes) for this push's deploy before going on.
+                  sleep 20
+                  for _ in $(seq 34); do
+                    st=$(gh run list -R "$GITHUB_REPOSITORY" -w pages-build-deployment -L 1 --json status --jq '.[0].status' 2>/dev/null) || st=unknown
+                    [ "$st" = completed ] && break
+                    sleep 10
+                  done
+                  echo "Pages deploy: ${st:-unknown}"
+                else
+                  echo "Push failed; will retry next pass."
+                fi
               fi
             else
               echo "Bracket build failed; will retry next pass."
             fi
-            # busy: a match is live or starts within 90 minutes -> check every 2 minutes
+            # busy: a match is live or starts within 90 minutes -> check again 1 minute
+            # after the last deploy finished (about every 3 minutes)
             # waiting: matches remain, none soon -> check every 10 minutes
             # done: every match is final -> stop
             mode=$(python - <<'EOF'
@@ -82,5 +98,5 @@ jobs:
                 && echo "Started the next run." || echo "Could not start the next run; the schedule will pick it up."
               exit 0
             fi
-            if [ "$mode" = busy ]; then sleep 120; else sleep 600; fi
+            if [ "$mode" = busy ]; then sleep 60; else sleep 600; fi
           done
