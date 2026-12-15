@@ -1,0 +1,2005 @@
+{
+ "season": "2027",
+ "note": "Entered by hand from LOVB's published schedule. Add each final under 'result' as {\"home_sets\":3,\"away_sets\":1,\"sets\":[[25,20],[22,25],[25,18],[25,21]]} (home score first). Do not fill this file by reading lovb.com automatically.",
+ "updated": "2026-12-15",
+ "matches": [
+  {
+   "id": "261216-neb-atx",
+   "start": "2026-12-17T01:00:00Z",
+   "home": "Austin",
+   "away": "Nebraska",
+   "event": "LOVB First Serve",
+   "venue": "Frost Bank Center",
+   "city": "San Antonio, TX",
+   "watch": {
+    "label": "ESPNU",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261218-la-htx",
+   "start": "2026-12-19T01:00:00Z",
+   "home": "Houston",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261219-sf-atl",
+   "start": "2026-12-20T00:00:00Z",
+   "home": "Atlanta",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261219-atx-sl",
+   "start": "2026-12-20T02:00:00Z",
+   "home": "Salt Lake",
+   "away": "Austin",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261221-neb-mad",
+   "start": "2026-12-22T01:00:00Z",
+   "home": "Madison",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261222-mia-min",
+   "start": "2026-12-23T01:00:00Z",
+   "home": "Minnesota",
+   "away": "Miami",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261223-sf-neb",
+   "start": "2026-12-24T01:00:00Z",
+   "home": "Nebraska",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261230-sl-min",
+   "start": "2026-12-30T23:00:00Z",
+   "home": "Minnesota",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "261230-atx-mad",
+   "start": "2026-12-31T01:00:00Z",
+   "home": "Madison",
+   "away": "Austin",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270101-atl-mad",
+   "start": "2027-01-02T01:00:00Z",
+   "home": "Madison",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270103-mia-htx",
+   "start": "2027-01-03T23:00:00Z",
+   "home": "Houston",
+   "away": "Miami",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270106-atx-mia",
+   "start": "2027-01-07T01:00:00Z",
+   "home": "Miami",
+   "away": "Austin",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270106-neb-la",
+   "start": "2027-01-07T03:00:00Z",
+   "home": "Los Angeles",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270107-sf-sl",
+   "start": "2027-01-08T02:00:00Z",
+   "home": "Salt Lake",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270108-min-atl",
+   "start": "2027-01-09T00:30:00Z",
+   "home": "Atlanta",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270109-la-mad",
+   "start": "2027-01-10T01:00:00Z",
+   "home": "Madison",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270109-htx-sl",
+   "start": "2027-01-10T02:00:00Z",
+   "home": "Salt Lake",
+   "away": "Houston",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270110-min-atx",
+   "start": "2027-01-10T23:00:00Z",
+   "home": "Austin",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270110-atl-sf",
+   "start": "2027-01-11T01:00:00Z",
+   "home": "San Francisco",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270112-neb-mia",
+   "start": "2027-01-13T00:00:00Z",
+   "home": "Miami",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270113-htx-min",
+   "start": "2027-01-14T01:00:00Z",
+   "home": "Minnesota",
+   "away": "Houston",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270114-mia-mad",
+   "start": "2027-01-15T01:00:00Z",
+   "home": "Madison",
+   "away": "Miami",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270114-sf-la",
+   "start": "2027-01-15T03:00:00Z",
+   "home": "Los Angeles",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270116-atx-atl",
+   "start": "2027-01-17T00:00:00Z",
+   "home": "Atlanta",
+   "away": "Austin",
+   "event": null,
+   "venue": "Georgia Tech McCamish Pavilion",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270117-mad-neb",
+   "start": "2027-01-17T21:00:00Z",
+   "home": "Nebraska",
+   "away": "Madison",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270117-sl-htx",
+   "start": "2027-01-17T23:00:00Z",
+   "home": "Houston",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270120-htx-atl",
+   "start": "2027-01-21T01:00:00Z",
+   "home": "Atlanta",
+   "away": "Houston",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270121-la-atx",
+   "start": "2027-01-22T01:00:00Z",
+   "home": "Austin",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270122-mia-min",
+   "start": "2027-01-23T01:00:00Z",
+   "home": "Minnesota",
+   "away": "Miami",
+   "event": null,
+   "venue": null,
+   "city": null,
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270122-mad-sf",
+   "start": "2027-01-23T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Madison",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270123-la-sl",
+   "start": "2027-01-23T22:00:00Z",
+   "home": "Salt Lake",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270123-atl-neb",
+   "start": "2027-01-24T01:00:00Z",
+   "home": "Nebraska",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "BigIron Events Center",
+   "city": "Grand Island, NE",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270124-min-mia",
+   "start": "2027-01-24T22:00:00Z",
+   "home": "Miami",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270127-sl-neb",
+   "start": "2027-01-28T01:00:00Z",
+   "home": "Nebraska",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270128-atx-sf",
+   "start": "2027-01-29T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Austin",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270129-mad-atl",
+   "start": "2027-01-30T00:30:00Z",
+   "home": "Atlanta",
+   "away": "Madison",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270130-mia-sl",
+   "start": "2027-01-30T22:00:00Z",
+   "home": "Salt Lake",
+   "away": "Miami",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270130-sf-htx",
+   "start": "2027-01-31T01:00:00Z",
+   "home": "Houston",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270130-min-la",
+   "start": "2027-01-31T03:00:00Z",
+   "home": "Los Angeles",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270131-neb-mad",
+   "start": "2027-01-31T23:00:00Z",
+   "home": "Madison",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270202-la-mia",
+   "start": "2027-02-03T00:00:00Z",
+   "home": "Miami",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270203-atl-atx",
+   "start": "2027-02-04T01:00:00Z",
+   "home": "Austin",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270204-min-htx",
+   "start": "2027-02-05T01:00:00Z",
+   "home": "Houston",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270204-sl-sf",
+   "start": "2027-02-05T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270205-atl-la",
+   "start": "2027-02-06T03:00:00Z",
+   "home": "Los Angeles",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270206-atx-htx",
+   "start": "2027-02-06T23:00:00Z",
+   "home": "Houston",
+   "away": "Austin",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270206-neb-min",
+   "start": "2027-02-07T01:00:00Z",
+   "home": "Minnesota",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270209-la-neb",
+   "start": "2027-02-10T00:30:00Z",
+   "home": "Nebraska",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270209-mia-sf",
+   "start": "2027-02-10T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Miami",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270210-mad-min",
+   "start": "2027-02-11T00:00:00Z",
+   "home": "Minnesota",
+   "away": "Madison",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270210-htx-sl",
+   "start": "2027-02-11T02:00:00Z",
+   "home": "Salt Lake",
+   "away": "Houston",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270213-all-star-match",
+   "start": "2027-02-13T23:00:00Z",
+   "home": "Eastern Conference",
+   "away": "Western Conference",
+   "event": "2027 LOVB All-Star Match",
+   "venue": "T-Mobile Center",
+   "city": "Kansas City, MO",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270216-neb-mia",
+   "start": "2027-02-17T00:00:00Z",
+   "home": "Miami",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270217-atl-htx",
+   "start": "2027-02-18T01:00:00Z",
+   "home": "Houston",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270218-sl-mad",
+   "start": "2027-02-19T01:00:00Z",
+   "home": "Madison",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270220-min-sl",
+   "start": "2027-02-21T02:00:00Z",
+   "home": "Salt Lake",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270221-mia-atl",
+   "start": "2027-02-21T22:00:00Z",
+   "home": "Atlanta",
+   "away": "Miami",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270221-sf-atx",
+   "start": "2027-02-21T23:00:00Z",
+   "home": "Austin",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270221-htx-la",
+   "start": "2027-02-22T01:00:00Z",
+   "home": "Los Angeles",
+   "away": "Houston",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270223-mad-mia",
+   "start": "2027-02-24T00:00:00Z",
+   "home": "Miami",
+   "away": "Madison",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270224-atx-min",
+   "start": "2027-02-25T01:00:00Z",
+   "home": "Minnesota",
+   "away": "Austin",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270225-sl-atl",
+   "start": "2027-02-26T00:30:00Z",
+   "home": "Atlanta",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270226-htx-neb",
+   "start": "2027-02-27T01:00:00Z",
+   "home": "Nebraska",
+   "away": "Houston",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270226-la-sf",
+   "start": "2027-02-27T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": null,
+   "city": null,
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270227-atl-min",
+   "start": "2027-02-28T01:00:00Z",
+   "home": "Minnesota",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270228-atx-neb",
+   "start": "2027-02-28T21:00:00Z",
+   "home": "Nebraska",
+   "away": "Austin",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270228-sf-mad",
+   "start": "2027-02-28T23:00:00Z",
+   "home": "Madison",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270303-htx-mia",
+   "start": "2027-03-04T01:00:00Z",
+   "home": "Miami",
+   "away": "Houston",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270303-la-sl",
+   "start": "2027-03-04T02:30:00Z",
+   "home": "Salt Lake",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270305-neb-atl",
+   "start": "2027-03-06T00:30:00Z",
+   "home": "Atlanta",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270305-min-sf",
+   "start": "2027-03-06T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270306-sl-mia",
+   "start": "2027-03-07T00:00:00Z",
+   "home": "Miami",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270306-mad-htx",
+   "start": "2027-03-07T01:00:00Z",
+   "home": "Houston",
+   "away": "Madison",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270307-atx-la",
+   "start": "2027-03-08T01:00:00Z",
+   "home": "Los Angeles",
+   "away": "Austin",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270310-la-min",
+   "start": "2027-03-11T01:00:00Z",
+   "home": "Minnesota",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270310-sl-sf",
+   "start": "2027-03-11T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270312-mad-atx",
+   "start": "2027-03-13T01:00:00Z",
+   "home": "Austin",
+   "away": "Madison",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270313-atl-mia",
+   "start": "2027-03-13T20:00:00Z",
+   "home": "Miami",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270313-sf-htx",
+   "start": "2027-03-13T23:00:00Z",
+   "home": "Houston",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270313-min-neb",
+   "start": "2027-03-14T01:00:00Z",
+   "home": "Nebraska",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "BigIron Events Center",
+   "city": "Grand Island, NE",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270314-mad-la",
+   "start": "2027-03-15T00:00:00Z",
+   "home": "Los Angeles",
+   "away": "Madison",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270317-atx-htx",
+   "start": "2027-03-18T00:00:00Z",
+   "home": "Houston",
+   "away": "Austin",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270318-atl-sl",
+   "start": "2027-03-19T01:00:00Z",
+   "home": "Salt Lake",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270319-neb-sf",
+   "start": "2027-03-20T02:00:00Z",
+   "home": "San Francisco",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270319-mia-la",
+   "start": "2027-03-20T02:00:00Z",
+   "home": "Los Angeles",
+   "away": "Miami",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270320-min-atl",
+   "start": "2027-03-20T23:00:00Z",
+   "home": "Atlanta",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Gateway Center Arena",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270320-mad-sl",
+   "start": "2027-03-21T01:00:00Z",
+   "home": "Salt Lake",
+   "away": "Madison",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270321-mia-atx",
+   "start": "2027-03-21T22:00:00Z",
+   "home": "Austin",
+   "away": "Miami",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270321-neb-htx",
+   "start": "2027-03-21T23:00:00Z",
+   "home": "Houston",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "Berry Center",
+   "city": "Houston, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270323-htx-mad",
+   "start": "2027-03-24T00:00:00Z",
+   "home": "Madison",
+   "away": "Houston",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270324-sl-atx",
+   "start": "2027-03-25T00:00:00Z",
+   "home": "Austin",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270324-la-sf",
+   "start": "2027-03-25T02:00:00Z",
+   "home": "San Francisco",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270327-la-atl",
+   "start": "2027-03-27T21:00:00Z",
+   "home": "Atlanta",
+   "away": "Los Angeles",
+   "event": null,
+   "venue": "Georgia Tech McCamish Pavilion",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270327-mia-neb",
+   "start": "2027-03-28T00:00:00Z",
+   "home": "Nebraska",
+   "away": "Miami",
+   "event": null,
+   "venue": "Devaney Center",
+   "city": "Lincoln, NE",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270328-min-mad",
+   "start": "2027-03-28T20:00:00Z",
+   "home": "Madison",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270328-sf-atx",
+   "start": "2027-03-28T22:00:00Z",
+   "home": "Austin",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270331-min-neb",
+   "start": "2027-04-01T00:00:00Z",
+   "home": "Nebraska",
+   "away": "Minnesota",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270331-sl-la",
+   "start": "2027-04-01T02:00:00Z",
+   "home": "Los Angeles",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270401-sf-mia",
+   "start": "2027-04-01T23:00:00Z",
+   "home": "Miami",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270401-mad-atl",
+   "start": "2027-04-01T23:30:00Z",
+   "home": "Atlanta",
+   "away": "Madison",
+   "event": null,
+   "venue": "Georgia Tech McCamish Pavilion",
+   "city": "Atlanta, GA",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270402-htx-atx",
+   "start": "2027-04-03T00:00:00Z",
+   "home": "Austin",
+   "away": "Houston",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270403-neb-sl",
+   "start": "2027-04-04T01:00:00Z",
+   "home": "Salt Lake",
+   "away": "Nebraska",
+   "event": null,
+   "venue": "SLCC Bruin Arena",
+   "city": "Salt Lake, UT",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270404-atl-mia",
+   "start": "2027-04-04T21:00:00Z",
+   "home": "Miami",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270407-atx-la",
+   "start": "2027-04-08T00:00:00Z",
+   "home": "Los Angeles",
+   "away": "Austin",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270407-htx-sf",
+   "start": "2027-04-08T02:00:00Z",
+   "home": "San Francisco",
+   "away": "Houston",
+   "event": null,
+   "venue": "Chase Center",
+   "city": "San Francisco, CA",
+   "watch": {
+    "label": "USA Network",
+    "url": null
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270408-atl-neb",
+   "start": "2027-04-08T23:30:00Z",
+   "home": "Nebraska",
+   "away": "Atlanta",
+   "event": null,
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270408-mad-min",
+   "start": "2027-04-09T00:00:00Z",
+   "home": "Minnesota",
+   "away": "Madison",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270409-htx-la",
+   "start": "2027-04-10T02:00:00Z",
+   "home": "Los Angeles",
+   "away": "Houston",
+   "event": null,
+   "venue": "Intuit Dome",
+   "city": "Inglewood, CA",
+   "watch": {
+    "label": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/home"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270410-sl-atx",
+   "start": "2027-04-10T22:00:00Z",
+   "home": "Austin",
+   "away": "Salt Lake",
+   "event": null,
+   "venue": "H-E-B Center at Cedar Park",
+   "city": "Austin, TX",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270410-mia-mad",
+   "start": "2027-04-11T00:00:00Z",
+   "home": "Madison",
+   "away": "Miami",
+   "event": null,
+   "venue": "Alliant Energy Center",
+   "city": "Madison, WI",
+   "watch": {
+    "label": "Yahoo! Sports",
+    "url": "http://yahoosports.tv"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  },
+  {
+   "id": "270411-sf-min",
+   "start": "2027-04-11T22:00:00Z",
+   "home": "Minnesota",
+   "away": "San Francisco",
+   "event": null,
+   "venue": "Maturi Pavilion",
+   "city": "Minneapolis, MN",
+   "watch": {
+    "label": "ESPN+",
+    "url": "https://go.web.plus.espn.com/dO2YRj"
+   },
+   "watch_intl": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@leagueonevolleyball"
+   },
+   "result": null
+  }
+ ]
+}
