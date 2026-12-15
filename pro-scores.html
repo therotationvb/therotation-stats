@@ -53,6 +53,7 @@
 .rs .box tfoot td{font-weight:700;background:var(--band)}
 .rs .note{font-size:13px;color:var(--mute);margin:18px 0 40px;max-width:80ch}
 .rs .empty{padding:22px 14px;color:var(--mute)}
+.rs .nb{border-top:1px solid var(--line);font:600 14px Inter,sans-serif;color:var(--mute);padding:12px 14px;margin:0}
 .rs .soon{background:var(--band);border-radius:10px;padding:40px 24px;text-align:center;margin-bottom:40px}
 .rs .soon h2{font:700 28px "Zilla Slab",Georgia,serif;margin:0 0 8px}
 .rs .soon p{color:var(--mute);margin:0 auto;max-width:46ch}
@@ -78,6 +79,8 @@
 // Add a season here when it starts; past seasons stay selectable.
 var BASE='https://therotationvb.github.io/therotation-stats/';
 var SEASONS=[['2027','2027 season','pro_scores.json'],['2026','2026 season','pro_scores_2026.json']];
+// Finals the Rotation enters by hand (lovb_home.json) fill in matches volleydata hasn't published yet.
+var HAND={'2027':'lovb_home.json'};
 if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname))BASE='';
 var $=function(id){return document.getElementById(id)};
 var esc=function(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
@@ -106,7 +109,7 @@ function box(t){
 function match(m){
  var stage=m.stage==='postseason'?'<b>Playoffs</b> · ':'';
  return '<article class="m"><div class="tag">'+stage+esc(m.tag)+'</div>'+line(m)+
-  '<details><summary>Box score</summary><div class="box">'+box(m.teams.host)+box(m.teams.guest)+'</div></details></article>';
+  (m.teams?'<details><summary>Box score</summary><div class="box">'+box(m.teams.host)+box(m.teams.guest)+'</div></details>':'<p class="nb">Box score coming soon</p>')+'</article>';
 }
 function render(){
  var label=SEASONS.filter(function(s){return s[0]===season})[0][1];
@@ -124,15 +127,29 @@ function render(){
  var out='',last='';
  list.forEach(function(m){if(m.date!==last){out+='<h2 class="day">'+day(m.date)+'</h2>';last=m.date}out+=match(m)});
  $('ps-body').innerHTML=out||'<p class="empty">No matches for '+esc(team)+' yet.</p>';
- $('ps-sub').textContent='LOVB Pro '+label+': '+D.matches.length+' matches, newest first. Open a match for its box score.';
- $('ps-note').textContent='K kills, E attack errors, TA total attacks, Pct hitting percentage ((K − E) ÷ TA), A assists, SA service aces, D digs, B block points. Golden sets count in the sets won but have no set score or player stats. Stats from LOVB box scores, via the volleydata project; its totals can run a kill or dig high in some matches. The Rotation is not affiliated with or endorsed by LOVB. Updated '+D.generated+'.';
+ $('ps-sub').textContent='LOVB Pro '+label+': '+D.matches.length+(D.matches.length===1?' match':' matches')+', newest first.'+(D.matches.some(function(m){return m.teams})?' Open a match for its box score.':'');
+ $('ps-note').textContent='K kills, E attack errors, TA total attacks, Pct hitting percentage ((K − E) ÷ TA), A assists, SA service aces, D digs, B block points. Golden sets count in the sets won but have no set score or player stats. Stats from LOVB box scores, via the volleydata project; its totals can run a kill or dig high in some matches. '+(D.matches.some(function(m){return m.hand})?'The newest scores are entered by the Rotation; their box scores are added once volleydata publishes them. ':'')+'The Rotation is not affiliated with or endorsed by LOVB.'+(D.generated?' Updated '+D.generated+'.':'');
+}
+function get(f){return fetch(BASE+f+'?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+function etDate(iso){return new Date(iso).toLocaleDateString('en-CA',{timeZone:'America/New_York'})}
+function merge(d,h){
+ var ms=(d&&d.matches)||[];
+ var near=function(a,b){return Math.abs(Date.parse(a)-Date.parse(b))<=864e5};
+ var add=((h&&h.matches)||[]).filter(function(x){return x.result}).map(function(x){
+  var r=x.result,g=r.golden_set==='home'?'host':r.golden_set==='away'?'guest':null;
+  return {date:etDate(x.start),match:'h-'+x.id,stage:'regular',tag:x.event||(x.week?'Week '+x.week:''),host:x.home,guest:x.away,
+   host_sets:r.home_sets,guest_sets:r.away_sets,sets:r.sets||[],golden_set:g,teams:null,hand:true};
+ }).filter(function(x){return !ms.some(function(m){return m.host===x.host&&m.guest===x.guest&&near(m.date,x.date)})});
+ if(!d&&!add.length)return null;
+ var all=ms.concat(add).sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0});
+ return {season:(d&&d.season)||'',generated:add.length?'':((d&&d.generated)||''),matches:all};
 }
 function load(s){
  if(DATA[s]!==undefined)return render();
  var file=SEASONS.filter(function(x){return x[0]===s})[0][2];
  render();
- fetch(BASE+file+'?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
-  .then(function(d){DATA[s]=d;render()}).catch(function(){DATA[s]=null;render()});
+ var main=get(file).catch(function(){return null}),hand=HAND[s]?get(HAND[s]).catch(function(){return null}):Promise.resolve(null);
+ Promise.all([main,hand]).then(function(v){DATA[s]=HAND[s]?merge(v[0],v[1]):v[0];render()});
 }
 $('ps-season').addEventListener('change',function(e){season=e.target.value;team='';load(season)});
 $('ps').addEventListener('click',function(e){var b=e.target.closest('button[data-team]');if(b){team=b.dataset.team;render()}});

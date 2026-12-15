@@ -1,0 +1,234 @@
+<base target="_top">
+<style>
+.rsx{--ink:#141414;--mute:#5f5f5b;--line:#e4e4e0;--band:#f3f3f1;--rust:#b04b17;--red:#b23a2a;font:14px/1.35 Inter,system-ui,sans-serif;color:var(--ink);text-align:left;margin:0 0 14px}
+.rsx *{box-sizing:border-box;min-width:0}
+.rsx .hd{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px}
+.rsx .tabs{display:flex;gap:4px;align-items:center;min-width:0}
+.rsx .tab{appearance:none;border:0;background:none;cursor:pointer;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding:4px 2px 5px;margin:0 8px 0 0;border-bottom:2px solid transparent;white-space:nowrap}
+.rsx .tab[aria-selected="true"]{color:var(--rust);border-bottom-color:var(--rust)}
+.rsx .tab:hover{color:var(--ink)}
+.rsx .tab:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.rsx .tab .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-left:5px;vertical-align:1px}
+.rsx .solo{font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+.rsx .sub{font:600 12px Inter,sans-serif;letter-spacing:.04em;color:var(--mute);white-space:nowrap}
+.rsx .hd a{flex:0 0 auto;font:600 13px Inter,sans-serif;color:var(--rust);text-decoration:none;white-space:nowrap}
+.rsx .hd a:hover{text-decoration:underline}
+.rsx .hd .sm{display:none}
+.rsx .row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:0 0 6px;scrollbar-width:thin}
+.rsx .c{flex:0 0 190px;scroll-snap-align:start;display:block;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit;text-decoration:none;overflow:hidden}
+.rsx .c:hover{border-color:var(--rust)}
+.rsx .c:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.rsx .st{display:flex;justify-content:space-between;gap:6px;font:600 11px Inter,sans-serif;color:var(--mute);background:var(--band);padding:5px 9px;white-space:nowrap}
+.rsx .st span{overflow:hidden;text-overflow:ellipsis}
+.rsx .lv{color:#fff;background:var(--red);border-radius:3px;padding:0 5px;font-weight:700;letter-spacing:.06em;margin-right:5px}
+.rsx .t{display:grid;grid-template-columns:1.4em minmax(0,1fr) auto;gap:5px;align-items:center;padding:5px 9px;font-size:13px}
+.rsx .t+.t{border-top:1px solid var(--line)}
+.rsx .t i{font:700 11px Inter,sans-serif;font-style:normal;color:var(--mute);text-align:center}
+.rsx .t span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.rsx .t em{font:700 13px Inter,sans-serif;font-style:normal;font-variant-numeric:tabular-nums;color:var(--mute)}
+.rsx .t.w span,.rsx .t.w em{font-weight:800;color:var(--ink)}
+.rsx .t.l{color:#9a9a96}
+.rsx .t.f em{color:var(--rust)}
+.rsx .t.tbd span{font-weight:500;font-style:italic;color:var(--mute)}
+.rsx .now{font-weight:700;color:var(--red)}
+.rsx .wt{font-weight:700;color:var(--red)}
+.rsx .ft{display:block;font:600 11px Inter,sans-serif;color:var(--mute);padding:0 9px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rsx .c.p .t{grid-template-columns:minmax(0,1fr) auto}
+@media(max-width:600px){.rsx .c{flex-basis:168px}.rsx .c.p{flex-basis:182px}.rsx .hd .lg{display:none}.rsx .hd .sm{display:inline}.rsx .tab{margin-right:4px;letter-spacing:.05em}.rsx .sub{display:none}}
+</style>
+<div class="rsx" id="rsx" hidden aria-label="Scores">
+ <div class="hd">
+  <div class="tabs" id="rsx-tabs" role="tablist"></div>
+  <a id="rsx-more" href="https://www.therotationvb.com/bracket" target="_top"></a>
+ </div>
+ <div class="row" id="rsx-row" role="tabpanel"></div>
+</div>
+<script>
+(function(){
+var BASE='https://therotationvb.github.io/therotation-stats/';
+var NCAA_SRC=BASE+'bracket.json',PRO_SRC=BASE+'lovb_home.json';
+var DEFAULT_TAB='ncaa'; // opens here whenever it has matches; set to '' to open on whichever league plays next
+var LIVE_MS=3*3600e3; // a LOVB match shows LIVE for up to 3 hours after start unless its final is in
+var box=document.getElementById('rsx'),row=document.getElementById('rsx-row'),tabs=document.getElementById('rsx-tabs'),more=document.getElementById('rsx-more');
+if(!box)return;
+var D=null,P=null,cur=null,picked=false;
+var now=function(){return Date.now()};
+var esc=function(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var ET={timeZone:'America/New_York'};
+function day(ms){return new Date(ms).toLocaleDateString('en-US',ET)}
+function when(ms){
+ var d=new Date(ms);
+ var t=d.toLocaleTimeString('en-US',Object.assign({hour:'numeric',minute:'2-digit'},ET)).replace(':00','');
+ var dd=day(ms),td=day(now()),tm=day(now()+864e5);
+ var soon=ms-now()<6*864e5;
+ var w=dd===td?'Today':dd===tm?'Tomorrow':d.toLocaleDateString('en-US',Object.assign(soon?{weekday:'short'}:{month:'short',day:'numeric'},ET));
+ return w+' · '+t+' ET';
+}
+
+/* ---------- NCAA (unchanged logic from the old strip) ---------- */
+function curSet(g){
+ if(!g.sets||!g.sets.length)return '';
+ var x=g.sets[g.sets.length-1],i=g.sets.length-1;
+ var done=(i===4?Math.max(x[0],x[1])>=15:Math.max(x[0],x[1])>=25)&&Math.abs(x[0]-x[1])>=2;
+ return done?'':x[0]+'-'+x[1];
+}
+function feederOf(g,side){return D.games.filter(function(x){return x.next===g.id&&(x.slot||'top')===side})[0]}
+function slotName(g,side){var f=feederOf(g,side);return f&&f.teams.length===2?f.teams[0].name+' / '+f.teams[1].name:'TBD'}
+function sides(g){
+ if(g.teams.length===2)return g.teams;
+ var t=g.teams[0],s=[null,null];
+ if(t){var f=feederOf(g,'top');var top=f?f.teams.some(function(y){return y.seo===t.seo}):!feederOf(g,'bottom');s[top?0:1]=t}
+ if(!s[0])s[0]={name:slotName(g,'top'),tbd:true};
+ if(!s[1])s[1]={name:slotName(g,'bottom'),tbd:true};
+ return s;
+}
+function knownish(g){return sides(g).every(function(t){return t.name!=='TBD'})}
+function ncaaCard(g){
+ var ab=sides(g),a=ab[0],b=ab[1],st;
+ if(g.state==='live'){var cs=curSet(g);st='<span><span class="lv">LIVE</span>'+esc(g.period||'')+'</span>'+(cs?'<span class="now">'+cs+'</span>':'')}
+ else if(g.state==='final')st='<span>Final</span>';
+ else st='<span>'+(g.epoch?esc(when(g.epoch*1000)):'Time TBA')+'</span>';
+ var fav=g.state==='pre'&&a.pct!=null?(a.pct>=50?0:1):-1;
+ var tr=function(t,k){
+  var cls='t'+(t.tbd?' tbd':''),r='';
+  if(g.state==='final'){cls+=t.win?' w':' l';r=t.score}
+  else if(g.state==='live'){r=t.score}
+  else if(t.pct!=null){r=t.pct+'%';if(fav===k)cls+=' f'}
+  return '<div class="'+cls+'"><i>'+(t.seed||'')+'</i><span>'+esc(t.name)+'</span><em>'+esc(r==null?'':r)+'</em></div>';
+ };
+ return '<a class="c" target="_top" href="https://www.therotationvb.com/bracket#g='+g.id+'" aria-label="'+esc(a.name+' vs '+b.name+': scores and stats')+'"><div class="st">'+st+'</div>'+tr(a,0)+tr(b,1)+'</a>';
+}
+function ncaaList(){
+ if(!D)return null;
+ var gs=D.games.filter(function(g){return g.teams&&g.teams.length===2});
+ var live=gs.filter(function(g){return g.state==='live'});
+ var fin=gs.filter(function(g){return g.state==='final'}).sort(function(x,y){return y.epoch-x.epoch});
+ var pre=D.games.filter(function(g){return g.state==='pre'&&g.teams&&g.teams.length&&(g.epoch||knownish(g))})
+  .sort(function(x,y){return (x.epoch||9e9)-(y.epoch||9e9)||x.id-y.id});
+ var lastDay=fin.length?day(fin[0].epoch*1000):null;
+ var recent=fin.filter(function(g){return day(g.epoch*1000)===lastDay}).slice(0,8);
+ var over=!live.length&&!pre.length&&fin.length&&(now()/1000-fin[0].epoch>3*86400);
+ var list=live.concat(pre.slice(0,Math.max(4,12-live.length)),recent);
+ if(!list.length||over)return null;
+ return {cards:list.map(ncaaCard),live:live.length,
+  next:live.length?0:(pre.length&&pre[0].epoch?pre[0].epoch*1000-now():9e15),
+  sub:live.length?live.length+' live now':pre.length?'Up next':'Latest results'};
+}
+
+/* ---------- LOVB Pro (schedule + finals entered by hand) ---------- */
+var SHORT={'Yahoo! Sports':'Yahoo Sports','USA Network':'USA Net.'};
+function net(w){return w?(SHORT[w.label]||w.label):''}
+function proState(m){
+ var s=Date.parse(m.start);
+ if(m.result)return 'final';
+ if(now()>=s&&now()<s+LIVE_MS)return 'live';
+ if(now()>=s+LIVE_MS)return 'done';
+ return 'pre';
+}
+function proCard(m){
+ var st=proState(m),w=m.watch,r=m.result,band,href,lab,foot='';
+ var team=function(name,sets,win){
+  var cls='t';if(st==='final')cls+=win?' w':' l';
+  return '<div class="'+cls+'"><span>'+esc(name)+'</span><em>'+(st==='final'?esc(sets):'')+'</em></div>';
+ };
+ if(st==='final'){
+  band='<span>Final</span><span>'+esc((r.sets||[]).length?(r.sets.length+' sets'):'')+'</span>';
+  href='https://www.therotationvb.com/pro-scores';lab='final score';
+ }else if(st==='live'){
+  band='<span><span class="lv">LIVE</span></span>'+(w?'<span class="wt">Watch on '+esc(net(w))+' ›</span>':'');
+  href=w?w.url:'https://www.therotationvb.com/pro-scores';lab='live now, watch on '+(w?w.label:'');
+ }else if(st==='done'){
+  band='<span>Final score soon</span>';
+  href='https://www.therotationvb.com/pro-scores';lab='final score coming soon';
+ }else{
+  band='<span>'+esc(when(Date.parse(m.start)))+'</span>'+(w?'<span>'+esc(net(w))+'</span>':'');
+  href=w?w.url:'https://www.therotationvb.com/pro-scores';lab=when(Date.parse(m.start))+(w?', on '+w.label:'');
+ }
+ if(m.event)foot=m.event;
+ else if(m.city&&st==='pre')foot=m.city;
+ var hw=r&&r.home_sets>r.away_sets;
+ var ext=/^https:\/\/www\.therotationvb\.com/.test(href)?' target="_top"':' target="_blank" rel="noopener"';
+ return '<a class="c p" href="'+esc(href)+'"'+ext+' aria-label="'+esc(m.home+' vs '+m.away+': '+lab)+'"><div class="st">'+band+'</div>'
+  +team(m.home,r?r.home_sets:'',hw)+team(m.away,r?r.away_sets:'',r&&!hw)
+  +(foot?'<span class="ft">'+esc(foot)+'</span>':'')+'</a>';
+}
+function proList(){
+ if(!P||!P.matches)return null;
+ var ms=P.matches.slice().sort(function(a,b){return Date.parse(a.start)-Date.parse(b.start)});
+ var live=ms.filter(function(m){return proState(m)==='live'});
+ var pre=ms.filter(function(m){return proState(m)==='pre'});
+ var done=ms.filter(function(m){var s=proState(m);return s==='final'||s==='done'}).reverse();
+ var lastDay=done.length?day(Date.parse(done[0].start)):null;
+ var recent=done.filter(function(m){return day(Date.parse(m.start))===lastDay}).slice(0,6);
+ // finals from the last 36 hours lead; older ones trail the upcoming matches
+ var fresh=recent.filter(function(m){return now()-Date.parse(m.start)<36*3600e3});
+ var up=pre.slice(0,Math.max(4,8-live.length));
+ var list=fresh.length?live.concat(fresh,up):live.concat(up,recent);
+ if(!list.length)return null;
+ return {cards:list.map(proCard),live:live.length,
+  next:live.length?0:(pre.length?Date.parse(pre[0].start)-now():9e15),
+  sub:live.length?live.length+' live now':pre.length?'Up next':'Latest results'};
+}
+
+/* ---------- tabs ---------- */
+var LEAGUES=[
+ {key:'ncaa',name:'NCAA Final Four',list:ncaaList,link:'https://www.therotationvb.com/bracket',more:'Full bracket & stats →',short:'Bracket →'},
+ {key:'pro',name:'LOVB Pro',list:proList,link:'https://www.therotationvb.com/pro-scores',more:'LOVB scores & stats →',short:'All scores →'}
+];
+function render(){
+ var have=LEAGUES.map(function(L){return {L:L,v:L.list()}}).filter(function(x){return x.v});
+ if(!have.length){box.hidden=true;return}
+ if(!picked||!have.some(function(x){return x.L.key===cur})){
+  // open on DEFAULT_TAB, or else the league that's live or plays soonest
+  cur=have.some(function(x){return x.L.key===DEFAULT_TAB})?DEFAULT_TAB:have.slice().sort(function(a,b){return a.v.next-b.v.next})[0].L.key;
+ }
+ var sel=have.filter(function(x){return x.L.key===cur})[0];
+ if(have.length>1){
+  tabs.innerHTML=have.map(function(x){
+   var on=x.L.key===cur;
+   return '<button class="tab" role="tab" type="button" data-k="'+x.L.key+'" aria-selected="'+on+'" tabindex="'+(on?0:-1)+'">'+esc(x.L.name)+(x.v.live?'<span class="dot" aria-label="live"></span>':'')+'</button>';
+  }).join('')+'<span class="sub">· '+esc(sel.v.sub)+'</span>';
+ }else{
+  tabs.innerHTML='<span class="solo">'+esc(sel.L.name)+'</span> <span class="sub">· '+esc(sel.v.sub)+'</span>';
+ }
+ more.href=sel.L.link;more.innerHTML='<span class="lg">'+esc(sel.L.more)+'</span><span class="sm">'+esc(sel.L.short)+'</span>';
+ var x=row.scrollLeft,same=row.getAttribute('data-k')===cur;
+ row.innerHTML=sel.v.cards.join('');
+ row.setAttribute('data-k',cur);
+ row.scrollLeft=same?x:0;
+ box.setAttribute('aria-label',sel.L.name+' scores');
+ box.hidden=false;
+}
+tabs.addEventListener('click',function(e){
+ var b=e.target.closest('.tab');if(!b)return;
+ cur=b.getAttribute('data-k');picked=true;render();
+});
+tabs.addEventListener('keydown',function(e){
+ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
+ var bs=[].slice.call(tabs.querySelectorAll('.tab'));if(bs.length<2)return;
+ var i=bs.indexOf(document.activeElement);if(i<0)return;
+ var n=bs[(i+(e.key==='ArrowRight'?1:bs.length-1))%bs.length];
+ cur=n.getAttribute('data-k');picked=true;render();
+ var f=tabs.querySelector('[data-k="'+cur+'"]');if(f)f.focus();
+});
+function get(u){return fetch(u+'?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function loadNcaa(){return get(NCAA_SRC).then(function(d){D=d}).catch(function(){})}
+function loadPro(){return get(PRO_SRC).then(function(d){P=d}).catch(function(){})}
+Promise.all([loadNcaa(),loadPro()]).then(render);
+setInterval(function(){
+ if(document.hidden)return;
+ var t=[];
+ if(D&&D.games.some(function(g){return g.state==='live'||(g.state==='pre'&&g.epoch&&g.epoch*1000<now()+15*60000)}))t.push(loadNcaa());
+ // LOVB finals are entered by hand; re-check every few minutes around match nights
+ if(P&&P.matches.some(function(m){var s=Date.parse(m.start);return !m.result&&now()>s-15*60000&&now()<s+6*3600e3}))t.push(loadPro());
+ Promise.all(t).then(render);
+},60000);
+})();
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+.rsu{font:14px/1.4 Inter,system-ui,sans-serif;color:#4a4a46;text-align:center;margin:10px 0 0}
+.rsu b{font:700 17px/1.2 "Zilla Slab",Georgia,serif;color:#141414;margin-right:6px}
+@media (max-width:600px){.rsu{font-size:13px}.rsu b{display:block;margin:0 0 2px}}
+</style>
+<p class="rsu"><b>Get the Rotation Weekly</b>Six things to know across every level of women's volleyball, every week. Free.</p>
