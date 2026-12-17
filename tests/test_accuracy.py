@@ -276,13 +276,55 @@ import build_pro_scores  # noqa: E402
 
 
 def test_set_scores_one_row_per_set_and_only_played_matches():
-    ev = lambda mid, st, h, g: {"match_id": mid, "set": st, "set_final_home_score": h, "set_final_away_score": g}
-    events = [ev("1", "1", "25", "20"), ev("1", "1", "25", "20"), ev("1", "2", "23", "25"),
-              ev("2", "1", "25", "10"),   # not a played match this season
-              ev("1", "NA", "NA", "NA")]  # match-level event with no set
-    assert vd.set_scores(events, {"1"}) == [
+    st = lambda mid, n, side, pts: {"match_id": mid, "set_number": n, "team_involved": side, "points_scored": pts}
+    sets = [st("1", 1, "home", 25), st("1", 1, "away", 20), st("1", 2, "home", 23), st("1", 2, "away", 25),
+            st("2", 1, "home", 25), st("2", 1, "away", 10),      # not a played match this season
+            st("1", 3, "home", None), st("1", 3, "away", None)]  # set not finished yet
+    assert vd.set_scores(sets, {"1"}) == [
         {"match": "vd-1", "set": 1, "host_points": 25, "guest_points": 20},
         {"match": "vd-1", "set": 2, "host_points": 23, "guest_points": 25}]
+
+
+def _pq_sched(mid, when, home, away, hs, as_, game_type="regular season", parent=None):
+    from datetime import datetime, timezone
+    return {"match_id": mid, "parent_match_id": parent, "start_time_utc": datetime.fromisoformat(when).replace(tzinfo=timezone.utc),
+            "game_type": game_type, "home_team": home, "away_team": away,
+            "home_team_set_wins": hs, "away_team_set_wins": as_, "status": "completed"}
+
+
+def _pq_row(mid, team, name, set_no, kills=0, played=True, libero=False):
+    stat = (lambda v: v) if played else (lambda v: None)
+    return {"match_id": mid, "team_name": team, "player_name": name, "set_number": set_no, "is_libero": libero,
+            "serves": stat(0), "attack_attempts": stat(kills), "receptions": stat(0), "successful_digs": stat(0),
+            "block_touches": stat(0), "assists": stat(0), "attack_kills": stat(kills), "serve_aces": stat(0),
+            "block_points": stat(0)}
+
+
+def test_volleydata_parquet_rows_bench_golden_set_and_weeks():
+    schedule = [
+        _pq_sched("10", "2026-12-17T01:00:00", "Austin", "Nebraska", 3, 1),          # Wed Dec. 16 ET: week 1
+        _pq_sched("11", "2026-12-21T00:00:00", "Atlanta", "Madison", 0, 0),          # listed "completed", no result yet
+        _pq_sched("12", "2027-04-18T22:00:00", "Austin", "Houston", 2, 3, "semi-final"),
+        _pq_sched("13", "2027-04-18T23:30:00", "Houston", "Austin", 0, 1, "golden set", parent="12"),
+        _pq_sched("14", "2027-01-05T01:00:00", "Madison", "Miami", None, None),     # not played
+    ]
+    players = [
+        _pq_row("10", "LOVB Austin", "Ana Ruiz", 1, kills=5), _pq_row("10", "LOVB Austin", "Ana Ruiz", 2, kills=7),
+        _pq_row("10", "LOVB Austin", "Bench Sub", 1, played=False), _pq_row("10", "LOVB Austin", "Bench Sub", 2),
+        _pq_row("10", "LOVB Nebraska", "Lia Ko", 1, libero=True),
+        _pq_row("11", "LOVB Atlanta", "Starter", 1),                                  # lineup only
+        _pq_row("12", "LOVB Austin", "Ana Ruiz", 1, kills=9),
+        _pq_row("13", "LOVB Austin", "Ana Ruiz", 1, kills=4),                         # golden set: left out
+    ]
+    matches, rows = vd.convert(schedule, players, "2027")
+    assert [(m["match"], m["date"], m["stage"], m["tag"]) for m in matches] == [
+        ("vd-10", "2026-12-16", "regular", "Week 1"), ("vd-12", "2027-04-18", "postseason", "Week 18")]
+    semi = matches[1]
+    assert (semi["host_sets"], semi["guest_sets"], semi["golden_set"]) == (3, 3, True)  # Austin won the golden set
+    ana = [(r["match"], r["sets"], r["kills"]) for r in rows if r["player"] == "Ana Ruiz"]
+    assert ana == [("vd-10", 2, 12), ("vd-12", 1, 9)]
+    assert next(r for r in rows if r["player"] == "Bench Sub")["sets"] == 1
+    assert next(r for r in rows if r["player"] == "Lia Ko")["position"] == "L"
 
 
 def _scores_build(match, sets):
@@ -326,6 +368,35 @@ def test_scores_golden_set_goes_to_the_team_a_set_short():
 def test_scores_that_disagree_with_sets_won_are_left_out():
     m = _scores_build({"host_sets": 3, "guest_sets": 0}, [(20, 25), (25, 22), (25, 18)])
     assert m["sets"] == [] and m["golden_set"] is None
+
+
+
+# ── LOVB homepage finals (lovb_home.json) ─────────────────────────────────────
+
+import fill_lovb_home  # noqa: E402
+
+
+def test_homepage_finals_fill_only_empty_matches_home_first():
+    home = {"matches": [
+        {"start": "2026-12-17T01:00:00Z", "home": "Austin", "away": "Nebraska", "result": None},
+        {"start": "2026-12-20T20:00:00Z", "home": "Madison", "away": "Atlanta",
+         "result": {"home_sets": 3, "away_sets": 0, "sets": [[25, 1], [25, 2], [25, 3]]}},  # entered by hand
+        {"start": "2026-12-21T00:00:00Z", "home": "Houston", "away": "Miami", "result": None},
+    ]}
+    scores = {"matches": [
+        {"date": "2026-12-16", "host": "Austin", "guest": "Nebraska", "host_sets": 3, "guest_sets": 4,
+         "sets": [[25, 20], [20, 25]], "golden_set": "guest"},
+        {"date": "2026-12-20", "host": "Madison", "guest": "Atlanta", "host_sets": 1, "guest_sets": 3,
+         "sets": [], "golden_set": None},
+        {"date": "2026-12-20", "host": "Miami", "guest": "Houston", "host_sets": 3, "guest_sets": 0,
+         "sets": [], "golden_set": None},  # teams the other way round: not this match
+    ]}
+    filled = fill_lovb_home.fill(home, scores)
+    assert len(filled) == 1
+    assert home["matches"][0]["result"] == {"home_sets": 3, "away_sets": 4, "sets": [[25, 20], [20, 25]],
+                                           "golden_set": "away"}
+    assert home["matches"][1]["result"]["home_sets"] == 3  # hand-entered final kept
+    assert home["matches"][2]["result"] is None
 
 
 if __name__ == "__main__":

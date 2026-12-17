@@ -1,0 +1,78 @@
+# LOVB Pro: stat leaders (pro_leaders.json), scores and box scores
+# (pro_scores.json, for /pro-scores) and finals for the homepage scores box
+# (lovb_home.json).
+#
+# The data comes from the volleydata project's files (the data behind
+# pyvolleydata, github.com/awosoga/volleydata), never from lovb.com, whose terms
+# forbid automated collection without LOVB's permission.
+# (scripts/collect_lovb_stats.py reads lovb.com directly; it stays unused until
+# LOVB says yes.)
+#
+# volleydata refreshes its files on its own schedule (about once a day so far),
+# so this checks every 3 hours and publishes only when something changed.
+# Finals entered by hand in lovb_home.json are never overwritten.
+# To run it now: GitHub repo -> Actions -> "Update LOVB" -> Run workflow.
+name: Update LOVB
+
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+env:
+  TZ: America/New_York
+  LOVB_SEASON: "2027"
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests pyarrow
+
+      # Accuracy tests (tests/test_accuracy.py). If any fails, nothing is published.
+      - name: Accuracy tests
+        run: python tests/test_accuracy.py
+
+      - name: Collect and build
+        run: |
+          python scripts/collect_volleydata.py --season "$LOVB_SEASON"
+          python scripts/build_pro_leaders.py --season "$LOVB_SEASON"
+          python scripts/build_pro_scores.py --season "$LOVB_SEASON"
+          python scripts/fill_lovb_home.py
+
+      # Publish only when a match was added or changed. ("generated" times
+      # change every run, so the files are compared without them.)
+      - name: Publish
+        run: |
+          changed=false
+          for f in pro_leaders.json pro_scores.json; do
+            if [ ! -f "$f" ] || ! python - "$f" "site/$f" <<'EOF'
+          import json, sys
+          drop = lambda d: {k: v for k, v in d.items() if k not in ("generated", "updated")}
+          a, b = (json.load(open(p)) for p in sys.argv[1:3])
+          sys.exit(0 if drop(a) == drop(b) else 1)
+          EOF
+            then cp "site/$f" "$f"; changed=true; fi
+          done
+          if [ -n "$(git status --porcelain -- lovb_home.json)" ]; then changed=true; fi
+          if [ "$changed" != true ]; then echo "No new LOVB data; nothing to publish."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add pro_leaders.json pro_scores.json lovb_home.json
+          git commit -m "Update LOVB data"
+          git pull --rebase
+          git push

@@ -1,6 +1,6 @@
-# Updates leaders.json (stat leaders), rankings.json (College Power Rankings,
-# the Rotation Rating) and pro_leaders.json (LOVB Pro stat leaders) every
-# morning so the site stays current.
+# Updates leaders.json (stat leaders) and rankings.json (College Power Rankings,
+# the Rotation Rating) every morning so the site stays current.
+# LOVB Pro data has its own workflow, update-lovb.yml.
 # Runs on GitHub's servers; your computer doesn't need to be on.
 # To run it now: GitHub repo -> Actions -> "Update stats" -> Run workflow.
 name: Update stats
@@ -28,7 +28,6 @@ concurrency:
 env:
   TZ: America/New_York
   SEASON_START: "2026-08-20"
-  LOVB_SEASON: "2027"
 
 jobs:
   # Picks the schedule entry that matches Eastern time today (manual runs always go).
@@ -58,7 +57,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install requests
+      - run: pip install requests pyarrow  # pyarrow: the accuracy tests load the LOVB scripts
 
       # Accuracy tests (tests/test_accuracy.py). If any fails, the run stops here
       # and nothing is published.
@@ -87,32 +86,17 @@ jobs:
           # Refresh tournament win chances with the new ratings (skipped when there's no bracket)
           python scripts/build_bracket.py --rankings rankings.json --out bracket.json --refresh-finals || echo "No bracket to update."
 
-      # LOVB Pro leaders from the volleydata project's files (the data behind
-      # pyvolleydata), so the job never reads lovb.com, whose terms forbid
-      # automated collection without LOVB's permission. scripts/collect_lovb_stats.py
-      # (lovb.com directly) stays unused until LOVB says yes.
-      # Its own step, so a problem here never holds up the college stats.
-      - name: LOVB Pro leaders
-        continue-on-error: true
-        run: |
-          python scripts/collect_volleydata.py --season "$LOVB_SEASON"
-          python scripts/build_pro_leaders.py --season "$LOVB_SEASON"
-          cp site/pro_leaders.json pro_leaders.json
-          # Scores and box scores for pro-scores.html
-          python scripts/build_pro_scores.py --season "$LOVB_SEASON"
-          cp site/pro_scores.json pro_scores.json
-
       - name: Publish
         id: publish
         run: |
-          if [ -z "$(git status --porcelain -- leaders.json rankings.json bracket.json player_names.json pro_leaders.json pro_scores.json)" ]; then
+          if [ -z "$(git status --porcelain -- leaders.json rankings.json bracket.json player_names.json)" ]; then
             echo "No change in the leaders or rankings; nothing to publish."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add leaders.json rankings.json bracket.json player_names.json pro_leaders.json pro_scores.json
+          git add leaders.json rankings.json bracket.json player_names.json
           git commit -m "Update stats through $END"
           git pull --rebase
           git push

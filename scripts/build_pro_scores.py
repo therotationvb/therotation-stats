@@ -10,8 +10,8 @@ pro-scores.html reads the JSON: matches newest first, each with its set
 scores and every player's line (kills, errors, attempts, hitting percentage,
 assists, aces, digs, blocks).
 
-Set scores come from set_scores.csv. If a match has none (the season's events
-log isn't out yet), the page shows the sets each team won and no set line.
+Set scores come from set_scores.csv. If a match has none (volleydata hasn't
+added them yet), the page shows the sets each team won and no set line.
 LOVB's playoff matches can end in a golden set, which counts in the sets won
 but isn't in volleydata's set scores; when the set scores leave one team a
 set short, that team is marked as the golden-set winner. A match whose set
