@@ -6,15 +6,24 @@ the season schedule page lists every match, and each finished match's page
 carries a player-by-player box score. This script reads those pages and writes
 one row per player per match.
 
+The "Update LOVB" workflow runs it every 30 minutes, but it only goes to
+lovb.com when a match on lovb_home.json's schedule started at least 2 hours
+ago and isn't saved yet. Then it reads the schedule page and that match's page
+(one request each, a second apart). A saved match is never downloaded again,
+and a match still unfinished 3 days after its start stops being checked. So
+lovb.com sees a couple of requests per match, after it ends.
+
 Usage:
     python3 scripts/collect_lovb_stats.py                 # 2027 season so far
     python3 scripts/collect_lovb_stats.py --season 2026   # a past season
+    python3 scripts/collect_lovb_stats.py --all           # ignore lovb_home.json; check every started match
 
-Output (in ./data/lovb):
-    <season>/raw/<match>.json  the parsed box score of each finished match (cached;
-                               finished matches are never downloaded again)
-    <season>/player_stats.csv  one row per player per match
-    <season>/matches.csv       one row per finished match
+Output:
+    cache/lovb/<season>/<match>.json  the parsed box score of each finished match
+                                      (kept in the repo, so it is read only once)
+    data/lovb/<season>/player_stats.csv  one row per player per match
+    data/lovb/<season>/matches.csv       one row per finished match
+    data/lovb/<season>/set_scores.csv    one row per set: the points each team scored
 
 Only the main match counts. LOVB decides some matches with a golden set (a
 single set to 15 played after the match is tied); its stats are listed
@@ -26,16 +35,21 @@ import csv
 import json
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
 
 BASE_URL = "https://www.lovb.com"
-HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+HEADERS = {"User-Agent": "the-rotation-stats/1.0 (+https://www.therotationvb.com)"}
 REQUEST_GAP = 1.0  # seconds between page downloads; be gentle with lovb.com
 
 DATA_DIR = Path("data/lovb")
+CACHE_DIR = Path("cache/lovb")
+HOME_FILE = Path("lovb_home.json")
+AFTER_START = timedelta(hours=2)   # first check this long after the start
+GIVE_UP = timedelta(days=3)        # stop checking an unfinished match after this
+SET_COLUMNS = ["match", "set", "host_points", "guest_points"]
 
 # CSV column -> field in LOVB's box score row
 FIELDS = {
@@ -115,7 +129,7 @@ def schedule(season):
         raise SystemExit(f"No schedule page for the {season} season on lovb.com.")
     data = page_data(html)
     games = {}
-    for m in re.finditer(r'\{"id":"[^"]+","gameSlug"', data):
+    for m in re.finditer(r'\{"id":"[^"]+",(?:"game_id":[^,]+,)?"gameSlug"', data):
         g = _decoder.raw_decode(data, m.start())[0]
         games[g["gameSlug"]] = g  # the same match can appear in more than one list
     return sorted(games.values(), key=lambda g: g["startDate"])
@@ -178,7 +192,8 @@ def parse_match(html, slug, game):
             "sets": num(row["sets_played"]),
             **{col: num(row.get(field)) for col, field in FIELDS.items()},
         })
-    return {"match": match, "players": players}
+    sets = [[num(stats.get(f"set{n}_host")), num(stats.get(f"set{n}_guest"))] for n in played]
+    return {"match": match, "players": players, "sets": sets}
 
 
 def stage(game):
@@ -204,27 +219,47 @@ def local_date(iso):
 
 # ---------- main ----------
 
+def started_at(iso):
+    return datetime.fromisoformat(iso.replace("Z", "+00:00"))
+
+
+def due(home, cache_dir, now):
+    """lovb_home.json matches that are worth checking now: started at least
+    AFTER_START ago, less than GIVE_UP ago, and not saved yet."""
+    return [m["id"] for m in home.get("matches", [])
+            if AFTER_START <= now - started_at(m["start"]) <= GIVE_UP
+            and not (cache_dir / f"{m['id']}.json").exists()]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--season", default="2027", help="season year as lovb.com writes it (default 2027)")
+    ap.add_argument("--all", action="store_true", help="check every started match, not just lovb_home.json's due ones")
     args = ap.parse_args()
 
     out_dir = DATA_DIR / args.season
-    raw_dir = out_dir / "raw"
-    raw_dir.mkdir(parents=True, exist_ok=True)
+    cache_dir = CACHE_DIR / args.season
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cache_dir.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc)
 
-    games = schedule(args.season)
-    started = [g for g in games if datetime.fromisoformat(g["startDate"].replace("Z", "+00:00")) < now]
-    print(f"{len(games)} matches on the {args.season} schedule, {len(started)} started so far")
+    check = None  # None: every started match
+    if not args.all and HOME_FILE.exists():
+        home = json.loads(HOME_FILE.read_text())
+        if str(home.get("season")) == args.season:
+            check = set(due(home, cache_dir, now))
+            if not check:
+                print("No LOVB match due for a check; lovb.com not contacted.")
 
-    matches, players, waiting = [], [], []
-    for g in started:
-        slug = g["gameSlug"]
-        cached = raw_dir / f"{slug}.json"
-        if cached.exists():
-            result = json.loads(cached.read_text())
-        else:
+    waiting = []
+    if check is None or check:
+        games = schedule(args.season)
+        started = [g for g in games if now - started_at(g["startDate"]) >= AFTER_START]
+        todo = [g for g in started if not (cache_dir / f"{g['gameSlug']}.json").exists()
+                and (check is None or g["gameSlug"] in check)]
+        print(f"{len(games)} matches on the {args.season} schedule; checking {len(todo)}")
+        for g in todo:
+            slug = g["gameSlug"]
             # The page is usually at gamePageSlug, but some listed slugs don't load
             # (a stray "-2"), so fall back to gameSlug.
             html = None
@@ -236,16 +271,22 @@ def main():
             if result is None:
                 waiting.append(slug)
                 continue
-            cached.write_text(json.dumps(result))
+            (cache_dir / f"{slug}.json").write_text(json.dumps(result))
             print(f"  {slug}: {len(result['players'])} players")
-        matches.append(result["match"])
-        players.extend(result["players"])
 
     if waiting:
         print(f"No final box score yet for {len(waiting)}: {', '.join(waiting)}")
 
+    matches, players, sets = [], [], []
+    for path in sorted(cache_dir.glob("*.json")):
+        result = json.loads(path.read_text())
+        matches.append(result["match"])
+        players.extend(result["players"])
+        sets.extend({"match": result["match"]["match"], "set": n, "host_points": h, "guest_points": g}
+                    for n, (h, g) in enumerate(result.get("sets", []), 1))
     write_csv(out_dir / "matches.csv", MATCH_COLUMNS, matches)
     write_csv(out_dir / "player_stats.csv", PLAYER_COLUMNS, players)
+    write_csv(out_dir / "set_scores.csv", SET_COLUMNS, sets)
     print(f"{len(matches)} finished matches, {len(players)} player rows -> {out_dir}")
 
 

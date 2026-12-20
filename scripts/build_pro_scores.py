@@ -1,6 +1,6 @@
 """
 Build site/pro_scores.json (LOVB Pro scores and box scores) from the files
-collect_volleydata.py writes in data/lovb/<season>.
+collect_lovb_stats.py (or collect_volleydata.py) writes in data/lovb/<season>.
 
 Usage:
     python3 scripts/build_pro_scores.py                  # 2027 season
@@ -10,7 +10,7 @@ pro-scores.html reads the JSON: matches newest first, each with its set
 scores and every player's line (kills, errors, attempts, hitting percentage,
 assists, aces, digs, blocks).
 
-Set scores come from set_scores.csv. If a match has none (volleydata hasn't
+Set scores come from set_scores.csv. If a match has none (the source hasn't
 added them yet), the page shows the sets each team won and no set line.
 LOVB's playoff matches can end in a golden set, which counts in the sets won
 but isn't in volleydata's set scores; when the set scores leave one team a

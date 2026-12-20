@@ -1,6 +1,6 @@
 {
  "season": "2027",
- "note": "Entered by hand from LOVB's published schedule. Add each final under 'result' as {\"home_sets\":3,\"away_sets\":1,\"sets\":[[25,20],[22,25],[25,18],[25,21]]} (home score first); add \"golden_set\":\"home\" or \"away\" if one was played. Do not fill this file by reading lovb.com automatically.",
+ "note": "Entered by hand from LOVB's published schedule. Add each final under 'result' as {\"home_sets\":3,\"away_sets\":1,\"sets\":[[25,20],[22,25],[25,18],[25,21]]} (home score first); add \"golden_set\":\"home\" or \"away\" if one was played. The \"Update LOVB\" workflow fills finals from LOVB's box scores after each match and never overwrites one entered here.",
  "updated": "2026-12-20",
  "matches": [
   {

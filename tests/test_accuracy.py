@@ -124,6 +124,39 @@ def test_lovb_repeated_objects_are_followed():
     assert [p["team"] for p in out["players"]] == ["Madison", "Madison"]
 
 
+def test_lovb_schedule_reads_games_with_a_game_id():
+    game = {"id": "first-serve", "game_id": 157, "gameSlug": "261216-neb-atx",
+            "host": {"name": "Austin", "slug": "a"}, "guest": {"name": "Nebraska", "slug": "n"},
+            "startDate": "2026-12-17T01:00:00.000Z"}
+    page = '<script>self.__next_f.push([1,' + json.dumps('{"games":[' + json.dumps(game, separators=(",", ":")) + ']}') + '])</script>'
+    old = lovb.fetch
+    lovb.fetch = lambda path: page
+    try:
+        assert [g["gameSlug"] for g in lovb.schedule("2027")] == ["261216-neb-atx"]
+    finally:
+        lovb.fetch = old
+
+
+def test_lovb_checks_only_matches_due_after_they_end():
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
+    home = {"matches": [
+        {"id": "ended", "start": "2026-12-20T02:00:00Z"},     # 10 hours ago: due
+        {"id": "playing", "start": "2026-12-20T11:00:00Z"},   # 1 hour ago: too soon
+        {"id": "old", "start": "2026-12-10T01:00:00Z"},       # 10 days ago: given up
+        {"id": "saved", "start": "2026-12-19T01:00:00Z"},     # already saved
+        {"id": "future", "start": "2026-12-25T01:00:00Z"}]}
+    with tempfile.TemporaryDirectory() as tmp:
+        (Path(tmp) / "saved.json").write_text("{}")
+        assert lovb.due(home, Path(tmp), now) == ["ended"]
+
+
+def test_lovb_box_score_keeps_set_scores():
+    rows = [_lovb_row("1", "7", "kaisa-alanko", "lovb-atlanta-volleyball", 4, 3)]
+    out = lovb.parse_match(_lovb_page(rows), "s", LOVB_GAME)
+    assert out["sets"] == [[25, 20], [25, 23], [20, 25], [25, 22]]
+
+
 def test_lovb_playoffs_are_postseason():
     assert lovb.stage({"tag": "LOVB Playoffs"}) == "postseason"
     assert lovb.stage({"tag": "LOVB Championship"}) == "postseason"

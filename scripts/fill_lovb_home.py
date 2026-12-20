@@ -1,6 +1,6 @@
 """
 Fill LOVB finals into lovb_home.json (the homepage scores box) from
-site/pro_scores.json, which build_pro_scores.py makes from volleydata's files.
+site/pro_scores.json, which build_pro_scores.py makes from the collected box scores.
 
 Only matches with no result yet are filled, so a final entered by hand is
 never overwritten. A match is matched on its home and away teams and its

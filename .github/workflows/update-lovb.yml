@@ -2,21 +2,19 @@
 # (pro_scores.json, for /pro-scores) and finals for the homepage scores box
 # (lovb_home.json).
 #
-# The data comes from the volleydata project's files (the data behind
-# pyvolleydata, github.com/awosoga/volleydata), never from lovb.com, whose terms
-# forbid automated collection without LOVB's permission.
-# (scripts/collect_lovb_stats.py reads lovb.com directly; it stays unused until
-# LOVB says yes.)
-#
-# volleydata refreshes its files on its own schedule (about once a day so far),
-# so this checks every 3 hours and publishes only when something changed.
+# The data comes from LOVB's own published box scores on lovb.com
+# (scripts/collect_lovb_stats.py). The Rotation decided on Dec. 20, 2026 to read
+# them after each match. The script reads a match page only once a match is at
+# least 2 hours past its start, and only once: the parsed box score is saved in
+# cache/lovb and never downloaded again. Runs with nothing due don't contact
+# lovb.com at all.
 # Finals entered by hand in lovb_home.json are never overwritten.
 # To run it now: GitHub repo -> Actions -> "Update LOVB" -> Run workflow.
 name: Update LOVB
 
 on:
   schedule:
-    - cron: "15 */3 * * *"
+    - cron: "5,35 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -49,7 +47,7 @@ jobs:
 
       - name: Collect and build
         run: |
-          python scripts/collect_volleydata.py --season "$LOVB_SEASON"
+          python scripts/collect_lovb_stats.py --season "$LOVB_SEASON"
           python scripts/build_pro_leaders.py --season "$LOVB_SEASON"
           python scripts/build_pro_scores.py --season "$LOVB_SEASON"
           python scripts/fill_lovb_home.py
@@ -68,11 +66,11 @@ jobs:
           EOF
             then cp "site/$f" "$f"; changed=true; fi
           done
-          if [ -n "$(git status --porcelain -- lovb_home.json)" ]; then changed=true; fi
+          if [ -n "$(git status --porcelain -- lovb_home.json cache)" ]; then changed=true; fi
           if [ "$changed" != true ]; then echo "No new LOVB data; nothing to publish."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add pro_leaders.json pro_scores.json lovb_home.json
+          git add pro_leaders.json pro_scores.json lovb_home.json cache
           git commit -m "Update LOVB data"
           git pull --rebase
           git push

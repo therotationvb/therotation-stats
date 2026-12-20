@@ -4,10 +4,10 @@ Data files for the Stats page on [therotationvb.com](https://www.therotationvb.c
 
 - `leaders.json`: NCAA Division I women's volleyball stat leaders (kills, assists, digs, blocks, aces), per set and totals.
 - `rankings.json`: College Power Rankings, the Rotation Rating, for every NCAA Division I team (rank, rating, record, sets, move, strength of schedule, best win). See `scripts/build_rankings.py` for how the rating works.
-- `pro_leaders.json`: LOVB Pro stat leaders (kills, assists, digs, blocks, aces), per set and totals, regular season only, from volleydata's LOVB box scores. Same layout as `leaders.json`; the Stats page's **Pro** tab reads it. See "LOVB Pro" below.
+- `pro_leaders.json`: LOVB Pro stat leaders (kills, assists, digs, blocks, aces), per set and totals, regular season only, from LOVB's published box scores. Same layout as `leaders.json`; the Stats page's **Pro** tab reads it. See "LOVB Pro" below.
 - `pro_leaders_2026.json`: the finished 2026 LOVB Pro season's leaders, built once from `pro_scores_2026.json` (`python3 scripts/build_pro_leaders.py --from-scores pro_scores_2026.json --out pro_leaders_2026.json`). Regular season, plus a `withPlayoffs` copy that adds the 6 postseason matches. The Stats page shows it until the 2027 season has 6 matches.
 - `home-scores.html`: the homepage scores box (NCAA and LOVB Pro tabs). It's the beehiiv home page's top HTML embed, pasted in whole; edit it here and paste it again. It opens on the NCAA tab (`DEFAULT_TAB`) whenever the NCAA has matches to show.
-- `lovb_home.json`: the LOVB Pro schedule for the homepage scores box (LOVB Pro tab), entered by hand from LOVB's published schedule. Each final goes under `result` (`{"home_sets":3,"away_sets":1,"sets":[[25,20],...]}`, home score first): the "Update LOVB" workflow fills it from volleydata once volleydata has the match, and a final can still be entered by hand sooner. The workflow fills only matches with no result, so a hand-entered final is never overwritten. Nothing fills it by reading lovb.com. The Pro scores page (`pro-scores.html`) also shows these finals, until volleydata publishes the same match with its box score. During a match the box shows LIVE and links to the broadcast listed under `watch`.
+- `lovb_home.json`: the LOVB Pro schedule for the homepage scores box (LOVB Pro tab), entered by hand from LOVB's published schedule. Each final goes under `result` (`{"home_sets":3,"away_sets":1,"sets":[[25,20],...]}`, home score first): the "Update LOVB" workflow fills it from LOVB's box score once the match is over, and a final can still be entered by hand sooner. The workflow fills only matches with no result, so a hand-entered final is never overwritten. The Pro scores page (`pro-scores.html`) also shows these finals until the box score is in. During a match the box shows LIVE and links to the broadcast listed under `watch`.
 - `bracket.json`: the NCAA tournament bracket with results, set-by-set scores, box-score stats and Rotation Rating win chances (`scripts/build_bracket.py`). The **Update bracket** workflow refreshes it every 2 minutes while matches are live during the tournament (Dec. 3-21), and the daily run refreshes the win chances with the new ratings.
 
 ## How it updates
@@ -18,13 +18,14 @@ To update right away, open the repo's **Actions** tab, pick **Update stats**, an
 
 ## LOVB Pro
 
-LOVB's stats are recorded by VolleyStation and published on lovb.com. lovb.com's terms of use forbid automated collection without LOVB's permission, so nothing here reads lovb.com. The "Update LOVB" workflow (`.github/workflows/update-lovb.yml`, every 3 hours) takes LOVB box scores from the [volleydata](https://github.com/awosoga/volleydata) project instead, the data behind the [pyvolleydata](https://pypi.org/project/pyvolleydata/) package.
+LOVB's stats are recorded by VolleyStation and published on lovb.com. The "Update LOVB" workflow (`.github/workflows/update-lovb.yml`, every 30 minutes) reads those published box scores after each match. The Rotation decided on Dec. 20, 2026 to read them this way. (Before that the data came from volleydata; see below.)
 
-- `scripts/collect_volleydata.py` downloads volleydata's LOVB files (Parquet, from its `schedule`, `player-boxscore` and `sets` releases; its older `lovb-*` CSV releases stopped updating after the 2026 season) and writes `data/lovb/<season>/player_stats.csv`, `matches.csv` and `set_scores.csv`. A match counts once volleydata has its sets won and box score.
+- `scripts/collect_lovb_stats.py` goes to lovb.com only when a match on `lovb_home.json`'s schedule started at least 2 hours ago and isn't saved yet. It then reads the schedule page and that match's page, a second apart, with a user agent that names the Rotation. It saves the parsed box score in `cache/lovb/<season>/<match>.json`, which is committed, so no match is read twice. A match still unfinished 3 days after its start stops being checked. Runs with nothing due don't contact lovb.com at all. It writes `data/lovb/<season>/player_stats.csv`, `matches.csv` and `set_scores.csv`.
 - `scripts/build_pro_leaders.py` turns those into `pro_leaders.json`, and `scripts/build_pro_scores.py` into `pro_scores.json` (the Pro scores page).
 - `scripts/fill_lovb_home.py` copies new finals from `pro_scores.json` into `lovb_home.json` for the homepage.
-- It publishes only when a match was added or changed. volleydata refreshes on its own schedule (about once a day so far), so finals usually appear within a day.
-- `scripts/collect_lovb_stats.py` reads lovb.com directly. It isn't run; it's kept for when LOVB gives permission. Its numbers matched LOVB's official 2026 team totals exactly.
+- It publishes only when a match was added or changed, so finals and box scores usually appear 2 to 2½ hours after the start.
+- To pick up a match that isn't on `lovb_home.json`, or one older than 3 days, run `python3 scripts/collect_lovb_stats.py --all` once and commit `cache/`.
+- `scripts/collect_volleydata.py` (the [volleydata](https://github.com/awosoga/volleydata) project's files, the data behind [pyvolleydata](https://pypi.org/project/pyvolleydata/)) was the source until Dec. 20, 2026. It's kept as a fallback and writes the same files. On the same matches its numbers matched LOVB's except a few bench players (for example 1 kill LOVB doesn't list) and name spellings.
 
 How the leaders are counted:
 
@@ -41,13 +42,13 @@ How volleydata compares with LOVB's own box scores, checked on the 2026 season:
 To run it by hand:
 
 ```
-python3 scripts/collect_volleydata.py --season 2027
+python3 scripts/collect_lovb_stats.py --season 2027
 python3 scripts/build_pro_leaders.py --season 2027
 python3 scripts/build_pro_scores.py --season 2027
 python3 scripts/fill_lovb_home.py
 cp site/pro_leaders.json site/pro_scores.json .
 ```
 
-It needs `pip install requests pyarrow`.
+It needs `pip install requests` (plus `pyarrow` for the volleydata fallback and the tests).
 
 For a new season, change `LOVB_SEASON` in `.github/workflows/update-lovb.yml` and add the season's last regular-season day to `REGULAR_SEASON_END`. Seasons are named for the year they end: the 2027 season starts in December 2026.

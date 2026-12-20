@@ -5,10 +5,9 @@ behind the pyvolleydata package (https://pypi.org/project/pyvolleydata/).
 volleydata (github.com/awosoga/volleydata) publishes LOVB schedules, box
 scores and set scores as Parquet files, one per league in each release
 (schedule, player-boxscore, sets). Since Dec. 2026 these replace its older
-lovb-* CSV releases, which stopped updating after the 2026 season. Reading them means this script never touches
-lovb.com itself, whose terms of use forbid automated collection without
-LOVB's permission. (scripts/collect_lovb_stats.py reads lovb.com directly;
-it stays switched off until LOVB says yes.)
+lovb-* CSV releases, which stopped updating after the 2026 season. Since Dec. 20, 2026 the "Update LOVB" workflow reads
+LOVB's own box scores instead (scripts/collect_lovb_stats.py); this script is
+kept as a fallback and writes the same files.
 
 Usage:
     python3 scripts/collect_volleydata.py                  # 2027 season so far
