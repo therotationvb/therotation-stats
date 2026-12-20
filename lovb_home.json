@@ -128,7 +128,28 @@
     "label": "YouTube",
     "url": "https://www.youtube.com/@leagueonevolleyball"
    },
-   "result": null
+   "result": {
+    "home_sets": 3,
+    "away_sets": 1,
+    "sets": [
+     [
+      25,
+      21
+     ],
+     [
+      19,
+      25
+     ],
+     [
+      26,
+      24
+     ],
+     [
+      25,
+      18
+     ]
+    ]
+   }
   },
   {
    "id": "261221-neb-mad",
