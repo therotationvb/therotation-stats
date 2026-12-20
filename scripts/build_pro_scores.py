@@ -43,7 +43,10 @@ def read(path):
 
 
 def player_line(r):
-    k, e, ta = int(num(r["kills"])), int(num(r["attackErrors"])), int(num(r["attackAttempts"]))
+    # Errors include blocked attacks (as the NCAA counts them), so the hitting
+    # percentage matches LOVB's official "efficiency": (kills - errors - blocked) / attempts.
+    k, ta = int(num(r["kills"])), int(num(r["attackAttempts"]))
+    e = int(num(r["attackErrors"])) + int(num(r.get("attackBlocked")))
     return {
         "name": r["player"], "pos": r.get("position", ""), "sets": int(num(r["sets"])),
         "k": k, "e": e, "ta": ta, "pct": round((k - e) / ta, 3) if ta else None,

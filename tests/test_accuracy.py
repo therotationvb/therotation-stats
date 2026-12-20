@@ -142,7 +142,7 @@ def test_lovb_checks_only_matches_due_after_they_end():
     now = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
     home = {"matches": [
         {"id": "ended", "start": "2026-12-20T02:00:00Z"},     # 10 hours ago: due
-        {"id": "playing", "start": "2026-12-20T11:00:00Z"},   # 1 hour ago: too soon
+        {"id": "playing", "start": "2026-12-20T09:30:00Z"},   # 2.5 hours ago: may still be on
         {"id": "old", "start": "2026-12-10T01:00:00Z"},       # 10 days ago: given up
         {"id": "saved", "start": "2026-12-19T01:00:00Z"},     # already saved
         {"id": "future", "start": "2026-12-25T01:00:00Z"}]}
@@ -360,7 +360,7 @@ def test_volleydata_parquet_rows_bench_golden_set_and_weeks():
     assert next(r for r in rows if r["player"] == "Lia Ko")["position"] == "L"
 
 
-def _scores_build(match, sets):
+def _scores_build(match, sets, player=None):
     import csv
     with tempfile.TemporaryDirectory() as tmp:
         old = build_pro_scores.DATA_DIR
@@ -372,7 +372,7 @@ def _scores_build(match, sets):
                  "host": "Madison", "guest": "Atlanta", "sets_played": len(sets), "golden_set": False, **match}
             p = {"date": "", "match": "m1", "stage": "regular", "team": "Madison", "team_slug": "",
                  "opponent": "Atlanta", "athlete_id": "a", "player": "Ana Ruiz", "position": "", "sets": 3,
-                 **{c: 0 for c in lovb.FIELDS}, "kills": 10, "attackErrors": 2, "attackAttempts": 32}
+                 **{c: 0 for c in lovb.FIELDS}, "kills": 10, "attackErrors": 2, "attackAttempts": 32, **(player or {})}
             files = (("matches.csv", lovb.MATCH_COLUMNS, [m]), ("player_stats.csv", lovb.PLAYER_COLUMNS, [p]),
                      ("set_scores.csv", vd.SET_COLUMNS,
                       [{"match": "m1", "set": i + 1, "host_points": h, "guest_points": g} for i, (h, g) in enumerate(sets)]))
@@ -391,6 +391,15 @@ def test_scores_hitting_percentage_and_set_line():
     assert m["sets"] == [[25, 20], [25, 22], [25, 18]] and m["golden_set"] is None
     ana = m["teams"]["host"]["players"][0]
     assert (ana["k"], ana["e"], ana["ta"], ana["pct"]) == (10, 2, 32, 0.25)
+
+
+def test_scores_blocked_attacks_count_as_errors_like_lovb():
+    # Tessa Grubbs, Atlanta vs. SF, Dec. 19, 2026: 17 kills, 0 errors, 1 blocked, 34 attempts;
+    # LOVB's box score shows .471.
+    m = _scores_build({"host_sets": 3, "guest_sets": 0}, [(25, 17), (26, 24), (25, 22)],
+                      {"kills": 17, "attackErrors": 0, "attackBlocked": 1, "attackAttempts": 34})
+    ana = m["teams"]["host"]["players"][0]
+    assert (ana["e"], ana["pct"]) == (1, 0.471)
 
 
 def test_scores_golden_set_goes_to_the_team_a_set_short():

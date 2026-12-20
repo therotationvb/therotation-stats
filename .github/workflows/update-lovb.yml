@@ -4,8 +4,8 @@
 #
 # The data comes from LOVB's own published box scores on lovb.com
 # (scripts/collect_lovb_stats.py). The Rotation decided on Dec. 20, 2026 to read
-# them after each match. The script reads a match page only once a match is at
-# least 2 hours past its start, and only once: the parsed box score is saved in
+# them after each match is over. The script reads a match page only once a
+# match is at least 3 hours past its start, and only once: the parsed box score is saved in
 # cache/lovb and never downloaded again. Runs with nothing due don't contact
 # lovb.com at all.
 # Finals entered by hand in lovb_home.json are never overwritten.
@@ -14,7 +14,7 @@ name: Update LOVB
 
 on:
   schedule:
-    - cron: "5,35 * * * *"
+    - cron: "35 * * * *"
   workflow_dispatch:
 
 permissions:

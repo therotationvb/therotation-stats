@@ -18,12 +18,12 @@ To update right away, open the repo's **Actions** tab, pick **Update stats**, an
 
 ## LOVB Pro
 
-LOVB's stats are recorded by VolleyStation and published on lovb.com. The "Update LOVB" workflow (`.github/workflows/update-lovb.yml`, every 30 minutes) reads those published box scores after each match. The Rotation decided on Dec. 20, 2026 to read them this way. (Before that the data came from volleydata; see below.)
+LOVB's stats are recorded by VolleyStation and published on lovb.com. The "Update LOVB" workflow (`.github/workflows/update-lovb.yml`, hourly) reads those published box scores after each match is over. The Rotation decided on Dec. 20, 2026 to read them this way. (Before that the data came from volleydata; see below.)
 
-- `scripts/collect_lovb_stats.py` goes to lovb.com only when a match on `lovb_home.json`'s schedule started at least 2 hours ago and isn't saved yet. It then reads the schedule page and that match's page, a second apart, with a user agent that names the Rotation. It saves the parsed box score in `cache/lovb/<season>/<match>.json`, which is committed, so no match is read twice. A match still unfinished 3 days after its start stops being checked. Runs with nothing due don't contact lovb.com at all. It writes `data/lovb/<season>/player_stats.csv`, `matches.csv` and `set_scores.csv`.
+- `scripts/collect_lovb_stats.py` goes to lovb.com only when a match on `lovb_home.json`'s schedule started at least 3 hours ago (matches are over by then) and isn't saved yet. It then reads the schedule page and that match's page, a second apart, with a user agent that names the Rotation. It saves the parsed box score in `cache/lovb/<season>/<match>.json`, which is committed, so no match is read twice. A match still unfinished 3 days after its start stops being checked. Runs with nothing due don't contact lovb.com at all. It writes `data/lovb/<season>/player_stats.csv`, `matches.csv` and `set_scores.csv`.
 - `scripts/build_pro_leaders.py` turns those into `pro_leaders.json`, and `scripts/build_pro_scores.py` into `pro_scores.json` (the Pro scores page).
 - `scripts/fill_lovb_home.py` copies new finals from `pro_scores.json` into `lovb_home.json` for the homepage.
-- It publishes only when a match was added or changed, so finals and box scores usually appear 2 to 2½ hours after the start.
+- It publishes only when a match was added or changed, so finals and box scores usually appear 3 to 4 hours after the start.
 - To pick up a match that isn't on `lovb_home.json`, or one older than 3 days, run `python3 scripts/collect_lovb_stats.py --all` once and commit `cache/`.
 - `scripts/collect_volleydata.py` (the [volleydata](https://github.com/awosoga/volleydata) project's files, the data behind [pyvolleydata](https://pypi.org/project/pyvolleydata/)) was the source until Dec. 20, 2026. It's kept as a fallback and writes the same files. On the same matches its numbers matched LOVB's except a few bench players (for example 1 kill LOVB doesn't list) and name spellings.
 

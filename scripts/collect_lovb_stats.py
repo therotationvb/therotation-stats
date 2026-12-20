@@ -6,12 +6,13 @@ the season schedule page lists every match, and each finished match's page
 carries a player-by-player box score. This script reads those pages and writes
 one row per player per match.
 
-The "Update LOVB" workflow runs it every 30 minutes, but it only goes to
-lovb.com when a match on lovb_home.json's schedule started at least 2 hours
-ago and isn't saved yet. Then it reads the schedule page and that match's page
-(one request each, a second apart). A saved match is never downloaded again,
-and a match still unfinished 3 days after its start stops being checked. So
-lovb.com sees a couple of requests per match, after it ends.
+The "Update LOVB" workflow runs it once an hour, but it only goes to lovb.com
+when a match on lovb_home.json's schedule started at least 3 hours ago (LOVB
+matches, golden sets included, are over well before then) and isn't saved yet.
+Then it reads the schedule page and that match's page (one request each, a
+second apart). A saved match is never downloaded again, and a match still
+unfinished 3 days after its start stops being checked. So lovb.com sees a
+couple of requests per match, after it's over.
 
 Usage:
     python3 scripts/collect_lovb_stats.py                 # 2027 season so far
@@ -47,7 +48,7 @@ REQUEST_GAP = 1.0  # seconds between page downloads; be gentle with lovb.com
 DATA_DIR = Path("data/lovb")
 CACHE_DIR = Path("cache/lovb")
 HOME_FILE = Path("lovb_home.json")
-AFTER_START = timedelta(hours=2)   # first check this long after the start
+AFTER_START = timedelta(hours=3)   # first check this long after the start, when the match is over
 GIVE_UP = timedelta(days=3)        # stop checking an unfinished match after this
 SET_COLUMNS = ["match", "set", "host_points", "guest_points"]
 
