@@ -57,6 +57,23 @@
 .rs .soon{background:var(--band);border-radius:10px;padding:40px 24px;text-align:center;margin-bottom:40px}
 .rs .soon h2{font:700 28px "Zilla Slab",Georgia,serif;margin:0 0 8px}
 .rs .soon p{color:var(--mute);margin:0 auto;max-width:46ch}
+.rs .views{margin:0 0 14px}
+.rs .jump{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border:1px solid var(--rust);border-radius:999px;background:#fff;color:var(--rust);cursor:pointer;margin:0 0 6px}
+.rs .sl{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 6px}
+.rs .sm{display:grid;grid-template-columns:6.5em 1fr auto;gap:4px 14px;align-items:baseline;padding:12px 14px;border-top:1px solid var(--line)}
+.rs .sm:first-child{border-top:0}
+.rs .sm .tt{font:600 14px Inter,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rs .sm .mu{font:700 17px "Zilla Slab",Georgia,serif}
+.rs .sm .mu .at{font:500 14px Inter,sans-serif;color:var(--mute)}
+.rs .sm .wh{grid-column:2;font-size:13px;color:var(--mute)}
+.rs .sm .ev{display:block;font:600 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--rust)}
+.rs .sm .tv{grid-column:3;grid-row:1/span 2;text-align:right;font:600 14px Inter,sans-serif;white-space:nowrap}
+.rs .sm .tv a{color:var(--ink)}
+.rs .sm .tv .fl{display:block;font:600 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.rs .sm .tv b{font:700 18px "Zilla Slab",Georgia,serif}
+.rs .sm.done{background:#fafaf8}
+.rs .sm.nx{box-shadow:inset 4px 0 0 var(--rust)}
+@media(max-width:600px){.rs .sm{grid-template-columns:1fr auto}.rs .sm .tt{grid-column:1}.rs .sm .mu{grid-column:1}.rs .sm .wh{grid-column:1}.rs .sm .tv{grid-column:2;grid-row:1/span 3}}
 @media(max-width:600px){.rs table{font-size:14px}.rs th,.rs td{padding:8px}.rs .fin{font-size:20px}.rs .line .r{width:2.2em;padding:6px 2px}.rs .line .tm{font-size:15px;padding-left:10px}.rs .line .fin,.rs .line th:last-child{padding-right:10px}}
 </style>
 </head>
@@ -65,6 +82,7 @@
  <main class="wrap">
   <h1>LOVB Pro scores</h1>
   <p class="sub" id="ps-sub">Every LOVB Pro match with set scores and box scores.</p>
+  <div class="pills views" role="group" aria-label="View" id="ps-views"><button data-view="scores" aria-pressed="true">Scores</button><button data-view="schedule" aria-pressed="false">Full schedule</button></div>
   <div class="ctl">
    <select id="ps-season" aria-label="Season"></select>
    <div class="pills" role="group" aria-label="Team" id="ps-teams"></div>
@@ -84,8 +102,8 @@ var HAND={'2027':'lovb_home.json'};
 if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname))BASE='';
 var $=function(id){return document.getElementById(id)};
 var esc=function(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-var DATA={},season=SEASONS[0][0],team='';
-var q=new URLSearchParams(location.search);if(SEASONS.some(function(s){return s[0]===q.get('season')}))season=q.get('season');
+var DATA={},SCHED={},season=SEASONS[0][0],team='',view='scores';
+var q=new URLSearchParams(location.search);if(SEASONS.some(function(s){return s[0]===q.get('season')}))season=q.get('season');if(q.get('view')==='schedule')view='schedule';
 function day(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
 function pct(v){return v==null?'—':(v<0?'-':'')+Math.abs(v).toFixed(3).replace(/^0/,'')}
 function line(m){
@@ -114,6 +132,9 @@ function match(m){
 function render(){
  var label=SEASONS.filter(function(s){return s[0]===season})[0][1];
  $('ps-season').innerHTML=SEASONS.map(function(s){return '<option value="'+s[0]+'"'+(s[0]===season?' selected':'')+'>'+s[1]+'</option>'}).join('');
+ [].forEach.call(document.querySelectorAll('#ps-views button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.view===view))});
+ document.querySelector('#ps h1').textContent=view==='schedule'?'LOVB Pro schedule':'LOVB Pro scores';
+ if(view==='schedule')return renderSchedule(label);
  var D=DATA[season];
  if(D===undefined){$('ps-body').innerHTML='<p class="empty">Loading scores…</p>';$('ps-teams').innerHTML='';return}
  if(!D||!D.matches.length){
@@ -128,7 +149,40 @@ function render(){
  list.forEach(function(m){if(m.date!==last){out+='<h2 class="day">'+day(m.date)+'</h2>';last=m.date}out+=match(m)});
  $('ps-body').innerHTML=out||'<p class="empty">No matches for '+esc(team)+' yet.</p>';
  $('ps-sub').textContent='LOVB Pro '+label+': '+D.matches.length+(D.matches.length===1?' match':' matches')+', newest first.'+(D.matches.some(function(m){return m.teams})?' Open a match for its box score.':'');
- $('ps-note').textContent='K kills, E attack errors, TA total attacks, Pct hitting percentage ((K − E) ÷ TA), A assists, SA service aces, D digs, B block points. Golden sets count in the sets won but have no set score or player stats. Stats from LOVB box scores, via the volleydata project; its totals can run a kill or dig high in some matches. '+(D.matches.some(function(m){return m.hand})?'The newest scores are entered by the Rotation; their box scores are added once volleydata publishes them. ':'')+'The Rotation is not affiliated with or endorsed by LOVB.'+(D.generated?' Updated '+D.generated+'.':'');
+ $('ps-note').innerHTML='K kills, E attack errors (including blocked attacks), TA total attacks, Pct hitting percentage ((K − E) ÷ TA), A assists, SA service aces, D digs, B block points. Golden sets count in the sets won but have no set score or player stats. '+(season==='2026'?'Stats from LOVB box scores, via the volleydata project; its totals can run a kill or dig high in some matches. ':'Stats and scores: LOVB (<a href="https://www.lovb.com" target="_blank" rel="noopener" style="color:inherit">lovb.com</a>). ')+(D.matches.some(function(m){return m.hand})?'The newest scores are entered by the Rotation; their box scores are added once LOVB posts them. ':'')+'The Rotation is not affiliated with or endorsed by LOVB.'+(D.generated?' Updated '+esc(D.generated)+'.':'');
+}
+function tm(iso){return new Date(iso).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).replace(':00','')+' ET'}
+function renderSchedule(label){
+ var S=SCHED[season];
+ if(S===undefined){$('ps-body').innerHTML='<p class="empty">Loading schedule…</p>';$('ps-teams').innerHTML='';$('ps-note').textContent='';return}
+ if(!S||!S.matches||!S.matches.length){
+  $('ps-teams').innerHTML='';$('ps-sub').textContent='';$('ps-note').textContent='';
+  $('ps-body').innerHTML='<div class="soon"><h2>No schedule here for the '+esc(label)+'</h2><p>Pick the 2027 season for the full schedule, or switch to Scores for this season\'s results.</p></div>';return;
+ }
+ var ms=S.matches.slice().sort(function(a,b){return Date.parse(a.start)-Date.parse(b.start)});
+ var conf=function(n){return /Conference$/.test(n)};
+ var teams={};ms.forEach(function(m){[m.home,m.away].forEach(function(t){if(!conf(t))teams[t]=1})});
+ $('ps-teams').innerHTML=['All teams'].concat(Object.keys(teams).sort()).map(function(t){var v=t==='All teams'?'':t;return '<button data-team="'+esc(v)+'" aria-pressed="'+(v===team)+'">'+esc(t)+'</button>'}).join('');
+ var list=ms.filter(function(m){return !team||m.home===team||m.away===team});
+ var now=Date.now(),next=null;list.some(function(m){if(!m.result&&Date.parse(m.start)+3*36e5>now){next=m.id;return true}});
+ var out='',last='';
+ list.forEach(function(m){
+  var d=etDate(m.start);
+  if(d!==last){out+=(last?'</div>':'')+'<h2 class="day">'+day(d)+'</h2><div class="sl">';last=d}
+  var r=m.result,right;
+  if(r){var hw=r.home_sets>r.away_sets||(r.home_sets===r.away_sets&&r.golden_set==='home');
+   right='<span class="fl">Final</span><b>'+esc(hw?m.home:m.away)+' '+(hw?r.home_sets:r.away_sets)+'-'+(hw?r.away_sets:r.home_sets)+'</b>';}
+  else{var w=m.watch||{};right=w.label?'<span class="fl">TV</span>'+(w.url?'<a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.label)+'</a>':esc(w.label)):'';}
+  var where=[m.venue,m.city].filter(Boolean).join(', ');
+  out+='<div class="sm'+(r?' done':'')+(m.id===next?' nx" id="ps-next':'')+'"><span class="tt">'+tm(m.start)+'</span>'+
+   '<span class="mu">'+(m.event?'<span class="ev">'+esc(m.event)+'</span>':'')+esc(m.away)+' <span class="at">at</span> '+esc(m.home)+'</span>'+
+   '<span class="tv">'+right+'</span>'+(where?'<span class="wh">'+esc(where)+'</span>':'')+'</div>';
+ });
+ if(last)out+='</div>';
+ $('ps-body').innerHTML=(next?'<button class="jump" id="ps-jump">Jump to the next match ↓</button>':'')+(out||'<p class="empty">No matches for '+esc(team)+'.</p>');
+ var first=ms[0],end=ms[ms.length-1],md=function(iso){return new Date(iso).toLocaleDateString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric'})};
+ $('ps-sub').textContent=team?(team+': '+list.length+' matches in the LOVB Pro '+label+'. All times Eastern.'):('Every match of the LOVB Pro '+label+': '+ms.length+' matches from '+md(first.start)+' to '+md(end.start)+', including the All-Star Match. All times Eastern. Playoff dates to come.');
+ $('ps-note').innerHTML='TV listings are for the U.S.; outside the U.S., matches stream on <a href="https://www.youtube.com/@leagueonevolleyball" target="_blank" rel="noopener" style="color:inherit">LOVB\'s YouTube channel</a>. Schedule: LOVB (<a href="https://www.lovb.com" target="_blank" rel="noopener" style="color:inherit">lovb.com</a>); times can change, so check LOVB before a match. The Rotation is not affiliated with or endorsed by LOVB.';
 }
 function get(f){return fetch(BASE+f+'?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
 function etDate(iso){return new Date(iso).toLocaleDateString('en-CA',{timeZone:'America/New_York'})}
@@ -149,10 +203,10 @@ function load(s){
  var file=SEASONS.filter(function(x){return x[0]===s})[0][2];
  render();
  var main=get(file).catch(function(){return null}),hand=HAND[s]?get(HAND[s]).catch(function(){return null}):Promise.resolve(null);
- Promise.all([main,hand]).then(function(v){DATA[s]=HAND[s]?merge(v[0],v[1]):v[0];render()});
+ Promise.all([main,hand]).then(function(v){SCHED[s]=v[1];DATA[s]=HAND[s]?merge(v[0],v[1]):v[0];render()});
 }
 $('ps-season').addEventListener('change',function(e){season=e.target.value;team='';load(season)});
-$('ps').addEventListener('click',function(e){var b=e.target.closest('button[data-team]');if(b){team=b.dataset.team;render()}});
+$('ps').addEventListener('click',function(e){var b=e.target.closest('button[data-team]');if(b){team=b.dataset.team;render();return}var v=e.target.closest('button[data-view]');if(v){view=v.dataset.view;render();return}if(e.target.closest('#ps-jump')){var n=$('ps-next');if(n)n.scrollIntoView({behavior:'smooth',block:'center'})}});
 load(season);
 // ?open=1 opens the first box score (for previews)
 if(q.get('open'))new MutationObserver(function(_,o){var d=document.querySelector('#ps details');if(d){d.open=true;o.disconnect()}}).observe($('ps-body'),{childList:true});
