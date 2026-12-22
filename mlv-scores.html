@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MLV Scores | the Rotation</title>
+<!-- Everything from <base> to </script> below is what goes in the beehiiv
+     page's HTML embed, the same way the Stats page is built. -->
+<base target="_top">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+.rs{--ink:#141414;--mute:#5f5f5b;--line:#e4e4e0;--band:#f3f3f1;--rust:#b04b17;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;background:#fff}
+.rs *{box-sizing:border-box;min-width:0}
+.rs .wrap{max-width:1140px;margin:0 auto;padding:0 max(4vw,16px)}
+.rs h1{font:700 clamp(30px,4.5vw,42px)/1.05 "Zilla Slab",Georgia,serif;margin:32px 0 6px}
+.rs .sub{color:var(--mute);margin:0 0 20px;max-width:70ch}
+.rs .ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
+.rs .pills{display:flex;flex-wrap:wrap;gap:8px}
+.rs .pills button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border:1px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.rs .pills button[aria-pressed=true]{background:var(--ink);color:#fff}
+.rs select{font:600 14px Inter,sans-serif;min-height:40px;padding:0 12px;border:1px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink)}
+.rs button:focus-visible,.rs select:focus-visible,.rs summary:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.rs h2.day{font:700 20px "Zilla Slab",Georgia,serif;margin:28px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
+.rs .m{border:1px solid var(--line);border-radius:8px;margin:0 0 14px;overflow:hidden}
+.rs .tag{font:600 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:10px 14px 0}
+.rs .tag b{color:var(--rust);font-weight:600}
+.rs table{width:100%;border-collapse:collapse;font-size:15px}
+.rs th{background:var(--band);font:600 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);text-align:left;padding:10px 14px}
+.rs td{padding:10px 14px;border-top:1px solid var(--line)}
+.rs .line{max-width:640px}
+.rs .line td{border-top:0;padding:6px 14px}
+.rs .line th{background:none;padding:8px 14px 2px}
+.rs .line .tm{width:100%}
+.rs .line .r{width:3.4em;padding-left:4px;padding-right:4px}
+.rs .line .fin,.rs .line th:last-child{width:2.6em;padding-right:14px}
+.rs .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rs .tm{font:700 17px "Zilla Slab",Georgia,serif}
+.rs .w .tm,.rs .w .fin{color:var(--ink)}
+.rs .l .tm,.rs .l .fin{color:var(--mute)}
+.rs .fin{font:700 22px "Zilla Slab",Georgia,serif;width:2.2em}
+.rs .lost{color:var(--mute)}
+.rs .gs{font-size:12px;font-weight:600;color:var(--rust)}
+.rs details{border-top:1px solid var(--line)}
+.rs summary{cursor:pointer;font:600 14px Inter,sans-serif;padding:12px 14px;list-style:none;min-height:44px}
+.rs summary::-webkit-details-marker{display:none}
+.rs summary::after{content:" +";color:var(--rust)}
+.rs details[open] summary::after{content:" −"}
+.rs .box{padding:0 14px 14px;overflow-x:auto}
+.rs .box h3{font:700 16px "Zilla Slab",Georgia,serif;margin:12px 0 6px}
+.rs .box table{font-size:14px;min-width:620px}
+.rs .box th,.rs .box td{padding:8px 10px}
+.rs .box .pl{font-weight:600}
+.rs .box tfoot td{font-weight:700;background:var(--band)}
+.rs .note{font-size:13px;color:var(--mute);margin:18px 0 40px;max-width:80ch}
+.rs .empty{padding:22px 14px;color:var(--mute)}
+.rs .nb{border-top:1px solid var(--line);font:600 14px Inter,sans-serif;color:var(--mute);padding:12px 14px;margin:0}
+.rs .soon{background:var(--band);border-radius:10px;padding:40px 24px;text-align:center;margin-bottom:40px}
+.rs .soon h2{font:700 28px "Zilla Slab",Georgia,serif;margin:0 0 8px}
+.rs .soon p{color:var(--mute);margin:0 auto;max-width:46ch}
+.rs .views{margin:0 0 14px}
+.rs .jump{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border:1px solid var(--rust);border-radius:999px;background:#fff;color:var(--rust);cursor:pointer;margin:0 0 6px}
+.rs .sl{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 6px}
+.rs .sm{display:grid;grid-template-columns:6.5em 1fr auto;gap:4px 14px;align-items:baseline;padding:12px 14px;border-top:1px solid var(--line)}
+.rs .sm:first-child{border-top:0}
+.rs .sm .tt{font:600 14px Inter,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rs .sm .mu{font:700 17px "Zilla Slab",Georgia,serif}
+.rs .sm .mu .at{font:500 14px Inter,sans-serif;color:var(--mute)}
+.rs .sm .wh{grid-column:2;font-size:13px;color:var(--mute)}
+.rs .sm .ev{display:block;font:600 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--rust)}
+.rs .sm .tv{grid-column:3;grid-row:1/span 2;text-align:right;font:600 14px Inter,sans-serif;white-space:nowrap}
+.rs .sm .tv a{color:var(--ink)}
+.rs .sm .tv .fl{display:block;font:600 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.rs .sm .tv b{font:700 18px "Zilla Slab",Georgia,serif}
+.rs .sm.done{background:#fafaf8}
+.rs .sm.nx{box-shadow:inset 4px 0 0 var(--rust)}
+@media(max-width:600px){.rs .sm{grid-template-columns:1fr auto}.rs .sm .tt{grid-column:1}.rs .sm .mu{grid-column:1}.rs .sm .wh{grid-column:1}.rs .sm .tv{grid-column:2;grid-row:1/span 3}}
+@media(max-width:600px){.rs table{font-size:14px}.rs th,.rs td{padding:8px}.rs .fin{font-size:20px}.rs .line .r{width:2.2em;padding:6px 2px}.rs .line .tm{font-size:15px;padding-left:10px}.rs .line .fin,.rs .line th:last-child{padding-right:10px}}
+.rs .ml{display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;padding:12px 14px;max-width:640px}
+.rs .ml .tm{font:700 17px "Zilla Slab",Georgia,serif}
+.rs .ml .fin{font:700 22px "Zilla Slab",Georgia,serif;text-align:right;font-variant-numeric:tabular-nums}
+.rs .ml .l{color:var(--mute)}
+.rs .ml .ab{font:600 12px Inter,sans-serif;color:var(--mute);margin-left:6px}
+.rs .nb a{color:var(--rust);text-decoration:none}
+.rs .nb a:hover{text-decoration:underline}
+.rs .sm .tv .pp{color:var(--rust)}
+.rs .cf{font:600 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-left:6px}
+</style>
+</head>
+<body>
+<div class="rs" id="mlv">
+ <main class="wrap">
+  <h1>MLV scores</h1>
+  <p class="sub" id="mlv-sub">Every Major League Volleyball match, with results and the full schedule.</p>
+  <div class="pills views" role="group" aria-label="View" id="mlv-views"><button data-view="scores" aria-pressed="true">Scores</button><button data-view="schedule" aria-pressed="false">Full schedule</button></div>
+  <div class="ctl">
+   <select id="mlv-season" aria-label="Season"></select>
+   <div class="pills" role="group" aria-label="Team" id="mlv-teams"></div>
+  </div>
+  <div id="mlv-body"><p class="empty">Loading…</p></div>
+  <p class="note" id="mlv-note"></p>
+ </main>
+</div>
+<script>
+(function(){
+// One file per season, written by scripts/collect_mlv.py from mlvb.com's schedule.
+var BASE='https://therotationvb.github.io/therotation-stats/';
+var SEASONS=[['2027','2027 season','mlv_schedule.json'],['2026','2026 season','mlv_schedule_2026.json']];
+if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname))BASE='';
+var $=function(id){return document.getElementById(id)};
+var esc=function(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var DATA={},season=SEASONS[0][0],team='',view='scores';
+var q=new URLSearchParams(location.search);if(SEASONS.some(function(s){return s[0]===q.get('season')}))season=q.get('season');if(q.get('view')==='schedule')view='schedule';
+function etDate(iso){return new Date(iso).toLocaleDateString('en-CA',{timeZone:'America/New_York'})}
+function day(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
+function tm(m){return m.time_tba?'Time TBA':new Date(m.start).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).replace(':00','')+' ET'}
+function md(iso){return new Date(iso).toLocaleDateString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric'})}
+function sep(m){return m.neutral?'vs.':'at'}
+function teamsOf(ms){var t={};ms.forEach(function(m){if(/^Team /.test(m.home||''))return;[m.home,m.away].forEach(function(x){if(x)t[x]=1})});return Object.keys(t).sort()}
+function pills(ms){$('mlv-teams').innerHTML=['All teams'].concat(teamsOf(ms)).map(function(t){var v=t==='All teams'?'':t;return '<button data-team="'+esc(v)+'" aria-pressed="'+(v===team)+'">'+esc(t)+'</button>'}).join('')}
+function mine(m){return !team||m.home===team||m.away===team}
+function card(m){
+ var r=m.result,hw=r.home_sets>r.away_sets;
+ function row(side,won){return '<span class="tm'+(won?'':' l')+'">'+esc(m[side])+'</span><span class="fin'+(won?'':' l')+'">'+r[side+'_sets']+'</span>'}
+ var tag=(m.stage==='postseason'?'<b>Playoffs</b> · ':'')+esc(m.event||'')+(m.event&&m.venue?' · ':'')+esc(m.venue||'');
+ return '<article class="m"><div class="tag">'+tag+'</div><div class="ml">'+row('away',!hw)+row('home',hw)+'</div>'+
+  (m.stats_url?'<p class="nb"><a href="'+esc(m.stats_url)+'" target="_blank" rel="noopener">Box score and stats on mlvb.com →</a></p>':'')+'</article>';
+}
+function render(){
+ var label=SEASONS.filter(function(s){return s[0]===season})[0][1];
+ $('mlv-season').innerHTML=SEASONS.map(function(s){return '<option value="'+s[0]+'"'+(s[0]===season?' selected':'')+'>'+s[1]+'</option>'}).join('');
+ [].forEach.call(document.querySelectorAll('#mlv-views button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.view===view))});
+ document.querySelector('#mlv h1').textContent=view==='schedule'?'MLV schedule':'MLV scores';
+ var D=DATA[season];
+ if(D===undefined){$('mlv-body').innerHTML='<p class="empty">Loading…</p>';$('mlv-teams').innerHTML='';return}
+ if(!D||!D.matches||!D.matches.length){$('mlv-teams').innerHTML='';$('mlv-body').innerHTML='<p class="empty">The MLV schedule isn\'t available right now. Try again in a few minutes.</p>';$('mlv-note').textContent='';return}
+ pills(D.matches);
+ var credit='Schedule and results: Major League Volleyball (<a href="https://mlvb.com" target="_blank" rel="noopener" style="color:inherit">mlvb.com</a>); times can change, so check MLV before a match. The Rotation is not affiliated with or endorsed by MLV.'+(D.updated?' Updated '+esc(D.updated)+'.':'');
+ if(view==='schedule')return schedule(D,label,credit);
+ var done=D.matches.filter(function(m){return m.result&&mine(m)}).sort(function(a,b){return Date.parse(b.start)-Date.parse(a.start)});
+ if(!D.matches.some(function(m){return m.result})){
+  var f=D.matches.slice().sort(function(a,b){return Date.parse(a.start)-Date.parse(b.start)})[0];
+  $('mlv-body').innerHTML='<div class="soon"><h2>The '+esc(label)+' starts '+esc(new Date(f.start).toLocaleDateString('en-US',{timeZone:'America/New_York',month:'long',day:'numeric'}))+'</h2><p>Results will show here after each match. Until then, see the full schedule.</p><button class="jump" data-view="schedule" style="margin-top:16px">See the full schedule</button></div>';
+  $('mlv-sub').textContent='Major League Volleyball '+label+': '+D.matches.length+' matches, '+md(f.start)+' to '+md(D.matches[D.matches.length-1].start)+'.';
+  $('mlv-note').innerHTML=credit;return;
+ }
+ var out='',last='';
+ done.forEach(function(m){var d=etDate(m.start);if(d!==last){out+='<h2 class="day">'+day(d)+'</h2>';last=d}out+=card(m)});
+ $('mlv-body').innerHTML=out||'<p class="empty">No results for '+esc(team)+' yet.</p>';
+ var n=D.matches.filter(function(m){return m.result}).length;
+ $('mlv-sub').textContent='Major League Volleyball '+label+': '+n+(n===1?' result':' results')+', newest first. Each match links to its box score on mlvb.com.';
+ $('mlv-note').innerHTML='Scores are sets won. '+credit;
+}
+function schedule(D,label,credit){
+ var ms=D.matches.slice().sort(function(a,b){return Date.parse(a.start)-Date.parse(b.start)});
+ var list=ms.filter(mine);
+ var now=Date.now(),next=null;list.some(function(m){if(!m.result&&!m.status&&Date.parse(m.start)+3*36e5>now){next=m.id;return true}});
+ var out='',last='';
+ list.forEach(function(m){
+  var d=etDate(m.start);
+  if(d!==last){out+=(last?'</div>':'')+'<h2 class="day">'+day(d)+'</h2><div class="sl">';last=d}
+  var r=m.result,right='';
+  if(r){var hw=r.home_sets>r.away_sets;right='<span class="fl">Final</span><b>'+esc(hw?m.home:m.away)+' '+Math.max(r.home_sets,r.away_sets)+'-'+Math.min(r.home_sets,r.away_sets)+'</b>';}
+  else if(m.status)right='<span class="fl">'+esc(m.status)+'</span>';
+  out+='<div class="sm'+(r?' done':'')+(m.id===next?' nx" id="mlv-next':'')+'"><span class="tt">'+esc(tm(m))+'</span>'+
+   '<span class="mu">'+(m.event?'<span class="ev">'+esc(m.event)+'</span>':'')+esc(m.away)+' <span class="at">'+sep(m)+'</span> '+esc(m.home)+'</span>'+
+   '<span class="tv">'+right+'</span>'+(m.venue?'<span class="wh">'+esc(m.venue)+'</span>':'')+'</div>';
+ });
+ if(last)out+='</div>';
+ $('mlv-body').innerHTML=(next?'<button class="jump" id="mlv-jump">Jump to the next match ↓</button>':'')+(out||'<p class="empty">No matches for '+esc(team)+'.</p>');
+ $('mlv-sub').textContent=team?(team+': '+list.length+' matches in the MLV '+label+'. All times Eastern.'):('Every match of the MLV '+label+': '+ms.length+' matches from '+md(ms[0].start)+' to '+md(ms[ms.length-1].start)+'. All times Eastern.'+(season==='2027'?' Playoff dates to come.':''));
+ $('mlv-note').innerHTML='Where to watch: national TV matches are on NBC, Peacock, ESPN, CBS and ION, and the rest stream on <a href="https://www.youtube.com/@majorleaguevolleyball" target="_blank" rel="noopener" style="color:inherit">MLV\'s YouTube channel</a>; see <a href="https://mlvb.com/how-to-watch" target="_blank" rel="noopener" style="color:inherit">MLV\'s how-to-watch page</a> for each match. '+credit;
+}
+function load(s){
+ if(DATA[s]!==undefined)return render();
+ render();
+ var f=SEASONS.filter(function(x){return x[0]===s})[0][2];
+ fetch(BASE+f+'?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).catch(function(){return null}).then(function(d){DATA[s]=d;render()});
+}
+$('mlv-season').addEventListener('change',function(e){season=e.target.value;team='';load(season)});
+$('mlv').addEventListener('click',function(e){var b=e.target.closest('button[data-team]');if(b){team=b.dataset.team;render();return}var v=e.target.closest('button[data-view]');if(v){view=v.dataset.view;render();return}if(e.target.closest('#mlv-jump')){var n=$('mlv-next');if(n)n.scrollIntoView({behavior:'smooth',block:'center'})}});
+load(season);
+})();
+</script>
+</body>
+</html>

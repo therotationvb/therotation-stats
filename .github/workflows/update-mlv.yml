@@ -1,0 +1,53 @@
+# MLV: schedule and finals for the MLV scores page (mlv_schedule.json).
+#
+# scripts/collect_mlv.py reads Major League Volleyball's published schedule
+# from mlvb.com, the same feed its own schedule page uses. It contacts mlvb.com
+# only when the saved file is 20+ hours old (schedule changes) or a match
+# started 3+ hours ago and has no final yet, so most runs make no request.
+# Box scores stay on mlvb.com; the page links to each match's stats page.
+# To run it now: GitHub repo -> Actions -> "Update MLV" -> Run workflow.
+name: Update MLV
+
+on:
+  schedule:
+    - cron: "50 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+env:
+  TZ: America/New_York
+  MLV_SEASON: "2027"
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      # A fresh checkout has no file dates, so "due" is decided from the data:
+      # the file's "updated" day and any started match without a final.
+      - name: Collect
+        run: python scripts/collect_mlv.py --season "$MLV_SEASON"
+
+      - name: Publish
+        run: |
+          if [ -z "$(git status --porcelain -- mlv_schedule.json)" ]; then echo "No MLV changes; nothing to publish."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add mlv_schedule.json
+          git commit -m "Update MLV data"
+          git pull --rebase
+          git push
