@@ -1,22 +1,8 @@
 {
  "season": "2027",
  "source": "Major League Volleyball (mlvb.com)",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "matches": [
-  {
-   "id": "mlv-673",
-   "start": "2027-01-08T00:00:00Z",
-   "time_tba": false,
-   "home": "Grand Rapids Rise",
-   "away": "Orlando Valkyries",
-   "home_abbr": "GR",
-   "away_abbr": "ORL",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Van Andel Arena",
-   "conference": "East"
-  },
   {
    "id": "mlv-786",
    "start": "2027-01-08T00:00:00Z",
@@ -32,18 +18,18 @@
    "conference": "East"
   },
   {
-   "id": "mlv-773",
-   "start": "2027-01-08T03:00:00Z",
+   "id": "mlv-673",
+   "start": "2027-01-08T00:00:00Z",
    "time_tba": false,
-   "home": "Los Angeles Thunder",
-   "away": "Minnesota Forge",
-   "home_abbr": "LA",
-   "away_abbr": "MIN",
+   "home": "Grand Rapids Rise",
+   "away": "Orlando Valkyries",
+   "home_abbr": "GR",
+   "away_abbr": "ORL",
    "event": null,
    "stage": "regular",
    "neutral": false,
-   "venue": "Honda Center",
-   "conference": "West"
+   "venue": "Van Andel Arena",
+   "conference": "East"
   },
   {
    "id": "mlv-741",
@@ -57,6 +43,20 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
+   "conference": "West"
+  },
+  {
+   "id": "mlv-773",
+   "start": "2027-01-08T03:00:00Z",
+   "time_tba": false,
+   "home": "Los Angeles Thunder",
+   "away": "Minnesota Forge",
+   "home_abbr": "LA",
+   "away_abbr": "MIN",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Honda Center",
    "conference": "West"
   },
   {
@@ -88,20 +88,6 @@
    "conference": "West"
   },
   {
-   "id": "mlv-799",
-   "start": "2027-01-10T00:00:00Z",
-   "time_tba": false,
-   "home": "Orlando Valkyries",
-   "away": "Indy Ignite",
-   "home_abbr": "ORL",
-   "away_abbr": "INDY",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Addition Financial Arena",
-   "conference": "East"
-  },
-  {
    "id": "mlv-787",
    "start": "2027-01-10T00:00:00Z",
    "time_tba": false,
@@ -113,6 +99,20 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
+   "conference": "East"
+  },
+  {
+   "id": "mlv-799",
+   "start": "2027-01-10T00:00:00Z",
+   "time_tba": false,
+   "home": "Orlando Valkyries",
+   "away": "Indy Ignite",
+   "home_abbr": "ORL",
+   "away_abbr": "INDY",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Addition Financial Arena",
    "conference": "East"
   },
   {
@@ -172,20 +172,6 @@
    "conference": "East"
   },
   {
-   "id": "mlv-774",
-   "start": "2027-01-16T03:00:00Z",
-   "time_tba": false,
-   "home": "Los Angeles Thunder",
-   "away": "Dallas Pulse",
-   "home_abbr": "LA",
-   "away_abbr": "DAL",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Honda Center",
-   "conference": "West"
-  },
-  {
    "id": "mlv-676",
    "start": "2027-01-16T03:00:00Z",
    "time_tba": false,
@@ -200,17 +186,17 @@
    "conference": "West"
   },
   {
-   "id": "mlv-740",
-   "start": "2027-01-17T00:00:00Z",
+   "id": "mlv-774",
+   "start": "2027-01-16T03:00:00Z",
    "time_tba": false,
-   "home": "Minnesota Forge",
-   "away": "Grand Rapids Rise",
-   "home_abbr": "MIN",
-   "away_abbr": "GR",
+   "home": "Los Angeles Thunder",
+   "away": "Dallas Pulse",
+   "home_abbr": "LA",
+   "away_abbr": "DAL",
    "event": null,
    "stage": "regular",
    "neutral": false,
-   "venue": "Grand Casino Arena",
+   "venue": "Honda Center",
    "conference": "West"
   },
   {
@@ -228,6 +214,20 @@
    "conference": "East"
   },
   {
+   "id": "mlv-740",
+   "start": "2027-01-17T00:00:00Z",
+   "time_tba": false,
+   "home": "Minnesota Forge",
+   "away": "Grand Rapids Rise",
+   "home_abbr": "MIN",
+   "away_abbr": "GR",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Grand Casino Arena",
+   "conference": "West"
+  },
+  {
    "id": "mlv-710",
    "start": "2027-01-17T20:00:00Z",
    "time_tba": false,
@@ -242,20 +242,6 @@
    "conference": "East"
   },
   {
-   "id": "mlv-677",
-   "start": "2027-01-17T23:00:00Z",
-   "time_tba": false,
-   "home": "NorCal Rumble",
-   "away": "Dallas Pulse",
-   "home_abbr": "NorCal",
-   "away_abbr": "DAL",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Tech CU Arena",
-   "conference": "West"
-  },
-  {
    "id": "mlv-689",
    "start": "2027-01-17T23:00:00Z",
    "time_tba": false,
@@ -267,6 +253,20 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
+   "conference": "West"
+  },
+  {
+   "id": "mlv-677",
+   "start": "2027-01-17T23:00:00Z",
+   "time_tba": false,
+   "home": "NorCal Rumble",
+   "away": "Dallas Pulse",
+   "home_abbr": "NorCal",
+   "away_abbr": "DAL",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Tech CU Arena",
    "conference": "West"
   },
   {
@@ -312,20 +312,6 @@
    "conference": "West"
   },
   {
-   "id": "mlv-744",
-   "start": "2027-01-23T01:00:00Z",
-   "time_tba": false,
-   "home": "Minnesota Forge",
-   "away": "NorCal Rumble",
-   "home_abbr": "MIN",
-   "away_abbr": "NorCal",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Grand Casino Arena",
-   "conference": "West"
-  },
-  {
    "id": "mlv-728",
    "start": "2027-01-23T01:00:00Z",
    "time_tba": false,
@@ -337,6 +323,20 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
+   "conference": "West"
+  },
+  {
+   "id": "mlv-744",
+   "start": "2027-01-23T01:00:00Z",
+   "time_tba": false,
+   "home": "Minnesota Forge",
+   "away": "NorCal Rumble",
+   "home_abbr": "MIN",
+   "away_abbr": "NorCal",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Grand Casino Arena",
    "conference": "West"
   },
   {
@@ -438,20 +438,6 @@
    "conference": "West"
   },
   {
-   "id": "mlv-693",
-   "start": "2027-01-30T01:00:00Z",
-   "time_tba": false,
-   "home": "Omaha Supernovas",
-   "away": "DC Flight",
-   "home_abbr": "OMA",
-   "away_abbr": "DC",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "CHI Health Center",
-   "conference": "West"
-  },
-  {
    "id": "mlv-712",
    "start": "2027-01-30T01:00:00Z",
    "time_tba": false,
@@ -464,6 +450,20 @@
    "neutral": false,
    "venue": "Fishers Event Center",
    "conference": "East"
+  },
+  {
+   "id": "mlv-693",
+   "start": "2027-01-30T01:00:00Z",
+   "time_tba": false,
+   "home": "Omaha Supernovas",
+   "away": "DC Flight",
+   "home_abbr": "OMA",
+   "away_abbr": "DC",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "CHI Health Center",
+   "conference": "West"
   },
   {
    "id": "mlv-803",
@@ -634,20 +634,6 @@
    "conference": "East"
   },
   {
-   "id": "mlv-713",
-   "start": "2027-02-07T00:00:00Z",
-   "time_tba": false,
-   "home": "Indy Ignite",
-   "away": "Grand Rapids Rise",
-   "home_abbr": "INDY",
-   "away_abbr": "GR",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fishers Event Center",
-   "conference": "East"
-  },
-  {
    "id": "mlv-806",
    "start": "2027-02-07T00:00:00Z",
    "time_tba": false,
@@ -659,6 +645,20 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
+   "conference": "East"
+  },
+  {
+   "id": "mlv-713",
+   "start": "2027-02-07T00:00:00Z",
+   "time_tba": false,
+   "home": "Indy Ignite",
+   "away": "Grand Rapids Rise",
+   "home_abbr": "INDY",
+   "away_abbr": "GR",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fishers Event Center",
    "conference": "East"
   },
   {
@@ -760,20 +760,6 @@
    "conference": "West"
   },
   {
-   "id": "mlv-791",
-   "start": "2027-02-14T00:00:00Z",
-   "time_tba": false,
-   "home": "Columbus Fury",
-   "away": "Los Angeles Thunder",
-   "home_abbr": "CLB",
-   "away_abbr": "LA",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Nationwide Arena",
-   "conference": "East"
-  },
-  {
    "id": "mlv-715",
    "start": "2027-02-14T00:00:00Z",
    "time_tba": false,
@@ -785,6 +771,20 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
+   "conference": "East"
+  },
+  {
+   "id": "mlv-791",
+   "start": "2027-02-14T00:00:00Z",
+   "time_tba": false,
+   "home": "Columbus Fury",
+   "away": "Los Angeles Thunder",
+   "home_abbr": "CLB",
+   "away_abbr": "LA",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Nationwide Arena",
    "conference": "East"
   },
   {
@@ -1012,20 +1012,6 @@
    "conference": "East"
   },
   {
-   "id": "mlv-808",
-   "start": "2027-02-26T00:00:00Z",
-   "time_tba": false,
-   "home": "Orlando Valkyries",
-   "away": "Columbus Fury",
-   "home_abbr": "ORL",
-   "away_abbr": "CLB",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Addition Financial Arena",
-   "conference": "East"
-  },
-  {
    "id": "mlv-702",
    "start": "2027-02-26T00:00:00Z",
    "time_tba": false,
@@ -1040,17 +1026,17 @@
    "conference": "East"
   },
   {
-   "id": "mlv-755",
-   "start": "2027-02-27T01:00:00Z",
-   "time_tba": true,
-   "home": "DC Flight",
-   "away": "Minnesota Forge",
-   "home_abbr": "DC",
-   "away_abbr": "MIN",
+   "id": "mlv-808",
+   "start": "2027-02-26T00:00:00Z",
+   "time_tba": false,
+   "home": "Orlando Valkyries",
+   "away": "Columbus Fury",
+   "home_abbr": "ORL",
+   "away_abbr": "CLB",
    "event": null,
    "stage": "regular",
    "neutral": false,
-   "venue": "The Anthem",
+   "venue": "Addition Financial Arena",
    "conference": "East"
   },
   {
@@ -1068,17 +1054,17 @@
    "conference": "East"
   },
   {
-   "id": "mlv-717",
-   "start": "2027-02-28T20:00:00Z",
-   "time_tba": false,
-   "home": "Indy Ignite",
-   "away": "Columbus Fury",
-   "home_abbr": "INDY",
-   "away_abbr": "CLB",
+   "id": "mlv-755",
+   "start": "2027-02-27T01:00:00Z",
+   "time_tba": true,
+   "home": "DC Flight",
+   "away": "Minnesota Forge",
+   "home_abbr": "DC",
+   "away_abbr": "MIN",
    "event": null,
    "stage": "regular",
    "neutral": false,
-   "venue": "Fishers Event Center",
+   "venue": "The Anthem",
    "conference": "East"
   },
   {
@@ -1093,6 +1079,20 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
+   "conference": "East"
+  },
+  {
+   "id": "mlv-717",
+   "start": "2027-02-28T20:00:00Z",
+   "time_tba": false,
+   "home": "Indy Ignite",
+   "away": "Columbus Fury",
+   "home_abbr": "INDY",
+   "away_abbr": "CLB",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fishers Event Center",
    "conference": "East"
   },
   {
@@ -1362,20 +1362,6 @@
    "conference": "East"
   },
   {
-   "id": "mlv-735",
-   "start": "2027-03-14T19:00:00Z",
-   "time_tba": false,
-   "home": "Dallas Pulse",
-   "away": "Vegas Thrill",
-   "home_abbr": "DAL",
-   "away_abbr": "Vegas Thrill",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fifth Third Arena",
-   "conference": "West"
-  },
-  {
    "id": "mlv-814",
    "start": "2027-03-14T19:00:00Z",
    "time_tba": false,
@@ -1388,6 +1374,20 @@
    "neutral": false,
    "venue": "Addition Financial Arena",
    "conference": "East"
+  },
+  {
+   "id": "mlv-735",
+   "start": "2027-03-14T19:00:00Z",
+   "time_tba": false,
+   "home": "Dallas Pulse",
+   "away": "Vegas Thrill",
+   "home_abbr": "DAL",
+   "away_abbr": "Vegas Thrill",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fifth Third Arena",
+   "conference": "West"
   },
   {
    "id": "mlv-782",
@@ -1923,7 +1923,7 @@
   },
   {
    "id": "mlv-766",
-   "start": "2027-04-15T00:00:00Z",
+   "start": "2027-04-14T23:00:00Z",
    "time_tba": false,
    "home": "DC Flight",
    "away": "Omaha Supernovas",
@@ -2185,8 +2185,9 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-dallas-pulse-04-24-2027"
   }
  ],
- "checked": "2026-12-22T22:31:44+00:00"
+ "checked": "2026-12-23T23:33:23+00:00"
 }
