@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "window": "Dec. 7-21, 2026",
  "players": [
   {
@@ -735,14 +735,14 @@
    "pos": "OH",
    "year": "So.",
    "from": "Baylor",
-   "to": null,
-   "status": "entered",
+   "to": "Wisconsin",
+   "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-24",
    "note": "First-team All-Big 12 in both seasons at Baylor",
-   "source": "https://baylorlariat.com/2026/12/09/baylor-volleyball-loses-rakhmanchik-4-others-to-transfer-portal/",
-   "sourceType": "news",
-   "sourceName": "The Baylor Lariat"
+   "source": "https://uwbadgers.com/news/2026/12/24/volleyball-signs-all-american-rakhmanchik",
+   "sourceType": "school",
+   "sourceName": "Wisconsin Athletics"
   },
   {
    "name": "Bailey Warren",
@@ -780,11 +780,11 @@
    "to": "Vanderbilt",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-23",
    "note": "2026 Big 12 All-Rookie Team",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://vucommodores.com/news/2026/12/23/volleyball-welcomes-nadiya-johnson",
+   "sourceType": "school",
+   "sourceName": "Vanderbilt Athletics"
   },
   {
    "name": "Addison Massey",
@@ -2219,14 +2219,14 @@
    "pos": "OH",
    "year": null,
    "from": "Charlotte",
-   "to": null,
-   "status": "entered",
+   "to": "Wofford",
+   "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-18",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://woffordterriers.com/news/2026/12/21/volleyball-adds-one-transfer-signee.aspx",
+   "sourceType": "school",
+   "sourceName": "Wofford Athletics"
   },
   {
    "name": "Sara Marinkovic",
@@ -2950,11 +2950,11 @@
    "to": "Illinois",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-23",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://fightingillini.com/news/2026/12/23/pereles-signs-with-illinois-volleyball-will-join-team-in-january",
+   "sourceType": "school",
+   "sourceName": "Illinois Athletics"
   },
   {
    "name": "Emily Melton",
@@ -2978,11 +2978,11 @@
    "to": "Colorado State",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-21",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://csurams.com/news/2026/12/21/volleyball-kohan-replenishes-roster-through-portal",
+   "sourceType": "school",
+   "sourceName": "Colorado State Athletics"
   },
   {
    "name": "Reese Betschart",
@@ -3062,11 +3062,11 @@
    "to": "Baylor",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-22",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://baylorbears.com/news/2026/12/22/volleyball-baylor-vbs-adds-mamie-krubally-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "Baylor Athletics"
   },
   {
    "name": "Kaylie Jensen",
@@ -3174,11 +3174,11 @@
    "to": "Eastern Kentucky",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-21",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://ekusports.com/news/2026/12/21/volleyball-eku-adds-6-foot-2-middle-blocker-from-transfer-portal.aspx",
+   "sourceType": "school",
+   "sourceName": "Eastern Kentucky Athletics"
   },
   {
    "name": "Chloe Garcia",
@@ -4098,11 +4098,11 @@
    "to": "Sacramento State",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-22",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://hornetsports.com/news/2026/12/22/volleyball-volleyball-signs-iu-indy-setter-lexi-grissett.aspx",
+   "sourceType": "school",
+   "sourceName": "Sacramento State Athletics"
   },
   {
    "name": "Jillian Tippmann",
@@ -4352,9 +4352,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://unlvrebels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "UNLV Athletics (roster)"
   },
   {
    "name": "Kinley Elms",
@@ -5388,9 +5388,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://unlvrebels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "UNLV Athletics (roster)"
   },
   {
    "name": "Alaina Walker",
@@ -5778,11 +5778,11 @@
    "to": "College of Charleston",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-18",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://cofcsports.com/news/2026/12/18/volleyball-tyne-ross-signs-with-cougars",
+   "sourceType": "school",
+   "sourceName": "College of Charleston Athletics"
   },
   {
    "name": "Daja Warren",
@@ -6354,9 +6354,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://gculopes.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "Grand Canyon Athletics (roster)"
   },
   {
    "name": "Olivia Burns",
@@ -7012,9 +7012,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://unlvrebels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "UNLV Athletics (roster)"
   },
   {
    "name": "Lauren Hubert",
@@ -8012,17 +8012,17 @@
   },
   {
    "name": "Kenna Buchanan",
-   "pos": "OH",
+   "pos": "DS",
    "year": null,
    "from": "Texas A&M-Corpus Christi",
    "to": "SMU",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-19",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://smumustangs.com/news/2026/12/19/volleyball-mustangs-add-hunter-victoriano-and-buchanan-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "SMU Athletics"
   },
   {
    "name": "Erin Herrmann",
@@ -8132,9 +8132,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://unlvrebels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "UNLV Athletics (roster)"
   },
   {
    "name": "Ally Adair",
@@ -8158,11 +8158,11 @@
    "to": "Wake Forest",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-16",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://godeacs.com/news/2026/12/16/womens-volleyball-wake-forest-announces-addition-of-graduate-transfer-brooke-bentke",
+   "sourceType": "school",
+   "sourceName": "Wake Forest Athletics"
   },
   {
    "name": "Ameena Campbell",
@@ -8718,11 +8718,11 @@
    "to": "San Diego",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-17",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://usdtoreros.com/news/2026/12/17/womens-volleyball-rheanna-deen-jackson-added-to-san-diego-volleyball-roster",
+   "sourceType": "school",
+   "sourceName": "San Diego Athletics"
   },
   {
    "name": "Jaida Harris",
@@ -9600,11 +9600,11 @@
    "to": "Ole Miss",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-21",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://olemisssports.com/news/2026/12/21/volleyball-inks-all-big-east-honoree-margo-kemp-as-transfer",
+   "sourceType": "school",
+   "sourceName": "Ole Miss Athletics"
   },
   {
    "name": "Quinci Thomas",
@@ -9798,9 +9798,9 @@
    "entered": "2026-12-17",
    "committed": null,
    "note": "Per a source; Texas has not confirmed",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://goheels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "North Carolina Athletics (roster)"
   },
   {
    "name": "Destiny Ndam-Simpson",
@@ -9838,11 +9838,11 @@
    "to": "Wake Forest",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-16",
    "note": "Announced intent to transfer",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://godeacs.com/news/2026/12/16/womens-volleyball-demon-deacons-sign-opposite-hitter-renee-jones",
+   "sourceType": "school",
+   "sourceName": "Wake Forest Athletics"
   },
   {
    "name": "Kristen Dear",
@@ -9880,11 +9880,11 @@
    "to": "South Dakota State",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-22",
    "note": "Announced intent to transfer",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://gojacks.com/news/2026/12/22/womens-volleyball-volleyball-announces-addition-of-hayden-reeder",
+   "sourceType": "school",
+   "sourceName": "South Dakota State Athletics"
   },
   {
    "name": "Maya Flemister",
@@ -10470,9 +10470,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://throughthephog.com/matt-ulmer-continues-to-find-wins-in-the-transfer-portal-for-kansas-volleyball",
+   "sourceType": "news",
+   "sourceName": "Through the Phog"
   },
   {
    "name": "Hazel Alevok",
@@ -10512,9 +10512,9 @@
    "entered": null,
    "committed": null,
    "note": "One season of eligibility left; came to Wisconsin from UC Santa Barbara",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://big10central.com/school/wisconsin/former-wisconsin-volleyball-hitter-staying-in-big-ten-after-entering-transfer-portal/article_45062714-696c-597d-8086-bb05dd3fa6c9.html",
+   "sourceType": "news",
+   "sourceName": "Big Ten Central (Lee)"
   },
   {
    "name": "Emeli Muagututi'a",
@@ -10692,11 +10692,11 @@
    "to": "Ohio State",
    "status": "committed",
    "entered": "2026-12-06",
-   "committed": null,
+   "committed": "2026-12-24",
    "note": "Announced on Instagram",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://ohiostatebuckeyes.com/news/2026/12/24/womens-volleyball-buckeyes-sign-ma-va-schalk-and-milica-vidacic",
+   "sourceType": "school",
+   "sourceName": "Ohio State Athletics"
   },
   {
    "name": "Nadi'ya Shelby",
@@ -10767,6 +10767,468 @@
    "source": "https://gophersports.com/news/2026/12/23/volleyball-minnesota-adds-ohio-state-transfer-to-2027-roster",
    "sourceType": "school",
    "sourceName": "Minnesota Athletics"
+  },
+  {
+   "name": "Kaleigh Palmer",
+   "pos": "OPP",
+   "year": "Gr.",
+   "from": "Alabama",
+   "to": "Virginia",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-21",
+   "note": "Graduate transfer; four seasons at Alabama",
+   "source": "https://virginiasports.com/news/2026/12/21/virginia-adds-alabama-graduate-transfer-kaleigh-palmer",
+   "sourceType": "school",
+   "sourceName": "Virginia Athletics"
+  },
+  {
+   "name": "Romani Thurman",
+   "pos": "OPP",
+   "year": null,
+   "from": "Arkansas",
+   "to": "Alabama",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-22",
+   "note": "198 kills in 2026",
+   "source": "https://rolltide.com/news/2026/12/22/alabama-volleyball-signs-three-transfers-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "Alabama Athletics"
+  },
+  {
+   "name": "Layla Smith",
+   "pos": "MB",
+   "year": null,
+   "from": "Arkansas",
+   "to": "Alabama",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-22",
+   "note": "Led Arkansas with 100 total blocks in 2026",
+   "source": "https://rolltide.com/news/2026/12/22/alabama-volleyball-signs-three-transfers-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "Alabama Athletics"
+  },
+  {
+   "name": "Shanelle Puetz",
+   "pos": "S",
+   "year": null,
+   "from": "Auburn",
+   "to": "Alabama",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-22",
+   "note": "Previously at Florida Gulf Coast",
+   "source": "https://rolltide.com/news/2026/12/22/alabama-volleyball-signs-three-transfers-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "Alabama Athletics"
+  },
+  {
+   "name": "Maéva Schalk",
+   "pos": "OH",
+   "year": "So.",
+   "from": "Arizona State",
+   "to": "Ohio State",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-24",
+   "note": "French national team alternate at the 2024 Olympics",
+   "source": "https://ohiostatebuckeyes.com/news/2026/12/24/womens-volleyball-buckeyes-sign-ma-va-schalk-and-milica-vidacic",
+   "sourceType": "school",
+   "sourceName": "Ohio State Athletics"
+  },
+  {
+   "name": "Maju Hildebrand",
+   "pos": "OPP",
+   "year": "Fr.",
+   "from": "Florida Gulf Coast",
+   "to": "San Diego",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-12",
+   "note": "2026 ASUN Freshman of the Year",
+   "source": "https://usdtoreros.com/news/2026/12/12/womens-volleyball-maju-hildebrand-added-to-san-diego-volleyball-roster",
+   "sourceType": "school",
+   "sourceName": "San Diego Athletics"
+  },
+  {
+   "name": "Nenu Kpea",
+   "pos": "MB",
+   "year": null,
+   "from": "Florida State",
+   "to": "Baylor",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-16",
+   "note": "Two seasons at Florida State",
+   "source": "https://baylorbears.com/news/2026/12/16/volleyball-baylor-vbs-signs-middle-blocker-nenu-kpea",
+   "sourceType": "school",
+   "sourceName": "Baylor Athletics"
+  },
+  {
+   "name": "Arissa Smith",
+   "pos": "MB",
+   "year": "Gr.",
+   "from": "Rice",
+   "to": "Creighton",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-23",
+   "note": "Over 500 career kills and 300 blocks",
+   "source": "https://gocreighton.com/news/2026/12/23/volleyball-adds-rice-graduate-arissa-smith",
+   "sourceType": "school",
+   "sourceName": "Creighton Athletics"
+  },
+  {
+   "name": "Nikolija Bulatovic",
+   "pos": "S",
+   "year": "Fr.",
+   "from": "Iowa",
+   "to": "South Dakota",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-18",
+   "note": null,
+   "source": "https://goyotes.com/news/2026/12/18/womens-volleyball-setter-nikolija-bulatovic-signs-with-coyote-volleyball.aspx",
+   "sourceType": "school",
+   "sourceName": "South Dakota Athletics"
+  },
+  {
+   "name": "Noella Obi",
+   "pos": "MB",
+   "year": null,
+   "from": "Mississippi State",
+   "to": "James Madison",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-22",
+   "note": null,
+   "source": "https://jmusports.com/news/2026/12/22/jmu-volleyball-adds-two-new-dukes",
+   "sourceType": "school",
+   "sourceName": "James Madison Athletics"
+  },
+  {
+   "name": "Mia Tuman",
+   "pos": "S",
+   "year": "5th yr",
+   "from": "Ohio State",
+   "to": "UCF",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-12",
+   "note": "Seventh in Ohio State history with 3,347 career assists",
+   "source": "https://ucfknights.com/news/2026/12/12/volleyball-inks-ohio-state-transfer-mia-tuman-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "UCF Athletics"
+  },
+  {
+   "name": "Holley McFadden",
+   "pos": "MB",
+   "year": null,
+   "from": "Oregon",
+   "to": "Ole Miss",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-22",
+   "note": "Three seasons of eligibility left",
+   "source": "https://olemisssports.com/news/2026/12/22/volleyball-lands-holley-mcfadden-as-transfer",
+   "sourceType": "school",
+   "sourceName": "Ole Miss Athletics"
+  },
+  {
+   "name": "Carmel Vares",
+   "pos": "OPP",
+   "year": null,
+   "from": "Iowa",
+   "to": "Colorado State",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-21",
+   "note": "483 career kills",
+   "source": "https://csurams.com/news/2026/12/21/volleyball-kohan-replenishes-roster-through-portal",
+   "sourceType": "school",
+   "sourceName": "Colorado State Athletics"
+  },
+  {
+   "name": "Joslyn Richardson",
+   "pos": "DS",
+   "year": "5th yr",
+   "from": "South Dakota State",
+   "to": "Colorado State",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-21",
+   "note": "1,049 career digs",
+   "source": "https://csurams.com/news/2026/12/21/volleyball-kohan-replenishes-roster-through-portal",
+   "sourceType": "school",
+   "sourceName": "Colorado State Athletics"
+  },
+  {
+   "name": "Kaitlyn Barnes",
+   "pos": "DS",
+   "year": null,
+   "from": "Southern Utah",
+   "to": "UAB",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-17",
+   "note": null,
+   "source": "https://uabsports.com/news/2026/12/17/womens-volleyball-volleyball-adds-transfer-kaitlyn-barnes",
+   "sourceType": "school",
+   "sourceName": "UAB Athletics"
+  },
+  {
+   "name": "Madi Victoriano",
+   "pos": "S",
+   "year": "Fr.",
+   "from": "Vanderbilt",
+   "to": "SMU",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-19",
+   "note": "Four years of eligibility left",
+   "source": "https://smumustangs.com/news/2026/12/19/volleyball-mustangs-add-hunter-victoriano-and-buchanan-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "SMU Athletics"
+  },
+  {
+   "name": "Izzy Mishler",
+   "pos": "MB",
+   "year": null,
+   "from": "Virginia Tech",
+   "to": "Wake Forest",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-23",
+   "note": "Two years of eligibility left",
+   "source": "https://godeacs.com/news/2026/12/23/womens-volleyball-deacs-bolster-middle-blocker-position-with-signing-of-izzy-mishler",
+   "sourceType": "school",
+   "sourceName": "Wake Forest Athletics"
+  },
+  {
+   "name": "Sophie Taylor",
+   "pos": "OH",
+   "year": "Fr.",
+   "from": "Ole Miss",
+   "to": "Radford",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-22",
+   "note": null,
+   "source": "https://radfordathletics.com/news/2026/12/22/radford-volleyball-inks-taylor-to-2027-squad",
+   "sourceType": "school",
+   "sourceName": "Radford Athletics"
+  },
+  {
+   "name": "Peyton Devlin",
+   "pos": "OH",
+   "year": null,
+   "from": "Northern Arizona",
+   "to": "Weber State",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-16",
+   "note": null,
+   "source": "https://weberstatesports.com/news/2026/12/16/womens-volleyball-weber-state-volleyball-adds-arizona-native-peyton-devlin",
+   "sourceType": "school",
+   "sourceName": "Weber State Athletics"
+  },
+  {
+   "name": "Sienna Cozza",
+   "pos": "S",
+   "year": null,
+   "from": "North Carolina",
+   "to": "West Virginia",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-09",
+   "note": "426 assists in 2026",
+   "source": "https://wvusports.com/news/2026/12/9/volleyball-greeny-adds-setter-sienna-cozza",
+   "sourceType": "school",
+   "sourceName": "West Virginia Athletics"
+  },
+  {
+   "name": "Kiera Hamilton",
+   "pos": "OH",
+   "year": "So.",
+   "from": "George Mason",
+   "to": "Colorado",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-14",
+   "note": "2026 Atlantic 10 Player of the Year",
+   "source": "https://cubuffs.com/news/2026/12/14/colorado-volleyball-adds-hamilton-paris-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "Colorado Athletics"
+  },
+  {
+   "name": "Kylie Munday",
+   "pos": "S",
+   "year": null,
+   "from": "San Diego",
+   "to": "USC",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Two-time WCC Setter of the Year",
+   "source": "https://cdapress.com/news/2026/dec/24/the-front-row-with-mark-nelke-kylie-munday-once-a-trojan-once-again-a-trojan/",
+   "sourceType": "news",
+   "sourceName": "Coeur d'Alene Press"
+  },
+  {
+   "name": "Logan Bell",
+   "pos": "OH",
+   "year": null,
+   "from": "Kansas",
+   "to": "Washington",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://throughthephog.com/kansas-volleyball-loses-key-member-of-the-rotation-with-logan-bell-heading-to-washington",
+   "sourceType": "news",
+   "sourceName": "Through the Phog"
+  },
+  {
+   "name": "McKenzie Berg",
+   "pos": "OH",
+   "year": null,
+   "from": "TCU",
+   "to": "Arkansas",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on Arkansas' spring 2027 roster",
+   "source": "https://arkansasrazorbacks.com/sports/w-volley/roster",
+   "sourceType": "school",
+   "sourceName": "Arkansas Athletics (roster)"
+  },
+  {
+   "name": "Willow Weninger",
+   "pos": "OPP",
+   "year": null,
+   "from": "Georgia Tech",
+   "to": "Arkansas",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on Arkansas' spring 2027 roster",
+   "source": "https://arkansasrazorbacks.com/sports/w-volley/roster",
+   "sourceType": "school",
+   "sourceName": "Arkansas Athletics (roster)"
+  },
+  {
+   "name": "Dylan Gilkey",
+   "pos": "S",
+   "year": null,
+   "from": "Texas State",
+   "to": "Arkansas",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on Arkansas' spring 2027 roster",
+   "source": "https://arkansasrazorbacks.com/sports/w-volley/roster",
+   "sourceType": "school",
+   "sourceName": "Arkansas Athletics (roster)"
+  },
+  {
+   "name": "Willow Watson",
+   "pos": "OPP",
+   "year": null,
+   "from": "Portland State",
+   "to": "UNLV",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on UNLV's 2027 roster",
+   "source": "https://unlvrebels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "UNLV Athletics (roster)"
+  },
+  {
+   "name": "Rayishon Jackman",
+   "pos": "OH",
+   "year": null,
+   "from": "Alabama A&M",
+   "to": "UNLV",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on UNLV's 2027 roster",
+   "source": "https://unlvrebels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "UNLV Athletics (roster)"
+  },
+  {
+   "name": "Lexie Mason",
+   "pos": "MB",
+   "year": null,
+   "from": "Florida State",
+   "to": "UNLV",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on UNLV's 2027 roster",
+   "source": "https://unlvrebels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "UNLV Athletics (roster)"
+  },
+  {
+   "name": "Eva Rovello",
+   "pos": "S",
+   "year": null,
+   "from": "Coppin State",
+   "to": "VCU",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on VCU's 2027 roster",
+   "source": "https://vcuathletics.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "VCU Athletics (roster)"
+  },
+  {
+   "name": "Kiylah Presley",
+   "pos": "OPP",
+   "year": null,
+   "from": "Arizona State",
+   "to": "Grand Canyon",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on Grand Canyon's roster",
+   "source": "https://gculopes.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "Grand Canyon Athletics (roster)"
+  },
+  {
+   "name": "Grace Carroll",
+   "pos": "OPP",
+   "year": null,
+   "from": "Baylor",
+   "to": "North Carolina",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on North Carolina's spring 2027 roster",
+   "source": "https://goheels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "North Carolina Athletics (roster)"
+  },
+  {
+   "name": "Gigi Artiles",
+   "pos": "OH",
+   "year": null,
+   "from": "Georgia",
+   "to": "North Carolina",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": "Listed on North Carolina's spring 2027 roster",
+   "source": "https://goheels.com/sports/womens-volleyball/roster",
+   "sourceType": "school",
+   "sourceName": "North Carolina Athletics (roster)"
   }
  ]
 }
