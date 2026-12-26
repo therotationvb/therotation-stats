@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "window": "Dec. 7-21, 2026",
  "players": [
   {
@@ -21,14 +21,14 @@
    "pos": "OH",
    "year": "So.",
    "from": "Illinois",
-   "to": "ASU",
+   "to": "Arizona State",
    "status": "committed",
    "entered": null,
    "committed": null,
    "note": "AVCA All-Midwest Region first team",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://thesundevils.com/news/2026/12/22/volleyball-success-results-in-another-great-season-of-support-from-fans",
+   "sourceType": "school",
+   "sourceName": "Arizona State Athletics"
   },
   {
    "name": "Sophi Randall",
@@ -11229,6 +11229,48 @@
    "source": "https://goheels.com/sports/womens-volleyball/roster",
    "sourceType": "school",
    "sourceName": "North Carolina Athletics (roster)"
+  },
+  {
+   "name": "Madi Benne",
+   "pos": "L",
+   "year": null,
+   "from": "Arkansas",
+   "to": "Arizona State",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://thesundevils.com/news/2026/12/22/volleyball-success-results-in-another-great-season-of-support-from-fans",
+   "sourceType": "school",
+   "sourceName": "Arizona State Athletics"
+  },
+  {
+   "name": "Eva Rohrbach",
+   "pos": "MB",
+   "year": "5th yr",
+   "from": "Maryland",
+   "to": "Arizona State",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://thesundevils.com/news/2026/12/22/volleyball-success-results-in-another-great-season-of-support-from-fans",
+   "sourceType": "school",
+   "sourceName": "Arizona State Athletics"
+  },
+  {
+   "name": "Ellie Pate",
+   "pos": "OH",
+   "year": "Gr.",
+   "from": "East Carolina",
+   "to": "Mississippi State",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://hailstate.com/sports/womens-volleyball/roster/2027",
+   "sourceType": "school",
+   "sourceName": "Mississippi State Athletics"
   }
  ]
 }
