@@ -1,0 +1,22 @@
+{
+"_how": "One line per story: the last part of its address, then what it links to. t: pro or college. v: videos [YouTube id, label]. m: matches [id, label]; an LOVB id comes from pro_scores.json, a college id from bracket.json, or give a page such as /mlv-scores. Leave v or m out when there is none.",
+"stories": {
+"skyler-pierce-fresh-start-minnesota": {"t":"college"},
+"lovb-nebraska-beats-san-francisco-home-opener": {"t":"pro","v":[["lm8mzcwjji0","Nebraska rolls on, 28 min"]],"m":[["261223-sf-neb","Nebraska 3, San Francisco 1"]]},
+"lovb-minnesota-beats-miami-home-opener": {"t":"pro","v":[["gnvsTcBkJCs","Minnesota wins the expansion clash, 6 min"]],"m":[["261222-mia-min","Minnesota 3, Miami 1"]]},
+"lovb-nebraska-beats-madison-opener": {"t":"pro","v":[["jU7_4qf6Lno","Nebraska closes on a 6-0 run, 31 min"]],"m":[["261221-neb-mad","Nebraska 3, Madison 1"]]},
+"pitt-beats-louisville-first-national-title": {"t":"college","v":[["fV8yRrsY-6A","Pitt ends the drought, 51 min"]],"m":[["601","Pitt 3, Louisville 1"]]},
+"lovb-atlanta-sweeps-sf-signal": {"t":"pro","v":[["PCpoJVmtpI0","Atlanta sweeps the Signal, short clip"]],"m":[["261219-sf-atl","Atlanta 3, San Francisco 0"]]},
+"lovb-la-orbit-sweeps-houston-debut": {"t":"pro","v":[["EnQa7-y8kzw","Was LA's sweep of Houston really a sweep? 13 min"]],"m":[["261218-la-htx","Los Angeles 3, Houston 0"]]},
+"lovb-nebraska-sweeps-austin-opener": {"t":"pro","v":[["mAdKrQ4-Bg4","Nebraska sweeps Austin, 3 min"]],"m":[["261216-neb-atx","Nebraska 3, Austin 0"]]},
+"lovb-season-3-preview": {"t":"pro","m":[["/pro-scores#schedule","LOVB schedule and results"]]},
+"final-four-is-set-pitt-louisville-wisconsin-penn-state": {"t":"college","v":[["ZMwwyGDCZO4","Final Four preview, 22 min"]],"m":[["501","Louisville 3, Penn State 0"],["502","Pitt 3, Wisconsin 1"]]},
+"competition-perseverance-respect-sweet-16-three-words": {"t":"college","v":[["QL4SU8i0fYI","Louisville and Tennessee, 6 min"],["FB2tX8Tq2bY","SMU and Arizona State, 2 min"]],"m":[["/bracket","Every Sweet 16 score"]]},
+"star-city-grit-raegan-burns-tennessee-louisville-sweet-16": {"t":"college","v":[["11s1tsbEYSk","Sweet 16 preview, 8 min"]],"m":[["304","Louisville 3, Tennessee 2"]]},
+"born-for-this-lulu-pouha-byu-florida-sweet-16": {"t":"college","v":[["6zSoR5nmQcc","Lulu Po'uha is the X factor, short clip"]],"m":[["307","Florida 3, BYU 0"]]},
+"game-of-the-weekend-smu-survives-and-advances": {"t":"college","v":[["HZaPlw7VsbI","SMU survives and advances, 9 min"]],"m":[["205","SMU 3, Illinois 2"]]},
+"eku-pushes-its-streak-to-24-ousts-baylor-in-five-sets": {"t":"college","m":[["119","Eastern Kentucky 3, Baylor 2"]]},
+"the-heels-survive-resilience-or-cause-for-concern": {"t":"college","m":[["114","North Carolina 3, Wright State 2"]]},
+"six-rotations-ncaa-tournament-preview": {"t":"college","m":[["/bracket","How the tournament ended"]]}
+}
+}
