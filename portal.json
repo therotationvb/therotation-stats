@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "window": "Dec. 7-21, 2026",
  "players": [
   {
@@ -10717,14 +10717,14 @@
    "pos": "OH",
    "year": "Gr.",
    "from": "Florida",
-   "to": null,
-   "status": "entered",
+   "to": "Arizona",
+   "status": "committed",
    "entered": "2026-12-21",
    "committed": null,
-   "note": "Announced on Instagram after graduating from Florida",
-   "source": "https://www.wruf.com/headlines/2026/12/23/trio-of-former-uf-volleyball-players-make-commitments-via-portal/",
+   "note": "Reported by Arizona Desert Swarm, citing sources; not yet announced by Arizona",
+   "source": "https://www.azdesertswarm.com/volleyball/87407/arizona-wildcats-volleyball-transfer-sign-commit-madkin-portal",
    "sourceType": "news",
-   "sourceName": "WRUF"
+   "sourceName": "Arizona Desert Swarm (SB Nation)"
   },
   {
    "name": "Bianca Mumcular",
@@ -11369,6 +11369,20 @@
    "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
    "sourceType": "tracker",
    "sourceName": "Volleyball on SI"
+  },
+  {
+   "name": "Avery Stones",
+   "pos": "OH",
+   "year": null,
+   "from": "Kansas State",
+   "to": "BYU",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-26",
+   "note": "Two seasons at Kansas State; three years of eligibility left",
+   "source": "https://byucougars.com/news/2026/12/26/byu-inks-transfer-pin-avery-stones",
+   "sourceType": "school",
+   "sourceName": "BYU Athletics"
   }
  ]
 }
