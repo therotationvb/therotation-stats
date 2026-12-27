@@ -677,8 +677,8 @@
    "away": "Miami",
    "week": 6,
    "event": null,
-   "venue": null,
-   "city": null,
+   "venue": "Target Center",
+   "city": "Minneapolis, MN",
    "watch": {
     "label": "Fandango",
     "url": "https://athome.fandango.com/content/browse/home"
