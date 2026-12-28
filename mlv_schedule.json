@@ -1,7 +1,7 @@
 {
  "season": "2027",
  "source": "Major League Volleyball (mlvb.com)",
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "matches": [
   {
    "id": "mlv-786",
@@ -15,7 +15,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-columbus-fury-01-07-2027"
   },
   {
    "id": "mlv-673",
@@ -29,21 +30,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-741",
-   "start": "2027-01-08T03:00:00Z",
-   "time_tba": false,
-   "home": "Vegas Thrill",
-   "away": "Omaha Supernovas",
-   "home_abbr": "Vegas Thrill",
-   "away_abbr": "OMA",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-grand-rapids-rise-01-07-2027"
   },
   {
    "id": "mlv-773",
@@ -57,7 +45,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-los-angeles-thunder-01-07-2027"
+  },
+  {
+   "id": "mlv-741",
+   "start": "2027-01-08T03:00:00Z",
+   "time_tba": false,
+   "home": "Vegas Thrill",
+   "away": "Omaha Supernovas",
+   "home_abbr": "Vegas Thrill",
+   "away_abbr": "OMA",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Lee's Family Forum",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-vegas-thrill-01-07-2027"
   },
   {
    "id": "mlv-727",
@@ -71,7 +75,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-dallas-pulse-01-08-2027"
   },
   {
    "id": "mlv-688",
@@ -85,21 +90,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
-  },
-  {
-   "id": "mlv-787",
-   "start": "2027-01-10T00:00:00Z",
-   "time_tba": false,
-   "home": "Columbus Fury",
-   "away": "DC Flight",
-   "home_abbr": "CLB",
-   "away_abbr": "DC",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-omaha-supernovas-01-09-2027"
   },
   {
    "id": "mlv-799",
@@ -113,7 +105,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-orlando-valkyries-01-09-2027"
+  },
+  {
+   "id": "mlv-787",
+   "start": "2027-01-10T00:00:00Z",
+   "time_tba": false,
+   "home": "Columbus Fury",
+   "away": "DC Flight",
+   "home_abbr": "CLB",
+   "away_abbr": "DC",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Nationwide Arena",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-columbus-fury-01-09-2027"
   },
   {
    "id": "mlv-675",
@@ -127,7 +135,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-norcal-rumble-01-10-2027"
   },
   {
    "id": "mlv-743",
@@ -141,7 +150,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-vegas-thrill-01-10-2027"
   },
   {
    "id": "mlv-800",
@@ -155,7 +165,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-grand-rapids-rise-01-14-2027"
   },
   {
    "id": "mlv-745",
@@ -169,7 +180,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-dc-flight-01-15-2027"
   },
   {
    "id": "mlv-676",
@@ -183,7 +195,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-norcal-rumble-01-15-2027"
   },
   {
    "id": "mlv-774",
@@ -197,7 +210,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-los-angeles-thunder-01-15-2027"
   },
   {
    "id": "mlv-801",
@@ -211,7 +225,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-orlando-valkyries-01-16-2027"
   },
   {
    "id": "mlv-740",
@@ -225,7 +240,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-minnesota-forge-01-16-2027"
   },
   {
    "id": "mlv-710",
@@ -239,7 +255,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-indy-ignite-01-17-2027"
   },
   {
    "id": "mlv-689",
@@ -253,7 +270,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-omaha-supernovas-01-17-2027"
   },
   {
    "id": "mlv-677",
@@ -267,7 +285,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-norcal-rumble-01-17-2027"
   },
   {
    "id": "mlv-742",
@@ -281,7 +300,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-minnesota-forge-01-18-2027"
   },
   {
    "id": "mlv-690",
@@ -295,7 +315,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-atlanta-vibe-01-21-2027"
   },
   {
    "id": "mlv-775",
@@ -309,21 +330,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
-  },
-  {
-   "id": "mlv-728",
-   "start": "2027-01-23T01:00:00Z",
-   "time_tba": false,
-   "home": "Dallas Pulse",
-   "away": "Omaha Supernovas",
-   "home_abbr": "DAL",
-   "away_abbr": "OMA",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-los-angeles-thunder-01-21-2027"
   },
   {
    "id": "mlv-744",
@@ -337,7 +345,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-minnesota-forge-01-22-2027"
+  },
+  {
+   "id": "mlv-728",
+   "start": "2027-01-23T01:00:00Z",
+   "time_tba": false,
+   "home": "Dallas Pulse",
+   "away": "Omaha Supernovas",
+   "home_abbr": "DAL",
+   "away_abbr": "OMA",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fifth Third Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-dallas-pulse-01-22-2027"
   },
   {
    "id": "mlv-790",
@@ -351,7 +375,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-columbus-fury-01-23-2027"
   },
   {
    "id": "mlv-804",
@@ -365,7 +390,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-orlando-valkyries-01-24-2027"
   },
   {
    "id": "mlv-691",
@@ -379,7 +405,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-omaha-supernovas-01-24-2027"
   },
   {
    "id": "mlv-678",
@@ -393,7 +420,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-norcal-rumble-01-26-2027"
   },
   {
    "id": "mlv-692",
@@ -407,7 +435,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-atlanta-vibe-01-28-2027"
   },
   {
    "id": "mlv-802",
@@ -421,7 +450,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-grand-rapids-rise-01-28-2027"
   },
   {
    "id": "mlv-729",
@@ -435,7 +465,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-dallas-pulse-01-28-2027"
   },
   {
    "id": "mlv-712",
@@ -449,7 +480,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-indy-ignite-01-29-2027"
   },
   {
    "id": "mlv-693",
@@ -463,7 +495,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-omaha-supernovas-01-29-2027"
   },
   {
    "id": "mlv-803",
@@ -477,7 +510,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-grand-rapids-rise-01-30-2027"
   },
   {
    "id": "mlv-805",
@@ -491,7 +525,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-orlando-valkyries-01-30-2027"
   },
   {
    "id": "mlv-746",
@@ -505,7 +540,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-minnesota-forge-01-31-2027"
   },
   {
    "id": "mlv-789",
@@ -519,7 +555,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-columbus-fury-01-31-2027"
   },
   {
    "id": "mlv-752",
@@ -533,7 +570,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-vegas-thrill-01-31-2027"
   },
   {
    "id": "mlv-776",
@@ -547,7 +585,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-los-angeles-thunder-02-03-2027"
   },
   {
    "id": "mlv-748",
@@ -561,7 +600,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-minnesota-forge-02-03-2027"
   },
   {
    "id": "mlv-747",
@@ -575,7 +615,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-dc-flight-02-03-2027"
   },
   {
    "id": "mlv-695",
@@ -589,35 +630,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-730",
-   "start": "2027-02-06T01:00:00Z",
-   "time_tba": false,
-   "home": "Dallas Pulse",
-   "away": "Minnesota Forge",
-   "home_abbr": "DAL",
-   "away_abbr": "MIN",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fifth Third Arena",
-   "conference": "West"
-  },
-  {
-   "id": "mlv-694",
-   "start": "2027-02-06T01:00:00Z",
-   "time_tba": false,
-   "home": "Omaha Supernovas",
-   "away": "Vegas Thrill",
-   "home_abbr": "OMA",
-   "away_abbr": "Vegas Thrill",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-atlanta-vibe-02-04-2027"
   },
   {
    "id": "mlv-749",
@@ -631,7 +645,38 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-dc-flight-02-05-2027"
+  },
+  {
+   "id": "mlv-694",
+   "start": "2027-02-06T01:00:00Z",
+   "time_tba": false,
+   "home": "Omaha Supernovas",
+   "away": "Vegas Thrill",
+   "home_abbr": "OMA",
+   "away_abbr": "Vegas Thrill",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "CHI Health Center",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-omaha-supernovas-02-05-2027"
+  },
+  {
+   "id": "mlv-730",
+   "start": "2027-02-06T01:00:00Z",
+   "time_tba": false,
+   "home": "Dallas Pulse",
+   "away": "Minnesota Forge",
+   "home_abbr": "DAL",
+   "away_abbr": "MIN",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fifth Third Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-dallas-pulse-02-05-2027"
   },
   {
    "id": "mlv-806",
@@ -645,7 +690,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-orlando-valkyries-02-06-2027"
   },
   {
    "id": "mlv-713",
@@ -659,7 +705,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-indy-ignite-02-06-2027"
   },
   {
    "id": "mlv-696",
@@ -673,7 +720,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-omaha-supernovas-02-07-2027"
   },
   {
    "id": "mlv-679",
@@ -687,7 +735,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-norcal-rumble-02-09-2027"
   },
   {
    "id": "mlv-750",
@@ -701,7 +750,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-minnesota-forge-02-10-2027"
   },
   {
    "id": "mlv-751",
@@ -715,7 +765,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-dc-flight-02-11-2027"
   },
   {
    "id": "mlv-757",
@@ -729,7 +780,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-vegas-thrill-02-11-2027"
   },
   {
    "id": "mlv-698",
@@ -743,7 +795,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-omaha-supernovas-02-12-2027"
   },
   {
    "id": "mlv-731",
@@ -757,21 +810,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
-  },
-  {
-   "id": "mlv-715",
-   "start": "2027-02-14T00:00:00Z",
-   "time_tba": false,
-   "home": "Indy Ignite",
-   "away": "Atlanta Vibe",
-   "home_abbr": "INDY",
-   "away_abbr": "ATL",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-dallas-pulse-02-12-2027"
   },
   {
    "id": "mlv-791",
@@ -785,7 +825,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-columbus-fury-02-13-2027"
+  },
+  {
+   "id": "mlv-715",
+   "start": "2027-02-14T00:00:00Z",
+   "time_tba": false,
+   "home": "Indy Ignite",
+   "away": "Atlanta Vibe",
+   "home_abbr": "INDY",
+   "away_abbr": "ATL",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fishers Event Center",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-indy-ignite-02-13-2027"
   },
   {
    "id": "mlv-759",
@@ -799,7 +855,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-vegas-thrill-02-13-2027"
   },
   {
    "id": "mlv-809",
@@ -813,7 +870,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-grand-rapids-rise-02-14-2027"
   },
   {
    "id": "mlv-754",
@@ -827,7 +885,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-dc-flight-02-14-2027"
   },
   {
    "id": "mlv-753",
@@ -841,7 +900,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-minnesota-forge-02-16-2026"
   },
   {
    "id": "mlv-777",
@@ -855,7 +915,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Crypto.com Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-los-angeles-thunder-02-17-2027"
   },
   {
    "id": "mlv-716",
@@ -869,21 +930,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-788",
-   "start": "2027-02-20T00:00:00Z",
-   "time_tba": false,
-   "home": "Columbus Fury",
-   "away": "Grand Rapids Rise",
-   "home_abbr": "CLB",
-   "away_abbr": "GR",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-indy-ignite-02-18-2027"
   },
   {
    "id": "mlv-697",
@@ -897,21 +945,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-atlanta-vibe-02-19-2027"
   },
   {
-   "id": "mlv-732",
-   "start": "2027-02-20T01:00:00Z",
+   "id": "mlv-788",
+   "start": "2027-02-20T00:00:00Z",
    "time_tba": false,
-   "home": "Dallas Pulse",
-   "away": "Omaha Supernovas",
-   "home_abbr": "DAL",
-   "away_abbr": "OMA",
+   "home": "Columbus Fury",
+   "away": "Grand Rapids Rise",
+   "home_abbr": "CLB",
+   "away_abbr": "GR",
    "event": null,
    "stage": "regular",
    "neutral": false,
-   "venue": "Fifth Third Arena",
-   "conference": "West"
+   "venue": "Nationwide Arena",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-columbus-fury-02-19-2027"
   },
   {
    "id": "mlv-824",
@@ -925,7 +975,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-minnesota-forge-02-19-2027"
+  },
+  {
+   "id": "mlv-732",
+   "start": "2027-02-20T01:00:00Z",
+   "time_tba": false,
+   "home": "Dallas Pulse",
+   "away": "Omaha Supernovas",
+   "home_abbr": "DAL",
+   "away_abbr": "OMA",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fifth Third Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-dallas-pulse-02-19-2027"
   },
   {
    "id": "mlv-761",
@@ -939,7 +1005,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-vegas-thrill-02-19-2027"
   },
   {
    "id": "mlv-807",
@@ -953,7 +1020,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-orlando-valkyries-02-21-2027"
   },
   {
    "id": "mlv-699",
@@ -967,7 +1035,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-atlanta-vibe-02-21-2027"
   },
   {
    "id": "mlv-762",
@@ -981,7 +1050,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-vegas-thrill-02-21-2027"
   },
   {
    "id": "mlv-778",
@@ -995,7 +1065,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-los-angeles-thunder-02-23-2027"
   },
   {
    "id": "mlv-810",
@@ -1009,21 +1080,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-702",
-   "start": "2027-02-26T00:00:00Z",
-   "time_tba": false,
-   "home": "Atlanta Vibe",
-   "away": "Vegas Thrill",
-   "home_abbr": "ATL",
-   "away_abbr": "Vegas Thrill",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-grand-rapids-rise-02-24-2027"
   },
   {
    "id": "mlv-808",
@@ -1037,21 +1095,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-orlando-valkyries-02-25-2027"
   },
   {
-   "id": "mlv-813",
-   "start": "2027-02-27T01:00:00Z",
+   "id": "mlv-702",
+   "start": "2027-02-26T00:00:00Z",
    "time_tba": false,
-   "home": "Grand Rapids Rise",
-   "away": "Dallas Pulse",
-   "home_abbr": "GR",
-   "away_abbr": "DAL",
+   "home": "Atlanta Vibe",
+   "away": "Vegas Thrill",
+   "home_abbr": "ATL",
+   "away_abbr": "Vegas Thrill",
    "event": null,
    "stage": "regular",
    "neutral": false,
-   "venue": "Van Andel Arena",
-   "conference": "East"
+   "venue": "Gas South Arena",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-atlanta-vibe-02-25-2027"
   },
   {
    "id": "mlv-755",
@@ -1065,7 +1125,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-dc-flight-02-26-2027"
+  },
+  {
+   "id": "mlv-813",
+   "start": "2027-02-27T01:00:00Z",
+   "time_tba": false,
+   "home": "Grand Rapids Rise",
+   "away": "Dallas Pulse",
+   "home_abbr": "GR",
+   "away_abbr": "DAL",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Van Andel Arena",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-grand-rapids-rise-02-26-2027"
   },
   {
    "id": "mlv-811",
@@ -1079,7 +1155,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-orlando-valkyries-02-28-2027"
   },
   {
    "id": "mlv-717",
@@ -1093,7 +1170,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-indy-ignite-02-28-2027"
   },
   {
    "id": "mlv-779",
@@ -1107,7 +1185,8 @@
    "stage": "regular",
    "neutral": true,
    "venue": "John Cook Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-vs-omaha-supernovas"
   },
   {
    "id": "mlv-733",
@@ -1135,7 +1214,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-los-angeles-thunder-03-04-2027"
   },
   {
    "id": "mlv-700",
@@ -1149,7 +1229,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-omaha-supernovas-03-04-2027"
   },
   {
    "id": "mlv-756",
@@ -1163,7 +1244,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-dc-flight-03-04-2027"
   },
   {
    "id": "mlv-765",
@@ -1177,7 +1259,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-vegas-thrill-03-04-2027"
   },
   {
    "id": "mlv-680",
@@ -1191,7 +1274,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-norcal-rumble-03-04-2027"
   },
   {
    "id": "mlv-812",
@@ -1205,21 +1289,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-681",
-   "start": "2027-03-07T00:00:00Z",
-   "time_tba": false,
-   "home": "NorCal Rumble",
-   "away": "Grand Rapids Rise",
-   "home_abbr": "NorCal",
-   "away_abbr": "GR",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-orlando-valkyries-03-05-2027"
   },
   {
    "id": "mlv-718",
@@ -1233,7 +1304,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-indy-ignite-03-06-2027"
+  },
+  {
+   "id": "mlv-681",
+   "start": "2027-03-07T00:00:00Z",
+   "time_tba": false,
+   "home": "NorCal Rumble",
+   "away": "Grand Rapids Rise",
+   "home_abbr": "NorCal",
+   "away_abbr": "GR",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Tech CU Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-norcal-rumble-03-06-2027"
   },
   {
    "id": "mlv-701",
@@ -1247,7 +1334,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-omaha-supernovas-03-07-2027"
   },
   {
    "id": "mlv-767",
@@ -1261,7 +1349,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-vegas-thrill-03-07-2027"
   },
   {
    "id": "mlv-781",
@@ -1275,7 +1364,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Crypto.com Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-los-angeles-thunder-03-08-2027"
   },
   {
    "id": "mlv-825",
@@ -1289,7 +1379,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-minnesota-forge-03-08-2027"
   },
   {
    "id": "mlv-734",
@@ -1303,7 +1394,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-dallas-pulse-03-11-2027"
   },
   {
    "id": "mlv-707",
@@ -1317,7 +1409,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-atlanta-vibe-03-11-2027"
   },
   {
    "id": "mlv-758",
@@ -1331,7 +1424,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-dc-flight-03-11-2027"
   },
   {
    "id": "mlv-720",
@@ -1345,7 +1439,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-indy-ignite-03-13-2027"
   },
   {
    "id": "mlv-760",
@@ -1359,7 +1454,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-dc-flight-03-13-2027"
   },
   {
    "id": "mlv-814",
@@ -1373,7 +1469,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-orlando-valkyries-03-14-2027"
   },
   {
    "id": "mlv-735",
@@ -1387,7 +1484,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-dallas-pulse-03-14-2027"
   },
   {
    "id": "mlv-782",
@@ -1401,7 +1499,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Crypto.com Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-los-angeles-thunder-03-14-2027"
   },
   {
    "id": "mlv-792",
@@ -1415,7 +1514,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-columbus-fury-03-15-2027"
   },
   {
    "id": "mlv-793",
@@ -1429,7 +1529,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-columbus-fury-03-17-2027"
   },
   {
    "id": "mlv-815",
@@ -1443,7 +1544,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-grand-rapids-rise-03-17-2027"
   },
   {
    "id": "mlv-826",
@@ -1457,7 +1559,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-minnesota-forge-03-18-2027"
   },
   {
    "id": "mlv-763",
@@ -1471,7 +1574,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-dc-flight-03-18-2027"
   },
   {
    "id": "mlv-736",
@@ -1485,7 +1589,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-dallas-pulse-03-19-2027"
   },
   {
    "id": "mlv-708",
@@ -1499,7 +1604,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-atlanta-vibe-03-20-2027"
   },
   {
    "id": "mlv-817",
@@ -1513,7 +1619,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-grand-rapids-rise-03-21-2027"
   },
   {
    "id": "mlv-721",
@@ -1527,7 +1634,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-indy-ignite-03-21-2027"
   },
   {
    "id": "mlv-794",
@@ -1541,7 +1649,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-columbus-fury-03-21-2027"
   },
   {
    "id": "mlv-795",
@@ -1555,7 +1664,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-columbus-fury-03-24-2027"
   },
   {
    "id": "mlv-783",
@@ -1569,21 +1679,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
-  },
-  {
-   "id": "mlv-723",
-   "start": "2027-03-25T23:00:00Z",
-   "time_tba": false,
-   "home": "Indy Ignite",
-   "away": "Dallas Pulse",
-   "home_abbr": "INDY",
-   "away_abbr": "DAL",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-los-angeles-thunder-03-24-2027"
   },
   {
    "id": "mlv-709",
@@ -1597,7 +1694,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Georgia State Convocation Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-atlanta-vibe-03-25-2027"
+  },
+  {
+   "id": "mlv-723",
+   "start": "2027-03-25T23:00:00Z",
+   "time_tba": false,
+   "home": "Indy Ignite",
+   "away": "Dallas Pulse",
+   "home_abbr": "INDY",
+   "away_abbr": "DAL",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fishers Event Center",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-indy-ignite-03-25-2027"
   },
   {
    "id": "mlv-769",
@@ -1611,7 +1724,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-vegas-thrill-03-25-2027"
   },
   {
    "id": "mlv-682",
@@ -1625,7 +1739,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-norcal-rumble-03-25-2027"
   },
   {
    "id": "mlv-737",
@@ -1639,7 +1754,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-dallas-pulse-04-01-2027"
   },
   {
    "id": "mlv-770",
@@ -1653,7 +1769,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-vegas-thrill-04-01-2027"
   },
   {
    "id": "mlv-683",
@@ -1667,7 +1784,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-norcal-rumble-04-01-2027"
   },
   {
    "id": "mlv-711",
@@ -1681,7 +1799,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Georgia State Convocation Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-atlanta-vibe-04-02-2027"
   },
   {
    "id": "mlv-816",
@@ -1695,7 +1814,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-orlando-valkyries-04-02-2027"
   },
   {
    "id": "mlv-684",
@@ -1709,7 +1829,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-norcal-rumble-04-03-2027"
   },
   {
    "id": "mlv-820",
@@ -1723,21 +1844,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-818",
-   "start": "2027-04-04T19:00:00Z",
-   "time_tba": false,
-   "home": "Orlando Valkyries",
-   "away": "DC Flight",
-   "home_abbr": "ORL",
-   "away_abbr": "DC",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Addition Financial Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-grand-rapids-rise-04-04-2027"
   },
   {
    "id": "mlv-714",
@@ -1751,7 +1859,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Georgia State Convocation Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-atlanta-vibe-04-04-2027"
+  },
+  {
+   "id": "mlv-818",
+   "start": "2027-04-04T19:00:00Z",
+   "time_tba": false,
+   "home": "Orlando Valkyries",
+   "away": "DC Flight",
+   "home_abbr": "ORL",
+   "away_abbr": "DC",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Addition Financial Arena",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-orlando-valkyries-04-04-2027"
   },
   {
    "id": "mlv-703",
@@ -1765,7 +1889,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-omaha-supernovas-04-04-2027"
   },
   {
    "id": "mlv-784",
@@ -1779,7 +1904,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Crypto.com Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-los-angeles-thunder-04-05-2027"
   },
   {
    "id": "mlv-821",
@@ -1793,7 +1919,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-grand-rapids-rise-04-07-2027"
   },
   {
    "id": "mlv-785",
@@ -1807,7 +1934,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Honda Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-los-angeles-thunder-04-08-2027"
   },
   {
    "id": "mlv-827",
@@ -1821,7 +1949,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-minnesota-forge-04-08-2027"
   },
   {
    "id": "mlv-796",
@@ -1835,7 +1964,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-columbus-fury-04-09-2027"
   },
   {
    "id": "mlv-724",
@@ -1849,7 +1979,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-indy-ignite-04-09-2027"
   },
   {
    "id": "mlv-822",
@@ -1863,7 +1994,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-grand-rapids-rise-04-10-2027"
   },
   {
    "id": "mlv-704",
@@ -1877,7 +2009,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-omaha-supernovas-04-10-2027"
   },
   {
    "id": "mlv-831",
@@ -1891,7 +2024,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-minnesota-forge-04-11-2027"
   },
   {
    "id": "mlv-764",
@@ -1905,7 +2039,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-dc-flight-04-11-2027"
   },
   {
    "id": "mlv-685",
@@ -1919,7 +2054,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/indy-ignite-at-norcal-rumble-04-12-2027"
   },
   {
    "id": "mlv-766",
@@ -1933,7 +2069,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-dc-flight-04-14-2027"
   },
   {
    "id": "mlv-829",
@@ -1947,7 +2084,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Grand Casino Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-minnesota-forge-04-15-2027"
   },
   {
    "id": "mlv-771",
@@ -1961,7 +2099,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-vegas-thrill-04-15-2027"
   },
   {
    "id": "mlv-797",
@@ -1975,7 +2114,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-columbus-fury-04-16-2027"
   },
   {
    "id": "mlv-719",
@@ -1989,21 +2129,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-725",
-   "start": "2027-04-17T23:00:00Z",
-   "time_tba": false,
-   "home": "Indy Ignite",
-   "away": "Los Angeles Thunder",
-   "home_abbr": "INDY",
-   "away_abbr": "LA",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dallas-pulse-at-atlanta-vibe-04-16-2027"
   },
   {
    "id": "mlv-705",
@@ -2017,7 +2144,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-omaha-supernovas-04-17-2027"
+  },
+  {
+   "id": "mlv-725",
+   "start": "2027-04-17T23:00:00Z",
+   "time_tba": false,
+   "home": "Indy Ignite",
+   "away": "Los Angeles Thunder",
+   "home_abbr": "INDY",
+   "away_abbr": "LA",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fishers Event Center",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-indy-ignite-04-17-2027"
   },
   {
    "id": "mlv-823",
@@ -2031,7 +2174,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Van Andel Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-grand-rapids-rise-04-18-2027"
   },
   {
    "id": "mlv-819",
@@ -2045,21 +2189,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Addition Financial Arena",
-   "conference": "East"
-  },
-  {
-   "id": "mlv-738",
-   "start": "2027-04-18T22:00:00Z",
-   "time_tba": false,
-   "home": "Dallas Pulse",
-   "away": "Columbus Fury",
-   "home_abbr": "DAL",
-   "away_abbr": "CLB",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Fifth Third Arena",
-   "conference": "West"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-orlando-valkyries-04-18-2027"
   },
   {
    "id": "mlv-686",
@@ -2073,7 +2204,23 @@
    "stage": "regular",
    "neutral": false,
    "venue": null,
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-norcal-rumble-04-18-2027"
+  },
+  {
+   "id": "mlv-738",
+   "start": "2027-04-18T22:00:00Z",
+   "time_tba": false,
+   "home": "Dallas Pulse",
+   "away": "Columbus Fury",
+   "home_abbr": "DAL",
+   "away_abbr": "CLB",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Fifth Third Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/columbus-fury-at-dallas-pulse-04-18-2027"
   },
   {
    "id": "mlv-768",
@@ -2087,7 +2234,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "The Anthem",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/atlanta-vibe-at-dc-flight-04-21-2027"
   },
   {
    "id": "mlv-726",
@@ -2101,7 +2249,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Fishers Event Center",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-indy-ignite-04-22-2027"
   },
   {
    "id": "mlv-798",
@@ -2115,7 +2264,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Nationwide Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/orlando-valkyries-at-columbus-fury-04-23-2027"
   },
   {
    "id": "mlv-687",
@@ -2129,7 +2279,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Tech CU Arena",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/dc-flight-at-norcal-rumble-04-23-2027"
   },
   {
    "id": "mlv-772",
@@ -2143,7 +2294,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Lee's Family Forum",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-vegas-thrill-04-23-2027"
   },
   {
    "id": "mlv-706",
@@ -2157,7 +2309,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "CHI Health Center",
-   "conference": "West"
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/minnesota-forge-at-omaha-supernovas-04-24-2027"
   },
   {
    "id": "mlv-722",
@@ -2171,7 +2324,8 @@
    "stage": "regular",
    "neutral": false,
    "venue": "Gas South Arena",
-   "conference": "East"
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-atlanta-vibe-04-24-2027"
   },
   {
    "id": "mlv-739",
@@ -2189,5 +2343,5 @@
    "stats_url": "https://mlvb.com/scores/indy-ignite-at-dallas-pulse-04-24-2027"
   }
  ],
- "checked": "2026-12-27T19:12:15+00:00"
+ "checked": "2026-12-28T23:01:50+00:00"
 }
