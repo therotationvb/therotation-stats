@@ -542,11 +542,11 @@
    "to": "Texas A&M",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-14",
    "note": "Two-year starter at Alabama; two years of eligibility left",
-   "source": "https://spotontexas.com/tx-sports/tx-am-aggies/5595893/alabama-setter-hannah-parant.html",
-   "sourceType": "news",
-   "sourceName": "Spot On Texas"
+   "source": "https://12thman.com/news/2026/12/14/aggies-add-hannah-parant-to-2027-class",
+   "sourceType": "school",
+   "sourceName": "Texas A&M Athletics"
   },
   {
    "name": "Parker Duncan",
@@ -1230,9 +1230,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://mkepanthers.com/sports/womens-volleyball/roster/2027",
+   "sourceType": "school",
+   "sourceName": "Milwaukee Athletics"
   },
   {
    "name": "Navaeh Hays",
@@ -1370,9 +1370,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://mkepanthers.com/sports/womens-volleyball/roster/2027",
+   "sourceType": "school",
+   "sourceName": "Milwaukee Athletics"
   },
   {
    "name": "Addison Collum",
@@ -5568,11 +5568,11 @@
    "to": "Gonzaga",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-17",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://gozags.com/news/2026/12/17/womens-volleyball-gonzaga-volleyball-signs-tess-fuqua",
+   "sourceType": "school",
+   "sourceName": "Gonzaga Athletics"
   },
   {
    "name": "Jacqueline Corcoran",
@@ -6872,9 +6872,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://mkepanthers.com/sports/womens-volleyball/roster/2027",
+   "sourceType": "school",
+   "sourceName": "Milwaukee Athletics"
   },
   {
    "name": "Olivia Ryno",
@@ -8445,18 +8445,18 @@
    "sourceName": "Volleyball on SI"
   },
   {
-   "name": "Cassandra Doll",
+   "name": "Casandra Doll",
    "pos": "OH",
    "year": null,
    "from": "UC Riverside",
    "to": "Northern Colorado",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-21",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://uncbears.com/news/2026/12/21/womens-volleyball-unc-volleyball-signs-casandra-doll-to-the-program",
+   "sourceType": "school",
+   "sourceName": "Northern Colorado Athletics"
   },
   {
    "name": "Sariah Johnson",
@@ -8942,11 +8942,11 @@
    "to": "Gonzaga",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-18",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://gozags.com/news/2026/12/18/womens-volleyball-gu-volleyball-adds-lily-laflesch",
+   "sourceType": "school",
+   "sourceName": "Gonzaga Athletics"
   },
   {
    "name": "Ava Martin",
@@ -9616,9 +9616,9 @@
    "entered": null,
    "committed": null,
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://mkepanthers.com/sports/womens-volleyball/roster/2027",
+   "sourceType": "school",
+   "sourceName": "Milwaukee Athletics"
   },
   {
    "name": "Laurece Abraham",
@@ -12125,6 +12125,20 @@
    "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
    "sourceType": "tracker",
    "sourceName": "Volleyball on SI"
+  },
+  {
+   "name": "Daisy Oatsvall",
+   "pos": "OH",
+   "year": null,
+   "from": "North Florida",
+   "to": "Indiana State",
+   "status": "committed",
+   "entered": null,
+   "committed": "2026-12-16",
+   "note": null,
+   "source": "https://gosycamores.com/news/2026/12/16/womens-volleyball-kopacz-announces-signing-of-daisy-oatsvall-for-2027-season.aspx",
+   "sourceType": "school",
+   "sourceName": "Indiana State Athletics"
   }
  ]
 }
