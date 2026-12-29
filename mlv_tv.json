@@ -1,0 +1,14 @@
+{
+ "year": 2027,
+ "note": "MLV's 2027 broadcast list of Dec. 8, 2026. Each entry is the Eastern date (MMDD) and the first word or words of the home team's name. Y MLV on YouTube, P Peacock, S Scripps Sports Network, E ESPN+, 2 ESPN2, C CBS Sports Network, I ION, N NBC. To change a channel, move the entry to another line.",
+ "channels": {
+  "Y": "0107Columbus|0107Grand Rapids|0107Los Angeles|0121Los Angeles|0128Dallas|0128Atlanta|0211Vegas|0225Atlanta|0304Vegas|0304NorCal|0304DC|0304Los Angeles|0311Atlanta|0311DC|0318DC|0325Vegas|0325NorCal|0325Atlanta|0401Dallas|0401Vegas|0408Los Angeles|0415Minnesota",
+  "P": "0107Vegas|0114Grand Rapids|0121Atlanta|0128Grand Rapids|0204Atlanta|0211DC|0218Indy|0225Orlando|0304Omaha|0311Dallas|0318Minnesota|0325Indy|0401NorCal|0408Minnesota|0415Vegas|0422Indy",
+  "S": "0108Dallas|0115Los Angeles|0122Minnesota|0129Indy|0205Omaha|0212Omaha|0219Minnesota|0226Grand Rapids|0305Orlando|0319Dallas|0324Los Angeles",
+  "E": "0109Columbus|0109Omaha|0109Orlando|0115DC|0115NorCal|0116Minnesota|0116Orlando|0117Indy|0117Omaha|0118Minnesota|0122Dallas|0123Columbus|0124Omaha|0126NorCal|0129Omaha|0130Orlando|0130Grand Rapids|0131Minnesota|0131Vegas|0203Minnesota|0203DC|0203Los Angeles|0205DC|0206Indy|0206Orlando|0207Omaha|0209NorCal|0210Minnesota|0212Dallas|0213Columbus|0213Indy|0213Vegas|0214DC|0214Grand Rapids|0216Minnesota|0217Los Angeles|0219Atlanta|0219Columbus|0219Dallas|0219Vegas|0221Orlando|0221Atlanta|0223Los Angeles|0224Grand Rapids|0226DC|0228Indy|0228Orlando|0228Dallas|0306Indy|0306NorCal|0307Omaha|0307Vegas|0308Los Angeles|0308Minnesota|0313Indy|0313DC|0314Orlando|0314Dallas|0315Columbus|0317Columbus|0317Grand Rapids|0320Atlanta|0321Indy|0321Columbus|0321Grand Rapids|0324Columbus|0402Atlanta|0403NorCal|0404Orlando|0404Omaha|0404Atlanta|0404Grand Rapids|0405Los Angeles|0407Grand Rapids|0409Columbus|0410Omaha|0410Grand Rapids|0411DC|0412NorCal|0416Columbus|0417Indy|0417Omaha|0418Orlando|0418Dallas|0418Grand Rapids|0421DC|0423Columbus|0423Vegas|0424Dallas|0424Atlanta",
+  "2": "0110NorCal|0228Los Angeles",
+  "C": "0110Vegas|0117NorCal|0124Orlando|0131Columbus|0205Dallas|0221Vegas|0314Los Angeles|0414DC|0418NorCal|0424Omaha",
+  "I": "0402Orlando|0409Indy|0416Atlanta|0423NorCal",
+  "N": "0411Minnesota"
+ }
+}
