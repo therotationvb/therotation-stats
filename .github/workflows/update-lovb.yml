@@ -1,6 +1,6 @@
 # LOVB Pro: stat leaders (pro_leaders.json), scores and box scores
-# (pro_scores.json, for /pro-scores) and finals for the homepage scores box
-# (lovb_home.json).
+# (pro_scores.json, for /pro-scores), finals for the homepage scores box
+# (lovb_home.json) and the player pages (lovb_players.json, for /players).
 #
 # The data comes from LOVB's own published box scores on lovb.com
 # (scripts/collect_lovb_stats.py). The Rotation decided on Dec. 20, 2026 to read
@@ -51,13 +51,15 @@ jobs:
           python scripts/build_pro_leaders.py --season "$LOVB_SEASON"
           python scripts/build_pro_scores.py --season "$LOVB_SEASON"
           python scripts/fill_lovb_home.py
+          # Player pages never hold back the scores: if this fails, the published file stays.
+          python scripts/build_player_pages.py || { echo "::warning::Player pages not rebuilt"; cp lovb_players.json site/; }
 
       # Publish only when a match was added or changed. ("generated" times
       # change every run, so the files are compared without them.)
       - name: Publish
         run: |
           changed=false
-          for f in pro_leaders.json pro_scores.json; do
+          for f in pro_leaders.json pro_scores.json lovb_players.json; do
             if [ ! -f "$f" ] || ! python - "$f" "site/$f" <<'EOF'
           import json, sys
           drop = lambda d: {k: v for k, v in d.items() if k not in ("generated", "updated")}
@@ -70,7 +72,7 @@ jobs:
           if [ "$changed" != true ]; then echo "No new LOVB data; nothing to publish."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add pro_leaders.json pro_scores.json lovb_home.json cache
+          git add pro_leaders.json pro_scores.json lovb_players.json lovb_home.json cache
           git commit -m "Update LOVB data"
           git pull --rebase
           git push
