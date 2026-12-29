@@ -1,7 +1,7 @@
 {
  "season": "2027",
  "source": "Major League Volleyball (mlvb.com)",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "matches": [
   {
    "id": "mlv-786",
@@ -334,21 +334,6 @@
    "stats_url": "https://mlvb.com/scores/vegas-thrill-at-los-angeles-thunder-01-21-2027"
   },
   {
-   "id": "mlv-744",
-   "start": "2027-01-23T01:00:00Z",
-   "time_tba": false,
-   "home": "Minnesota Forge",
-   "away": "NorCal Rumble",
-   "home_abbr": "MIN",
-   "away_abbr": "NorCal",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Grand Casino Arena",
-   "conference": "West",
-   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-minnesota-forge-01-22-2027"
-  },
-  {
    "id": "mlv-728",
    "start": "2027-01-23T01:00:00Z",
    "time_tba": false,
@@ -362,6 +347,21 @@
    "venue": "Fifth Third Arena",
    "conference": "West",
    "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-dallas-pulse-01-22-2027"
+  },
+  {
+   "id": "mlv-744",
+   "start": "2027-01-23T01:00:00Z",
+   "time_tba": false,
+   "home": "Minnesota Forge",
+   "away": "NorCal Rumble",
+   "home_abbr": "MIN",
+   "away_abbr": "NorCal",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Grand Casino Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/norcal-rumble-at-minnesota-forge-01-22-2027"
   },
   {
    "id": "mlv-790",
@@ -964,21 +964,6 @@
    "stats_url": "https://mlvb.com/scores/grand-rapids-rise-at-columbus-fury-02-19-2027"
   },
   {
-   "id": "mlv-824",
-   "start": "2027-02-20T01:00:00Z",
-   "time_tba": false,
-   "home": "Minnesota Forge",
-   "away": "Los Angeles Thunder",
-   "home_abbr": "MIN",
-   "away_abbr": "LA",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Grand Casino Arena",
-   "conference": "West",
-   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-minnesota-forge-02-19-2027"
-  },
-  {
    "id": "mlv-732",
    "start": "2027-02-20T01:00:00Z",
    "time_tba": false,
@@ -992,6 +977,21 @@
    "venue": "Fifth Third Arena",
    "conference": "West",
    "stats_url": "https://mlvb.com/scores/omaha-supernovas-at-dallas-pulse-02-19-2027"
+  },
+  {
+   "id": "mlv-824",
+   "start": "2027-02-20T01:00:00Z",
+   "time_tba": false,
+   "home": "Minnesota Forge",
+   "away": "Los Angeles Thunder",
+   "home_abbr": "MIN",
+   "away_abbr": "LA",
+   "event": null,
+   "stage": "regular",
+   "neutral": false,
+   "venue": "Grand Casino Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-at-minnesota-forge-02-19-2027"
   },
   {
    "id": "mlv-761",
@@ -1144,21 +1144,6 @@
    "stats_url": "https://mlvb.com/scores/dallas-pulse-at-grand-rapids-rise-02-26-2027"
   },
   {
-   "id": "mlv-811",
-   "start": "2027-02-28T20:00:00Z",
-   "time_tba": false,
-   "home": "Orlando Valkyries",
-   "away": "Vegas Thrill",
-   "home_abbr": "ORL",
-   "away_abbr": "Vegas Thrill",
-   "event": null,
-   "stage": "regular",
-   "neutral": false,
-   "venue": "Addition Financial Arena",
-   "conference": "East",
-   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-orlando-valkyries-02-28-2027"
-  },
-  {
    "id": "mlv-717",
    "start": "2027-02-28T20:00:00Z",
    "time_tba": false,
@@ -1174,19 +1159,19 @@
    "stats_url": "https://mlvb.com/scores/columbus-fury-at-indy-ignite-02-28-2027"
   },
   {
-   "id": "mlv-779",
-   "start": "2027-02-28T23:00:00Z",
+   "id": "mlv-811",
+   "start": "2027-02-28T20:00:00Z",
    "time_tba": false,
-   "home": "Los Angeles Thunder",
-   "away": "Omaha Supernovas",
-   "home_abbr": "LA",
-   "away_abbr": "OMA",
+   "home": "Orlando Valkyries",
+   "away": "Vegas Thrill",
+   "home_abbr": "ORL",
+   "away_abbr": "Vegas Thrill",
    "event": null,
    "stage": "regular",
-   "neutral": true,
-   "venue": "John Cook Arena",
-   "conference": "West",
-   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-vs-omaha-supernovas"
+   "neutral": false,
+   "venue": "Addition Financial Arena",
+   "conference": "East",
+   "stats_url": "https://mlvb.com/scores/vegas-thrill-at-orlando-valkyries-02-28-2027"
   },
   {
    "id": "mlv-733",
@@ -1201,6 +1186,21 @@
    "neutral": false,
    "venue": "Fifth Third Arena",
    "conference": "West"
+  },
+  {
+   "id": "mlv-779",
+   "start": "2027-02-28T23:00:00Z",
+   "time_tba": false,
+   "home": "Los Angeles Thunder",
+   "away": "Omaha Supernovas",
+   "home_abbr": "LA",
+   "away_abbr": "OMA",
+   "event": null,
+   "stage": "regular",
+   "neutral": true,
+   "venue": "John Cook Arena",
+   "conference": "West",
+   "stats_url": "https://mlvb.com/scores/los-angeles-thunder-vs-omaha-supernovas"
   },
   {
    "id": "mlv-780",
@@ -2343,5 +2343,5 @@
    "stats_url": "https://mlvb.com/scores/indy-ignite-at-dallas-pulse-04-24-2027"
   }
  ],
- "checked": "2026-12-28T23:01:50+00:00"
+ "checked": "2026-12-29T21:37:17+00:00"
 }
