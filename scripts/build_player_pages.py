@@ -148,7 +148,7 @@ for n,rows in sorted(P.items()):
     st=[{x:s[x] for x in('slug','title','by','date')} for s in F['stories'] if n in s['players']]
     vd=[F['videos'][r['id']] for r in a if r['id'] in F['videos']]
     src=[['LOVB box scores','https://www.lovb.com'],['our LOVB Scores page','https://www.therotationvb.com/pro-scores']]
-    if z:src.append(['2026 box scores, by way of the volleydata project','https://github.com/awosoga/volleydata'])
+    # The 2026 credit (volleydata, CC BY 4.0) is written by the page itself for anyone with 2026 stats: CR26 in the /players code.
     if col:src.append(['College: '+col[2],col[3]] if col[0]=='X' else SRC[col[0]])
     elif up:src.append([up[0]+': '+up[2],up[3]])
     if n in F['roster27src'] and not a:src.append(['2027 team: '+F['roster27src'][n][0],F['roster27src'][n][1]])
