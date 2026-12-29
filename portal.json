@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "window": "Dec. 7-21, 2026",
  "players": [
   {
@@ -166,9 +166,9 @@
    "entered": "2026-12-12",
    "committed": null,
    "note": "Announced on Instagram; three years of eligibility left",
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://www.si.com/college/purdue/volleyball/where-former-purdue-volleyball-transfers-have-committed-for-2027-season",
+   "sourceType": "news",
+   "sourceName": "Purdue Boilermakers On SI"
   },
   {
    "name": "Morgan Williams",
@@ -220,11 +220,11 @@
    "to": "Florida",
    "status": "committed",
    "entered": "2026-12-13",
-   "committed": null,
+   "committed": "2026-12-23",
    "note": "Team-high 407 kills at Indiana in 2026",
-   "source": "https://www.wruf.com/headlines/2026/12/23/trio-of-former-uf-volleyball-players-make-commitments-via-portal/",
-   "sourceType": "news",
-   "sourceName": "WRUF"
+   "source": "https://floridagators.com/news/2026/12/23/florida-volleyball-adds-outside-hitter-jaidyn-jager-to-2027-roster",
+   "sourceType": "school",
+   "sourceName": "Florida Gators"
   },
   {
    "name": "Naomy Govou",
@@ -486,11 +486,11 @@
    "to": "Baylor",
    "status": "committed",
    "entered": "2026-12-14",
-   "committed": null,
+   "committed": "2026-12-22",
    "note": "2026 First Team All-SEC",
-   "source": "https://www.wruf.com/headlines/2026/12/23/trio-of-former-uf-volleyball-players-make-commitments-via-portal/",
-   "sourceType": "news",
-   "sourceName": "WRUF"
+   "source": "https://baylorbears.com/news/2026/12/22/volleyball-baylor-vbs-ink-avca-all-southeast-region-player-kameryn-chaney",
+   "sourceType": "school",
+   "sourceName": "Baylor Athletics"
   },
   {
    "name": "Selena Leban",
@@ -9497,16 +9497,16 @@
   {
    "name": "Laney Klika",
    "pos": "L",
-   "year": null,
+   "year": "Gr.",
    "from": "Wofford",
    "to": "Ohio State",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-28",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://ohiostatebuckeyes.com/news/2026/12/28/womens-volleyball-buckeyes-ink-grad-transfers-morgan-burke-and-laney-klika",
+   "sourceType": "school",
+   "sourceName": "Ohio State Athletics"
   },
   {
    "name": "Natalie Arnold",
@@ -11611,16 +11611,16 @@
   {
    "name": "Morgan Burke",
    "pos": "S",
-   "year": null,
+   "year": "Gr.",
    "from": "Michigan",
-   "to": null,
-   "status": "entered",
+   "to": "Ohio State",
+   "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-28",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://ohiostatebuckeyes.com/news/2026/12/28/womens-volleyball-buckeyes-ink-grad-transfers-morgan-burke-and-laney-klika",
+   "sourceType": "school",
+   "sourceName": "Ohio State Athletics"
   },
   {
    "name": "Lydia Johnson",
@@ -13896,6 +13896,20 @@
    "year": null,
    "from": "Yale",
    "to": "Rice",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
+   "sourceType": "tracker",
+   "sourceName": "Volleyball on SI"
+  },
+  {
+   "name": "Karolina Staniszewska",
+   "pos": null,
+   "year": null,
+   "from": "Michigan State",
+   "to": "New Mexico",
    "status": "committed",
    "entered": null,
    "committed": null,
