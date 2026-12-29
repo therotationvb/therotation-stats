@@ -1,0 +1,1463 @@
+{
+"_how": "Kept by hand for scripts/build_player_pages.py (therotationvb.com/players). cleared: players checked for a page; add a name only after that check. same: box score name -> name we show. last: how many words of the name are the last name (1 if absent). aka: earlier name, so a search finds it. college: [S, colleges] = Volleyball on SI's 2027 roster stories, [O, ...] = LOVB Nebraska's release, [X, colleges, source, address] = the source given. came: players with no US or Canadian college, [label, place, source, address]. pos: position where the box scores don't give one. roster27: on a 2027 roster, no 2027 match yet (roster27src: source). now: where players from 2026 are this season. prev: club before this LOVB team. extra: anything that replaces a field on that player's page. stories, videos: our stories by player, our videos by LOVB match id.",
+"checked": "Dec. 29, 2026",
+"cleared": [
+ "Aleksandra Szczygłowska",
+ "Alexa Gray",
+ "Alexis Hart",
+ "Alexis Stucky",
+ "Allison Jacobs",
+ "Amandha Sylves",
+ "Amber Igiede",
+ "Ana B Correa",
+ "Ana Carolina da Silva",
+ "Ana Malešević",
+ "Andrea Mitrovic",
+ "Anita Anwusi",
+ "Anna Haak",
+ "Anna Hall",
+ "Anna Pogany",
+ "Annayka Legros",
+ "Anne Buijs",
+ "Annie Cesar",
+ "Annie Drews Schumacher",
+ "Argentina Ung",
+ "Asjia O'Neal",
+ "Audriana Fitzmorris",
+ "August Raskie",
+ "Bailey Miller",
+ "Beatrice Negretti",
+ "Bella Bergmark",
+ "Bergen Reilly",
+ "Brie Fransen",
+ "Britte Stuut",
+ "Brooke Mosher",
+ "Brooke Nuneviller",
+ "Callie Schwarzenbach",
+ "Camryn Haworth",
+ "Candelaria Herrera",
+ "Carli Lloyd",
+ "Carly DeHoog",
+ "Caroline \"CC\" Crawford",
+ "Carter Booth",
+ "Chompoo Guedpard",
+ "Claire Chaussee",
+ "Claire Hoffman",
+ "Dani Drews",
+ "Elena Oglivie",
+ "Elise Ferreira",
+ "Ella Foti",
+ "Ella May Powell",
+ "Emily Thater",
+ "Erika Pritchard",
+ "Eva Hudson",
+ "Gabby Blossom",
+ "Gillian Grimes",
+ "Giorgia Faraone",
+ "Grace Frohling",
+ "Haleigh Washington",
+ "Halimatou Bah",
+ "Hanna Hellvig",
+ "Heidy Casanova",
+ "Helena Wenk",
+ "Ifenna Cos-Okpalla",
+ "Iga Wasilewska",
+ "Indre Sorokaite",
+ "Isabel Martin",
+ "Ivonee Montaño",
+ "Jaali Winters",
+ "Jaelyn Keene",
+ "Jazmine White",
+ "Jennifer Nogueras Seilhamer",
+ "Jenny Mosser",
+ "Jess Mruzik",
+ "Jess Robinson",
+ "Jordan Larson",
+ "Jordan Thompson",
+ "Jordyn Poulter",
+ "Julia Brown",
+ "Julia Haggerty",
+ "Julia Hanson",
+ "Julia Sangiacomo",
+ "Juliann Faucette",
+ "Justine Wong-Orantes",
+ "Kacey Jost",
+ "Kaisa Alanko",
+ "Kaleigh Nelson",
+ "Kara Hallock",
+ "Kari Geissberger",
+ "Karin Palgutova",
+ "Kathryn Boden",
+ "Kelsey Cook",
+ "Keyt Alves",
+ "Khat Bell",
+ "Kim Robitaille",
+ "Kimberly Drewniok",
+ "Kotoe Inoue",
+ "Laura Dijkema",
+ "Lauren Briseño",
+ "Lauren Carlini",
+ "Leah Hardeman",
+ "Lexi Rodriguez",
+ "Lindsay Krause-Wildeman",
+ "Logan Eggleston",
+ "Logan Lednicky",
+ "Maddie Haynes",
+ "Maddie Waak",
+ "Madi Banks",
+ "Madi Bugg",
+ "Madi Kingdon Rishel",
+ "Madisen Skinner",
+ "Magdalena Jehlarova",
+ "Magdalena Jurczyk",
+ "Malaya Jones",
+ "Manami Kojima",
+ "Mariena Hayden",
+ "Mary Lake",
+ "Maya Sands",
+ "McKenzie Adams",
+ "Meliha Diken",
+ "Mengjie Wang",
+ "Micha Hancock",
+ "Miiku Iwasawa",
+ "Milica Medved",
+ "Mimi Colyer",
+ "Mina Popović",
+ "Miroslava Paskova",
+ "Molly McCage",
+ "Monique Strubbe",
+ "Morgan Perkins",
+ "Nia Reed",
+ "Nova Marring",
+ "Nyadholi Thokbuom",
+ "Onye Ofoegbu",
+ "Pauline Martin",
+ "Piyanut Pannoy",
+ "Rachel Fairbanks",
+ "Raina Terry",
+ "Raphaela Folie",
+ "Raquel Lázaro Castellanos",
+ "Raymariely Santos",
+ "Reagan Rutherford",
+ "Rebekah Allick",
+ "Roni Jones-Perry",
+ "Sabrina Starks",
+ "Sachi \"Jaja\" Minowa",
+ "Saige Ka'aha'aina-Torres",
+ "Samantha Francis",
+ "Sara Loda",
+ "Sarah Parsons",
+ "Sasipaporn Janthawisut",
+ "Serena Gray",
+ "Sherridan Atkinson",
+ "Skylar Fields",
+ "Sophie Fischer",
+ "Svitlana Dorsman",
+ "Sydney Hilley",
+ "Tara Taubner",
+ "Temi Thomas-Ailara",
+ "Tessa Grubbs",
+ "Tia Jimerson",
+ "Tori Dixon",
+ "Uxue Guereca",
+ "Vicky Savard",
+ "Xiangyu Gong",
+ "Zoe Jarvis"
+],
+"same": {
+ "Isabella Bergmark": "Bella Bergmark",
+ "Madi Rishel": "Madi Kingdon Rishel",
+ "Jennifer Nogueras": "Jennifer Nogueras Seilhamer",
+ "Ana Carolina Da Silva": "Ana Carolina da Silva",
+ "Gong Xiangyu": "Xiangyu Gong",
+ "Brie O'Reilly": "Brie Fransen"
+},
+"last": {
+ "Madi Kingdon Rishel": 2,
+ "Jennifer Nogueras Seilhamer": 2,
+ "Annie Drews Schumacher": 2,
+ "Raquel Lázaro Castellanos": 2,
+ "Ana Carolina da Silva": 2,
+ "Ana B Correa": 1
+},
+"aka": {
+ "Brie Fransen": "Brie O'Reilly"
+},
+"college": {
+ "Malaya Jones": [
+  "S",
+  "SMU, Colorado State, USC"
+ ],
+ "Anna Hall": [
+  "S",
+  "Louisville, Auburn"
+ ],
+ "Lauren Carlini": [
+  "S",
+  "Wisconsin"
+ ],
+ "Elena Oglivie": [
+  "S",
+  "Stanford"
+ ],
+ "Caroline \"CC\" Crawford": [
+  "S",
+  "Wisconsin, Kansas"
+ ],
+ "Temi Thomas-Ailara": [
+  "S",
+  "Wisconsin, Northwestern"
+ ],
+ "Mimi Colyer": [
+  "S",
+  "Wisconsin, Oregon"
+ ],
+ "Raina Terry": [
+  "S",
+  "Illinois"
+ ],
+ "Kacey Jost": [
+  "S",
+  "British Columbia"
+ ],
+ "Callie Schwarzenbach": [
+  "S",
+  "Nebraska, Long Beach State"
+ ],
+ "Juliann Faucette": [
+  "S",
+  "Texas"
+ ],
+ "Lauren Briseño": [
+  "S",
+  "Baylor"
+ ],
+ "Camryn Haworth": [
+  "S",
+  "Indiana"
+ ],
+ "Molly McCage": [
+  "S",
+  "Texas"
+ ],
+ "Madisen Skinner": [
+  "S",
+  "Texas, Kentucky"
+ ],
+ "Asjia O'Neal": [
+  "S",
+  "Texas"
+ ],
+ "Claire Chaussee": [
+  "S",
+  "Louisville"
+ ],
+ "Madi Banks": [
+  "S",
+  "Nebraska"
+ ],
+ "Bella Bergmark": [
+  "S",
+  "California, Texas"
+ ],
+ "Bailey Miller": [
+  "S",
+  "Arizona State, West Virginia"
+ ],
+ "Brooke Nuneviller": [
+  "S",
+  "Oregon"
+ ],
+ "Khat Bell": [
+  "S",
+  "Texas"
+ ],
+ "Argentina Ung": [
+  "S",
+  "Washington State, Arizona State"
+ ],
+ "Annayka Legros": [
+  "S",
+  "Coastal Carolina"
+ ],
+ "McKenzie Adams": [
+  "S",
+  "UTSA"
+ ],
+ "Candelaria Herrera": [
+  "S",
+  "Florida A&M, Iowa State"
+ ],
+ "Jess Robinson": [
+  "S",
+  "Michigan, Duke"
+ ],
+ "Uxue Guereca": [
+  "S",
+  "New Mexico"
+ ],
+ "Raquel Lázaro Castellanos": [
+  "S",
+  "Louisville, USC"
+ ],
+ "Tori Dixon": [
+  "S",
+  "Minnesota"
+ ],
+ "Julia Hanson": [
+  "S",
+  "Minnesota"
+ ],
+ "Alexis Hart": [
+  "S",
+  "Minnesota"
+ ],
+ "Sarah Parsons": [
+  "S",
+  "Minnesota"
+ ],
+ "Kelsey Cook": [
+  "S",
+  "Tennessee, Nebraska"
+ ],
+ "Carter Booth": [
+  "S",
+  "Minnesota, Wisconsin"
+ ],
+ "Kari Geissberger": [
+  "S",
+  "Loyola Marymount, Oklahoma"
+ ],
+ "Serena Gray": [
+  "S",
+  "Penn State, Pitt"
+ ],
+ "Julia Haggerty": [
+  "S",
+  "Boston College"
+ ],
+ "Kara Hallock": [
+  "S",
+  "Washington"
+ ],
+ "Maddie Haynes": [
+  "S",
+  "California"
+ ],
+ "Allison Jacobs": [
+  "S",
+  "UCLA, Michigan"
+ ],
+ "Ella May Powell": [
+  "S",
+  "Washington"
+ ],
+ "Karin Palgutova": [
+  "S",
+  "St. John's"
+ ],
+ "Amber Igiede": [
+  "S",
+  "Hawaii"
+ ],
+ "Justine Wong-Orantes": [
+  "S",
+  "Nebraska"
+ ],
+ "Ifenna Cos-Okpalla": [
+  "S",
+  "Texas A&M"
+ ],
+ "Gillian Grimes": [
+  "S",
+  "Penn State"
+ ],
+ "Erika Pritchard": [
+  "S",
+  "Penn State, Maryland"
+ ],
+ "Micha Hancock": [
+  "S",
+  "Penn State"
+ ],
+ "Isabel Martin": [
+  "S",
+  "Florida, UNLV"
+ ],
+ "Jess Mruzik": [
+  "S",
+  "Penn State, Michigan"
+ ],
+ "Jordan Thompson": [
+  "S",
+  "Cincinnati"
+ ],
+ "Kathryn Boden": [
+  "S",
+  "Stanford"
+ ],
+ "Madi Kingdon Rishel": [
+  "S",
+  "Arizona"
+ ],
+ "Onye Ofoegbu": [
+  "S",
+  "Oregon, UC Irvine"
+ ],
+ "Annie Drews Schumacher": [
+  "S",
+  "Purdue"
+ ],
+ "Haleigh Washington": [
+  "S",
+  "Penn State"
+ ],
+ "Rachel Fairbanks": [
+  "S",
+  "Pitt"
+ ],
+ "Samantha Francis": [
+  "S",
+  "Stanford"
+ ],
+ "Alexa Gray": [
+  "S",
+  "BYU"
+ ],
+ "Roni Jones-Perry": [
+  "S",
+  "BYU"
+ ],
+ "Claire Hoffman": [
+  "S",
+  "Washington"
+ ],
+ "Dani Drews": [
+  "S",
+  "Utah"
+ ],
+ "Logan Lednicky": [
+  "S",
+  "Texas A&M"
+ ],
+ "Jazmine White": [
+  "S",
+  "Michigan State"
+ ],
+ "Maya Sands": [
+  "S",
+  "Missouri"
+ ],
+ "Rebekah Allick": [
+  "O",
+  "Nebraska"
+ ],
+ "Sherridan Atkinson": [
+  "O",
+  "Purdue"
+ ],
+ "Lindsay Krause-Wildeman": [
+  "O",
+  "Nebraska"
+ ],
+ "Lexi Rodriguez": [
+  "O",
+  "Nebraska"
+ ],
+ "Reagan Rutherford": [
+  "O",
+  "Kentucky, Texas"
+ ],
+ "Julia Sangiacomo": [
+  "O",
+  "Santa Clara, Northwestern"
+ ],
+ "Sabrina Starks": [
+  "O",
+  "Pitt"
+ ],
+ "Julia Brown": [
+  "X",
+  "NC State",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2026/06/dallas-pulse-add-former-nc-state-teammates-julia-brown-and-maggie-speaks-to-2027-roster"
+ ],
+ "Madi Bugg": [
+  "X",
+  "Stanford",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2026/06/rise-add-accomplished-trio-in-madi-bugg-carly-dehoog-and-tessa-polder"
+ ],
+ "Ella Foti": [
+  "X",
+  "TCU, Marquette",
+  "TCU Athletics",
+  "https://gofrogs.com/sports/volleyball/roster/ella-foti/17545"
+ ],
+ "Grace Frohling": [
+  "X",
+  "San Diego",
+  "University of San Diego Athletics",
+  "https://usdtoreros.com/sports/womens-volleyball/roster/grace-frohling/10832"
+ ],
+ "Sydney Hilley": [
+  "X",
+  "Wisconsin",
+  "Wisconsin Athletics",
+  "https://uwbadgers.com/roster.aspx?rp_id=9798"
+ ],
+ "Saige Ka'aha'aina-Torres": [
+  "X",
+  "Texas, Utah",
+  "Texas Athletics",
+  "https://texaslonghorns.com/sports/womens-volleyball/roster/saige-ka-aha-aina-torres/11431"
+ ],
+ "Jaelyn Keene": [
+  "X",
+  "Illinois State",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2026/04/middle-blocker-keene-joins-ignite-boosting-depth-at-position"
+ ],
+ "Brooke Mosher": [
+  "X",
+  "Pitt, Illinois",
+  "Athletes Abroad (agency)",
+  "https://athletesabroad.se/clients/brooke-mosher/"
+ ],
+ "Jenny Mosser": [
+  "X",
+  "Kansas, UCLA",
+  "Major League Volleyball",
+  "https://mlvb.com/teams/atlanta-vibe/roster/2026-atlanta-roster/players/jenny-mosser"
+ ],
+ "Kaleigh Nelson": [
+  "X",
+  "Washington",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2024/12/kaleigh-nelson-signs-with-rise-to-revitalize-pro-career"
+ ],
+ "Brie Fransen": [
+  "X",
+  "Trinity Western",
+  "OurSports Central (league release)",
+  "https://www.oursportscentral.com/services/releases/brie-oreilly-callie-schwarzenbach-jess-robinson-sign-for-2026-lovb-pro-season/n-6228028"
+ ],
+ "Morgan Perkins": [
+  "X",
+  "Texas A&M, Oklahoma",
+  "Texas A&M Athletics",
+  "https://12thman.com/sports/volleyball/roster/season/2023/player/morgan-perkins"
+ ],
+ "August Raskie": [
+  "X",
+  "Oregon",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2025/08/mojo-signs-all-star-setter-august-raskie"
+ ],
+ "Nia Reed": [
+  "X",
+  "Penn State",
+  "Athletes Unlimited",
+  "https://auprosports.com/volleyball/athletes/nia-reed/"
+ ],
+ "Raymariely Santos": [
+  "X",
+  "Arkansas",
+  "Athletes Unlimited",
+  "https://auprosports.com/volleyball/athletes/ray-santos"
+ ],
+ "Nyadholi Thokbuom": [
+  "X",
+  "Mount Royal",
+  "Mount Royal University Athletics",
+  "https://mrucougars.com/sports/womens-volleyball/roster/nyadholi-thokbuom/1989"
+ ],
+ "Maddie Waak": [
+  "X",
+  "Texas A&M, LSU",
+  "Texas A&M Athletics",
+  "https://12thman.com/sports/volleyball/roster/player/maddie-waak"
+ ],
+ "Anita Anwusi": [
+  "X",
+  "LSU",
+  "LSU Athletics",
+  "https://lsusports.net/sports/vb/roster/player/anita-anwusi/"
+ ],
+ "Jennifer Nogueras Seilhamer": [
+  "X",
+  "Washington",
+  "Washington Athletics",
+  "https://gohuskies.com/sports/womens-volleyball/roster/jenni-nogueras/1864"
+ ],
+ "Elise Ferreira": [
+  "X",
+  "Oregon",
+  "University of Oregon Athletics",
+  "https://goducks.com/sports/womens-volleyball/roster/elise-ferreira/16055"
+ ],
+ "Andrea Mitrovic": [
+  "X",
+  "Arizona State, Buffalo",
+  "Arizona State Athletics",
+  "https://thesundevils.com/sports/volleyball/roster/player/andrea-mitrovic"
+ ],
+ "Skylar Fields": [
+  "X",
+  "USC, Texas",
+  "Athletes Unlimited",
+  "https://auprosports.com/volleyball/athletes/skylar-fields/"
+ ],
+ "Emily Thater": [
+  "X",
+  "Missouri",
+  "Missouri Athletics",
+  "https://mutigers.com/sports/womens-volleyball/roster/emily-thater/5180"
+ ],
+ "Hanna Hellvig": [
+  "X",
+  "Hawaii",
+  "Hawaii Athletics",
+  "https://hawaiiathletics.com/sports/womens-volleyball/roster/2019"
+ ],
+ "Kim Robitaille": [
+  "X",
+  "Sherbrooke",
+  "Université de Sherbrooke, Vert & Or",
+  "https://www.usherbrooke.ca/vertetor/nouvelles/details/18440"
+ ],
+ "Jordyn Poulter": [
+  "X",
+  "Illinois",
+  "Illinois Athletics",
+  "https://fightingillini.com/sports/womens-volleyball/roster/jordyn-poulter/7939"
+ ],
+ "Sophie Fischer": [
+  "X",
+  "Georgia, Kentucky",
+  "Georgia Athletics",
+  "https://georgiadogs.com/news/2021/12/20/volleyball-bulldogs-add-transfer-sophie-fisher-from-kentucky"
+ ],
+ "Mary Lake": [
+  "X",
+  "BYU",
+  "BYU Athletics",
+  "https://byucougars.com/sports/womens-volleyball/roster/player/mary-lake"
+ ],
+ "Jordan Larson": [
+  "X",
+  "Nebraska",
+  "NTV Nebraska",
+  "https://nebraska.tv/sports/big-red-rundown/larson-locks-in-nod-to-nebraska-athletics-hall-of-fame"
+ ],
+ "Vicky Savard": [
+  "X",
+  "Montreal",
+  "Carabins, Université de Montréal",
+  "https://carabins.umontreal.ca/vicky-savard-pionniere-canadienne-league-one-volleyball-lovb/"
+ ],
+ "Carly DeHoog": [
+  "X",
+  "Washington",
+  "Major League Volleyball",
+  "https://mlvb.com/teams/grand-rapids-rise/roster/2027-roster/players/carly-dehoog"
+ ],
+ "Tia Jimerson": [
+  "X",
+  "Ohio",
+  "USA Volleyball",
+  "https://usavolleyball.org/athlete/tia-jimerson/"
+ ],
+ "Magdalena Jehlarova": [
+  "X",
+  "Washington State",
+  "Washington State Athletics",
+  "https://wsucougars.com/sports/womens-volleyball/roster/magda-jehl-rov-/12593"
+ ],
+ "Tessa Grubbs": [
+  "X",
+  "Tennessee",
+  "Athletes Unlimited",
+  "https://auprosports.com/volleyball/athletes/tessa-grubbs/"
+ ],
+ "Eva Hudson": [
+  "X",
+  "Kentucky, Purdue",
+  "Kentucky Athletics",
+  "https://ukathletics.com/news/2025/08/26/hudson-brings-experience-firepower-to-uk-volleyball/"
+ ],
+ "Carli Lloyd": [
+  "X",
+  "California",
+  "California Athletics",
+  "https://calbears.com/sports/womens-volleyball/roster/carli-lloyd/4260"
+ ],
+ "Leah Hardeman": [
+  "X",
+  "Coastal Carolina",
+  "Major League Volleyball",
+  "https://mlvb.com/teams/grand-rapids-rise/roster/2027-roster/players/leah-hardeman"
+ ],
+ "Zoe Jarvis": [
+  "X",
+  "Texas, UCLA, UC Santa Barbara",
+  "The Daily Texan",
+  "https://thedailytexan.com/2025/07/08/former-longhorn-libero-zoe-jarvis-makes-name-for-herself-in-austin-beyond/"
+ ],
+ "Logan Eggleston": [
+  "X",
+  "Texas",
+  "Texas Athletics",
+  "https://texaslonghorns.com/sports/womens-volleyball/roster/logan-eggleston/11427"
+ ],
+ "Jaali Winters": [
+  "X",
+  "Creighton",
+  "Creighton Athletics",
+  "https://gocreighton.com/honors/creighton-athletics-hall-of-fame/jaali-winters/1106"
+ ],
+ "Audriana Fitzmorris": [
+  "X",
+  "Stanford",
+  "Stanford Athletics",
+  "https://gostanford.com/sports/womens-volleyball/roster/player/audriana-fitzmorris"
+ ],
+ "Gabby Blossom": [
+  "X",
+  "San Diego, Penn State",
+  "Oklahoma Athletics",
+  "https://soonersports.com/news/2026/5/26/ou-volleyball-hires-gabby-blossom-as-assistant-coach"
+ ],
+ "Mariena Hayden": [
+  "X",
+  "UNLV",
+  "UNLV Athletics",
+  "https://unlvrebels.com/news/2026/9/2/womens-volleyball-former-rebel-volleyball-all-american-mariena-hayden-to-have-jersey-retired-on-october-17"
+ ],
+ "Anna Haak": [
+  "X",
+  "Marquette, Miami (Fla.)",
+  "Marquette Athletics",
+  "https://gomarquette.com/news/2017/5/24/Anna_Haak_Joins_Marquette_Volleyball"
+ ],
+ "Bergen Reilly": [
+  "X",
+  "Nebraska",
+  "Volleyball on SI",
+  "https://www.si.com/college/nebraska/volleyball/reilly-signs-to-play-professionally-with-lovb-nebraska-01m9ymregf3j"
+ ],
+ "Alexis Stucky": [
+  "X",
+  "Penn State, Florida",
+  "Onward State",
+  "https://onwardstate.com/2026/12/21/penn-state-womens-volleyball-star-alexis-stucky-signs-with-lovb-austin/"
+ ]
+},
+"came": {
+ "Nova Marring": [
+  "Came up",
+  "Sudosa-Desto Assen, Netherlands",
+  "Joost Kooistra Sportmanagement (agency)",
+  "https://joostkooistra.nl/player/nova-marring/"
+ ],
+ "Tara Taubner": [
+  "Early club",
+  "Partizan Belgrade, Serbia",
+  "Volleyball Forever (agency)",
+  "https://volleyball-forever.com/player/tara-taubner/"
+ ],
+ "Kaisa Alanko": [
+  "Came up",
+  "Vasama, Finland",
+  "Yle",
+  "https://yle.fi/urheilu/3-10551312"
+ ],
+ "Keyt Alves": [
+  "Came up",
+  "Sesi Bauru, Brazil",
+  "Itatiaia",
+  "https://www.itatiaia.com.br/esportes/volei/irma-da-ex-bbb-key-alves-e-anunciada-por-time-da-superliga-de-volei/"
+ ],
+ "Halimatou Bah": [
+  "Came up",
+  "Pôle France Avenir, France",
+  "VBC Chamalières (club site)",
+  "https://volley-ball-chamalieres.fr/actus-du-club/halimatou-bah-rejoint-les-neptunes-de-nantes/"
+ ],
+ "Anne Buijs": [
+  "Early club",
+  "Martinus, Netherlands",
+  "La Voce di Novara",
+  "https://www.lavocedinovara.com/sport/volley-alla-igor-la-terza-avventura-italiana-per-anne-buijs/"
+ ],
+ "Heidy Casanova": [
+  "Came up",
+  "EIDE state sports school, Cuba",
+  "Athletes Unlimited",
+  "https://www.auprosports.com/read/heydi-casanova-volleyball-cuba-salt-lake-athletes-unlimited-pro-sports"
+ ],
+ "Annie Cesar": [
+  "Early club",
+  "Allianz MTV Stuttgart, Germany",
+  "A Bola",
+  "https://www.abola.pt/noticias/annie-cesar-e-reforco-para-o-voleibol-portista-2026070714411008336"
+ ],
+ "Ana B Correa": [
+  "Came up",
+  "Finasa Osasco, Brazil",
+  "Jornal Cruzeiro do Sul",
+  "https://www.jornalcruzeiro.com.br/sorocaba/noticias/2024/08/736731-atletas-apresentam-sorocaba-para-o-mundo.html"
+ ],
+ "Laura Dijkema": [
+  "Early club",
+  "DOK Dwingeloo, Netherlands",
+  "Volleybox",
+  "https://women.volleybox.net/laura-dijkema-p1530/clubs"
+ ],
+ "Meliha Diken": [
+  "Came up",
+  "OK Kula Gradačac, Bosnia and Herzegovina",
+  "Cumhuriyet",
+  "https://www.cumhuriyet.com.tr/spor/meliha-diken-kim-kac-yasinda-nereli-milli-voleybolcu-meliha-diken-2232596"
+ ],
+ "Svitlana Dorsman": [
+  "Early club",
+  "Severodonchanka, Ukraine",
+  "Glavcom",
+  "https://glavcom.ua/sport/liderka-natsionalnoji-zbirnoji-z-volejbolu-stala-pershoju-ukrajinkoju-v-istoriji-elitnoji-lihi-1124695.html"
+ ],
+ "Kimberly Drewniok": [
+  "Came up",
+  "RC Sorpesee, Germany",
+  "Player's own website",
+  "https://kimberly-drewniok.jimdosite.com/about-me/"
+ ],
+ "Giorgia Faraone": [
+  "Came up",
+  "Magic Volley Galatina, Italy",
+  "Corriere dello Sport",
+  "https://www.corrieredellosport.it/news/volley/volley-femminile/2022/06/30-94290778/giorgia_faraone_all_akademia_sant_anna"
+ ],
+ "Raphaela Folie": [
+  "Came up",
+  "Caldaro, Italy",
+  "Imoco Volley Conegliano (club site)",
+  "https://imocovolley.it/en/sometimes-they-come-back-raphaela-folie-is-panther-again-exactly-10-years-after-the-first-announcement-a-new-adventure-in-gialloblu-begins/"
+ ],
+ "Xiangyu Gong": [
+  "Early club",
+  "Jiangsu, China",
+  "Xinhua",
+  "https://english.news.cn/20250614/e909908df0d1432ead7d2e4b5c6bc87d/c.html"
+ ],
+ "Chompoo Guedpard": [
+  "Came up",
+  "Ang Thong sports school, Thailand",
+  "FIVB",
+  "https://www.fivb.com/thailands-next-generation-pornpun-guedpard/"
+ ],
+ "Kotoe Inoue": [
+  "Came up",
+  "Kyoto Tachibana High School, Japan",
+  "NEC Red Rockets press release (PR Times)",
+  "https://prtimes.com/main/html/rd/p/000000058.000051247.html"
+ ],
+ "Miiku Iwasawa": [
+  "Came up",
+  "Shimokitazawa Seitoku High School, Japan",
+  "Volleyball King",
+  "https://volleyballking.jp/article/84556/"
+ ],
+ "Sasipaporn Janthawisut": [
+  "Came up",
+  "Nakhon Non Wittaya sports school, Thailand",
+  "Daily News (Thailand)",
+  "https://www.dailynews.co.th/news/6159217/"
+ ],
+ "Magdalena Jurczyk": [
+  "Came up",
+  "Karpaty Krosno, Poland",
+  "Super Nowości",
+  "https://supernowosci24.pl/sport/siatkowka/magdalena-jurczyk-w-drodze-na-szczyt/"
+ ],
+ "Manami Kojima": [
+  "Came up",
+  "Aoyama Gakuin University, Japan",
+  "Funabashi City",
+  "https://www.city.funabashi.lg.jp/funabashistyle/jp/topics/p129830.html"
+ ],
+ "Sara Loda": [
+  "Came up",
+  "Foppapedretti Bergamo, Italy",
+  "Bergamo Rossoblù",
+  "https://bergamorossoblu.com/pallavolista/sara-loda-schiacciatrice-pallavolo/"
+ ],
+ "Ana Malešević": [
+  "Early club",
+  "Vizura Belgrade, Serbia",
+  "Firenze Viola Supersport Live",
+  "https://firenzeviolasupersportlive.it/?p=265124"
+ ],
+ "Pauline Martin": [
+  "Came up",
+  "Topsportschool Vilvoorde, Belgium",
+  "Top Volley Belgium",
+  "https://topvolleybelgium.be/news/pauline-martin-belgiums-new-star-as-opposite-hitter"
+ ],
+ "Milica Medved": [
+  "Early club",
+  "Omladinac Novi Banovci, Serbia",
+  "Politika (Žurnal)",
+  "https://zurnal.politika.rs/scc/clanak/258298/odbojka/super-liga/milica-medved-novi-libero-tent-a"
+ ],
+ "Sachi \"Jaja\" Minowa": [
+  "Came up",
+  "National University, Philippines",
+  "Philippine Daily Inquirer",
+  "https://sports.inquirer.net/686545/jaja-santiago-joins-san-francisco-signal-in-us-league-lovb"
+ ],
+ "Ivonee Montaño": [
+  "Came up",
+  "Valle del Cauca, Colombia",
+  "Bizarro Mesa",
+  "https://bizarromesa.com/ivonne-montano-voleibol/"
+ ],
+ "Beatrice Negretti": [
+  "Came up",
+  "Busto Arsizio, Italy",
+  "Lega Volley Femminile (Italian league)",
+  "https://www.legavolleyfemminile.it/il-bisonte-ingaggia-a-tempo-il-libero-beatrice-negretti/"
+ ],
+ "Piyanut Pannoy": [
+  "Early club",
+  "Azerrail Baku, Azerbaijan",
+  "PPTV HD36 (Thai news)",
+  "https://www.pptvhd36.com/sport/news/253489"
+ ],
+ "Miroslava Paskova": [
+  "Early club",
+  "Levski Sofia, Bulgaria",
+  "BGvolleyball.com",
+  "https://bgvolleyball.com/new.php?id=367048"
+ ],
+ "Anna Pogany": [
+  "Came up",
+  "Rote Raben Vilsbiburg, Germany",
+  "CEV (EuroVolley 2023)",
+  "https://eurovolley.cev.eu/en/2023/women/ambassadors/anna-pogany/"
+ ],
+ "Mina Popović": [
+  "Early club",
+  "Gimnazijalac Kraljevo, Serbia",
+  "Večernje novosti (Serbia)",
+  "http://www.novosti.rs/vesti/sport.297.html:411849-Mina-Popovic---Ples-balerine-na-mrezi"
+ ],
+ "Ana Carolina da Silva": [
+  "Came up",
+  "Mackenzie, Brazil",
+  "Olimpíada Todo Dia",
+  "https://www.olimpiadatododia.com.br/atletas/volei-feminino/carol-selecao-brasileira-de-volei-olimpiada-de-toquio-2020/"
+ ],
+ "Indre Sorokaite": [
+  "Early club",
+  "Montesilvano, Italy",
+  "Savino Del Bene Scandicci (club site)",
+  "https://savinodelbenevolley.it/news/orthmann-ai-saluti-arriva-indre-sorokaite"
+ ],
+ "Monique Strubbe": [
+  "Came up",
+  "VC Olympia Dresden, Germany",
+  "DSC Volley (club site)",
+  "https://www.dscvolley.de/erster-profi-vertrag-fuer-monique-strubbe/"
+ ],
+ "Britte Stuut": [
+  "Came up",
+  "Talentteam Papendal, Netherlands",
+  "Nevobo (Dutch federation)",
+  "https://www.volleybal.nl/nieuws/speelster-in-the-picture-britte-stuut-van-talentteam-papendal"
+ ],
+ "Amandha Sylves": [
+  "Came up",
+  "Pôle Espoir de Boulouris, France",
+  "La Guida (Cuneo)",
+  "https://laguida.it/2023/06/03/amandha-sylves-rinforzo-al-centro-per-la-cuneo-granda-volley"
+ ],
+ "Aleksandra Szczygłowska": [
+  "Came up",
+  "Truso Elbląg, Poland",
+  "Polska Grupa",
+  "https://polskagrupa.com/aktualnosci/szczyglowska-lovb-minnesota-siatkowka/"
+ ],
+ "Mengjie Wang": [
+  "Came up",
+  "Shandong, China",
+  "Dazhong (Shandong news)",
+  "https://jinan.dzwww.com/qcxw/202511/t20251120_16750395.htm"
+ ],
+ "Iga Wasilewska": [
+  "Came up",
+  "Legionovia Legionowo, Poland",
+  "Siatka.org",
+  "https://siatka.org/pokaz/stany-zjednoczone-atlanta-vibe-iga-wasilewska-transfer/"
+ ],
+ "Helena Wenk": [
+  "Came up",
+  "Joinville and Flamengo, Brazil",
+  "Lance!",
+  "https://www.lance.com.br/volei/ex-sesc-flamengo-e-destaque-da-selecao-e-anunciada-na-lovb.html"
+ ]
+},
+"pos": {
+ "Amber Igiede": "MB",
+ "Ana B Correa": "MB",
+ "Andrea Mitrovic": "OH",
+ "Anita Anwusi": "MB",
+ "Anna Haak": "OH",
+ "Annie Cesar": "L",
+ "Audriana Fitzmorris": "OPP",
+ "Bailey Miller": "OH",
+ "Carli Lloyd": "S",
+ "Carly DeHoog": "OPP",
+ "Dani Drews": "OH",
+ "Gabby Blossom": "S",
+ "Xiangyu Gong": "OPP",
+ "Haleigh Washington": "MB",
+ "Iga Wasilewska": "MB",
+ "Indre Sorokaite": "OH",
+ "Jaali Winters": "OH",
+ "Jazmine White": "MB",
+ "Julia Brown": "OH",
+ "Kimberly Drewniok": "OPP",
+ "Laura Dijkema": "S",
+ "Leah Hardeman": "OH",
+ "Logan Eggleston": "OH",
+ "Madi Bugg": "S",
+ "Magdalena Jehlarova": "MB",
+ "Magdalena Jurczyk": "MB",
+ "Mariena Hayden": "OH",
+ "Mary Lake": "L",
+ "Maya Sands": "L",
+ "Miroslava Paskova": "OH",
+ "Raphaela Folie": "MB",
+ "Roni Jones-Perry": "OH",
+ "Sara Loda": "OH",
+ "Serena Gray": "MB",
+ "Skylar Fields": "OPP",
+ "Sophie Fischer": "MB",
+ "Zoe Jarvis": "L",
+ "Brie Fransen": "S"
+},
+"roster27": {
+ "Bailey Miller": "Austin",
+ "Skylar Fields": "Minnesota",
+ "Serena Gray": "San Francisco",
+ "Amber Igiede": "Houston",
+ "Haleigh Washington": "Los Angeles",
+ "Roni Jones-Perry": "Salt Lake",
+ "Dani Drews": "Salt Lake",
+ "Jazmine White": "Salt Lake",
+ "Maya Sands": "Salt Lake",
+ "Brie Fransen": "Austin",
+ "Carli Lloyd": "Los Angeles",
+ "Miroslava Paskova": "Atlanta",
+ "Anna Pogany": "Miami",
+ "Sophie Fischer": "Atlanta"
+},
+"roster27src": {
+ "Brie Fransen": [
+  "LOVB Austin roster release, OurSports Central",
+  "https://www.oursportscentral.com/services/releases/defending-champs-unveil-roster/n-6387737"
+ ],
+ "Carli Lloyd": [
+  "MyNewsLA, roster story of July 15",
+  "https://mynewsla.com/sports/2026/07/15/pro-volleyball-franchise-unveils-la-roster/"
+ ],
+ "Miroslava Paskova": [
+  "VolleyWeek",
+  "https://volleyweek.bg/en/article/28802-Miroslava-Paskova-starts-the-season-against-a-newcomer-all-matches-will-be-available-to-Bulgarian-fans"
+ ],
+ "Anna Pogany": [
+  "Volleyball Insider",
+  "https://volleyball-insider.com/national/anna-pogany-beendet-reha-in-muenchen-comeback-rueckt-naeher/"
+ ],
+ "Sophie Fischer": [
+  "Volleybox team list (not a team release)",
+  "https://women.volleybox.net/lovb-atlanta-t27419"
+ ]
+},
+"now": {
+ "Julia Brown": [
+  "With the Dallas Pulse (MLV) this season.",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2026/06/dallas-pulse-add-former-nc-state-teammates-julia-brown-and-maggie-speaks-to-2027-roster",
+  "2026-06-29"
+ ],
+ "Madi Bugg": [
+  "With the Grand Rapids Rise (MLV) this season.",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2026/06/rise-add-accomplished-trio-in-madi-bugg-carly-dehoog-and-tessa-polder",
+  "2026-06-08"
+ ],
+ "Anita Anwusi": [
+  "With the Atlanta Vibe (MLV) this season.",
+  "Major League Volleyball",
+  "https://mlvb.com/atlanta-vibe/vibe-transactions",
+  "2026-06-12"
+ ],
+ "Annie Cesar": [
+  "With FC Porto in Portugal this season.",
+  "A Bola; CEV profile also lists FC Porto for its 2027 cups",
+  "https://www.abola.pt/noticias/annie-cesar-e-reforco-para-o-voleibol-portista-2026070714411008336",
+  "2026-07-07"
+ ],
+ "Laura Dijkema": [
+  "With Panionios in Greece this season.",
+  "Volleyland (Greece)",
+  "https://volleyland.gr/arthra/panionios-betsson-ki-episima-sta-kyanerythra-i-ntikema/",
+  "2026-07-11"
+ ],
+ "Kimberly Drewniok": [
+  "With the Omaha Supernovas (MLV) this season.",
+  "Omaha Supernovas release on OurSports Central; also on MLV's 2027 Omaha roster",
+  "https://www.oursportscentral.com/services/releases/supernovas-return-largest-group-in-franchise-history-kubik-headlines-newcomers/n-6367943",
+  "2026-05-28"
+ ],
+ "Raphaela Folie": [
+  "With Imoco Volley Conegliano in Italy this season.",
+  "Imoco Volley Conegliano (club site); OA Sport's October 2026 list agrees",
+  "https://imocovolley.it/en/sometimes-they-come-back-raphaela-folie-is-panther-again-exactly-10-years-after-the-first-announcement-a-new-adventure-in-gialloblu-begins/",
+  "2026-05-31"
+ ],
+ "Xiangyu Gong": [
+  "With the KUROBE AquaFairies Toyama in Japan this season.",
+  "Sina Sports",
+  "https://sports.sina.cn/others/2026-11-23/detail-inizszea5480210.d.html",
+  "2026-11-23"
+ ],
+ "Magdalena Jurczyk": [
+  "With ŁKS Łódź in Poland this season.",
+  "Łódzki Sport",
+  "https://lodzkisport.pl/siatkowa/to-juz-oficjalnie-reprezentantka-polski-w-lks-ie-commercecon-lodz/tABPnFCDJDfcMWeK3XCg",
+  "2026-07-29"
+ ],
+ "Milica Medved": [
+  "With TENT Obrenovac in Serbia this season.",
+  "Telegraf.rs",
+  "https://www.telegraf.rs/sport/ostali-sportovi/4409986-srbija-ovo-ne-pamti-milica-pise-istoriju-ovo-si-u-sportu-nije-desilo-igra-u-jednom-a-radi-u-drugom-klubu",
+  "2026-10-06"
+ ],
+ "Andrea Mitrovic": [
+  "With Praia Clube in Brazil this season.",
+  "Itatiaia",
+  "https://www.itatiaia.com.br/esportes/volei/volei-dentil-praia-clube-anuncia-elenco-com-retornos-e-renovacoes/",
+  "2026-06-16"
+ ],
+ "Indre Sorokaite": [
+  "With Kaunas-VDU in Lithuania this season.",
+  "15min.lt",
+  "https://www.15min.lt/sportas/naujiena/kita/skambus-sugrizimas-olimpinese-zaidynese-italijai-atstovavusi-indre-sorokaite-zais-kaune-26-2749586",
+  "2026-08-25"
+ ],
+ "Iga Wasilewska": [
+  "With the Atlanta Vibe (MLV) this season.",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2026/06/atlanta-vibe-prize-veteran-experience-to-close-first-wave-of-free-agency",
+  "2026-06-19"
+ ],
+ "Carly DeHoog": [
+  "With the Grand Rapids Rise (MLV) this season.",
+  "Major League Volleyball, 2027 roster",
+  "https://mlvb.com/teams/grand-rapids-rise/roster/2027-roster/players/carly-dehoog",
+  "2027 season, page as of Dec 25, 2026"
+ ],
+ "Magdalena Jehlarova": [
+  "With San Giovanni in Marignano in Italy this season.",
+  "QS Quotidiano Sportivo match report",
+  "https://sport.quotidiano.net/locale/volley/sfida-prestigiosa-san-giovanni-perde-8806459a",
+  "Dec 10, 2026"
+ ],
+ "Leah Hardeman": [
+  "With the Grand Rapids Rise (MLV) this season.",
+  "Major League Volleyball, 2027 roster",
+  "https://mlvb.com/teams/grand-rapids-rise/roster/2027-roster/players/leah-hardeman",
+  "2027 season, page as of Dec 25, 2026"
+ ],
+ "Zoe Jarvis": [
+  "With the Atlanta Vibe (MLV) this season.",
+  "Major League Volleyball, 2027 roster",
+  "https://mlvb.com/teams/atlanta-vibe/roster/atlanta-vibe-2027-roster/players/zoe-jarvis",
+  "2027 season, page as of Oct 29, 2026"
+ ],
+ "Logan Eggleston": [
+  "With Chieri in Italy this season.",
+  "QS Quotidiano Sportivo match report",
+  "https://sport.quotidiano.net/locale/volley/sfida-prestigiosa-san-giovanni-perde-8806459a",
+  "Dec 10, 2026"
+ ],
+ "Jaali Winters": [
+  "With PFU BlueCats Ishikawa Kahoku in Japan this season.",
+  "Volleyball King (Japan)",
+  "https://volleyballking.jp/article/87046/",
+  "July 27, 2026"
+ ],
+ "Audriana Fitzmorris": [
+  "With Gwangju SOOPers in South Korea this season.",
+  "SBS News (Korea) match report",
+  "https://news.sbs.co.kr/english/article.do?news_id=N1008911460",
+  "Dec 27, 2026"
+ ],
+ "Mariena Hayden": [
+  "With the Vegas Thrill (MLV) this season.",
+  "Major League Volleyball",
+  "https://mlvb.com/news/2026/10/unlv-honors-mariena-hayden-with-jersey-retirement",
+  "Oct 17, 2026"
+ ],
+ "Anna Haak": [
+  "With Victorina Himeji in Japan this season.",
+  "Victorina Himeji",
+  "https://www.victorina-vc.jp/information/20260721-01",
+  "July 21, 2026"
+ ],
+ "Ana B Correa": [
+  "Retired as a player in April 2026. Now an assistant coach with LOVB Atlanta.",
+  "Web Vôlei",
+  "https://webvolei.com.br/lovb-atlanta-anuncia-bia-como-nova-assistente-tecnica/",
+  "2026-08-20"
+ ],
+ "Gabby Blossom": [
+  "Now an assistant coach at Oklahoma.",
+  "Oklahoma Athletics",
+  "https://soonersports.com/sports/volleyball/roster/coaches/gabby--blossom/1325",
+  "2026 season; hired May 26, 2026"
+ ]
+},
+"prev": {
+ "Mimi Colyer": "Dallas Pulse (MLV)",
+ "Sherridan Atkinson": "Leonas de Ponce, Puerto Rico",
+ "Jaelyn Keene": "Indy Ignite (MLV)",
+ "Lindsay Krause-Wildeman": "Pinkin de Corozal, Puerto Rico",
+ "Reagan Rutherford": "Volley Mulhouse Alsace, France",
+ "Sabrina Starks": "CSO Voluntari 2005, Romania",
+ "Helena Wenk": "Flamengo, Brazil",
+ "Morgan Perkins": "San Diego Mojo (MLV)",
+ "Amandha Sylves": "Monviso Volley, Italy",
+ "Jenny Mosser": "Atlanta Vibe (MLV)",
+ "Sarah Parsons": "Omaha Supernovas (MLV)",
+ "Sydney Hilley": "Omaha Supernovas (MLV)",
+ "Brooke Mosher": "Omaha Supernovas (MLV)",
+ "Aleksandra Szczygłowska": "DevelopRes Rzeszów, Poland"
+},
+"pos_src": {
+ "Andrea Mitrovic": [
+  "Arizona State Athletics",
+  "https://www.oursportscentral.com/services/releases/new-squad-just-dropped-for-lovb-madison/n-6265906"
+ ]
+},
+"extra": {
+ "Reagan Rutherford": {
+  "height": "6-0",
+  "path": [
+   "Kentucky",
+   "Texas",
+   "LOVB Nebraska"
+  ],
+  "honors": [
+   "AVCA third-team All-American, 2022 and 2023",
+   "National champion with Kentucky, 2020 season"
+  ],
+  "road": [
+   [
+    "2020 to 2023",
+    "Kentucky",
+    "National champion as a freshman, then twice third-team All-American."
+   ],
+   [
+    "2024",
+    "Texas",
+    "All-SEC second team."
+   ],
+   [
+    "2025-26",
+    "Volley Mulhouse Alsace, France",
+    "Won the French league title."
+   ],
+   [
+    "2026-27",
+    "LOVB Nebraska",
+    "Named to the team in July."
+   ]
+  ],
+  "sources": [
+   [
+    "LOVB box scores",
+    "https://www.lovb.com"
+   ],
+   [
+    "Texas player page",
+    "https://texaslonghorns.com/sports/volleyball/roster/rutherford-reagan/13375"
+   ],
+   [
+    "LOVB Nebraska roster release, July 15",
+    "https://www.oursportscentral.com/services/releases/lovb-nebraska-announces-2026-27-roster/n-6388437"
+   ],
+   [
+    "our LOVB Scores page",
+    "https://www.therotationvb.com/pro-scores"
+   ]
+  ]
+ }
+},
+"stories": [
+ {
+  "slug": "rotation-weekly-pitt-first-title-five-straight-aces",
+  "title": "the Rotation Weekly: Pitt's first title and five straight aces",
+  "by": "Clayton Smith Jr. and Dr. Ronnie Collins",
+  "date": "Dec. 28",
+  "players": [
+   "Reagan Rutherford",
+   "Jenny Mosser",
+   "Kathryn Boden",
+   "Tessa Grubbs",
+   "Nova Marring"
+  ]
+ },
+ {
+  "slug": "mlv-2027-season-uncertainty-and-opportunity",
+  "title": "Uncertainty and Opportunity: MLV Opens Its 2027 Season",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 28",
+  "players": [
+   "Mimi Colyer",
+   "Brooke Nuneviller",
+   "Sydney Hilley"
+  ]
+ },
+ {
+  "slug": "lovb-nebraska-beats-san-francisco-home-opener",
+  "title": "Rutherford, Nebraska Stay Unbeaten With Four-Set Win Over San Francisco",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 24",
+  "players": [
+   "Reagan Rutherford",
+   "Halimatou Bah",
+   "Chompoo Guedpard",
+   "Lexi Rodriguez",
+   "Ella Foti",
+   "Kelsey Cook",
+   "Anne Buijs"
+  ]
+ },
+ {
+  "slug": "lovb-minnesota-beats-miami-home-opener",
+  "title": "Mosser, Minnesota Win Expansion Clash With Miami in Home Opener",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 23",
+  "players": [
+   "Sydney Hilley",
+   "Jenny Mosser",
+   "Sarah Parsons",
+   "Helena Wenk",
+   "Miiku Iwasawa",
+   "Amandha Sylves",
+   "Tori Dixon"
+  ]
+ },
+ {
+  "slug": "lovb-nebraska-beats-madison-opener",
+  "title": "Nebraska Closes on a 6-0 Run to Spoil Madison's Opener",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 22",
+  "players": [
+   "Reagan Rutherford",
+   "Mimi Colyer",
+   "Ella Foti",
+   "Jordan Larson",
+   "Anne Buijs",
+   "Callie Schwarzenbach",
+   "Anna Hall"
+  ]
+ },
+ {
+  "slug": "lovb-atlanta-sweeps-sf-signal",
+  "title": "Grubbs, Marring and Alanko Lead LOVB Atlanta's Sweep of the SF Signal",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 20",
+  "players": [
+   "Tessa Grubbs",
+   "Nova Marring",
+   "Kaisa Alanko"
+  ]
+ },
+ {
+  "slug": "lovb-la-orbit-sweeps-houston-debut",
+  "title": "LA Orbit Sweep LOVB Houston in Franchise Debut",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 19",
+  "players": [
+   "Jordan Thompson",
+   "Nia Reed",
+   "Samantha Francis",
+   "Kathryn Boden",
+   "Jess Mruzik",
+   "Madi Kingdon Rishel",
+   "Rachel Fairbanks"
+  ]
+ },
+ {
+  "slug": "lovb-nebraska-sweeps-austin-opener",
+  "title": "Nebraska Sweeps Two-Time Champ Austin in LOVB Opener",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 17",
+  "players": [
+   "Jordan Larson",
+   "Madi Banks",
+   "Madisen Skinner",
+   "Camryn Haworth",
+   "Anne Buijs",
+   "Ella Foti"
+  ]
+ },
+ {
+  "slug": "lovb-season-3-preview",
+  "title": "Pro Volleyball Is Back: LOVB Opens Season 3 With 10 Teams",
+  "by": "Dr. Ronnie Collins",
+  "date": "Dec. 14",
+  "players": [
+   "Jordan Thompson",
+   "Madisen Skinner"
+  ]
+ }
+],
+"videos": {
+ "261223-sf-neb": [
+  "lm8mzcwjji0",
+  "Nebraska vs. San Francisco",
+  "28 min"
+ ],
+ "261222-mia-min": [
+  "gnvsTcBkJCs",
+  "Minnesota vs. Miami",
+  "6 min"
+ ],
+ "261221-neb-mad": [
+  "jU7_4qf6Lno",
+  "Nebraska at Madison",
+  "31 min"
+ ],
+ "261219-sf-atl": [
+  "PCpoJVmtpI0",
+  "Atlanta vs. San Francisco",
+  "short clip"
+ ],
+ "261218-la-htx": [
+  "EnQa7-y8kzw",
+  "LA Orbit at Houston",
+  "13 min"
+ ],
+ "261216-neb-atx": [
+  "mAdKrQ4-Bg4",
+  "Nebraska at Austin",
+  "3 min"
+ ]
+}
+}
