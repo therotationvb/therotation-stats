@@ -1,0 +1,82 @@
+{
+ "updated": "2026-12-29",
+ "worldcup": {"start": "2027-08-19", "end": "2027-09-05", "first": "US vs. Greece", "firstline": "Thursday, August 19, at Kia Center in Orlando. The start time isn't announced yet."},
+ "events": [
+  {"start": "2027-06-02", "end": "2027-06-06", "name": "Nations League, week 1", "place": "China", "tba": "City not announced", "text": "In the US pool: China, Türkiye, Japan, Thailand and Slovenia."},
+  {"start": "2027-06-16", "end": "2027-06-20", "name": "Nations League, week 2", "place": "United States", "home": true, "tba": "City not announced", "text": "In the US pool: Brazil, Japan, Serbia, France and Belgium."},
+  {"start": "2027-07-07", "end": "2027-07-11", "name": "Nations League, week 3", "place": "Japan", "tba": "City not announced", "text": "In the US pool: Japan, Italy, the Netherlands, Canada and the Dominican Republic."},
+  {"start": "2027-07-21", "end": "2027-07-25", "name": "Nations League Finals", "place": "", "tba": "Host not announced", "text": "For the top teams after week 3. The US has to earn its way in."},
+  {"start": "2027-08-02", "end": "2027-08-07", "name": "Pan American Games", "place": "Lima, Peru", "text": "The women's dates, which can still change. The US won the 2026 Pan American Cup, a qualifier for these Games, but the list of teams isn't confirmed yet."},
+  {"start": "2027-08-19", "end": "2027-09-05", "name": "World Cup", "place": "United States and Canada", "home": true, "text": "Opens with US vs. Greece in Orlando on August 19. The US also plays Thailand and Mexico there by August 25, on days not announced yet."}
+ ],
+ "eventsnote": "Four matches in each Nations League week, so the US won't meet every team in its pool. The match schedule isn't out yet.",
+ "path": [
+  {"when": "Aug 19 to 25", "city": "Orlando", "arena": "Kia Center", "round": "Pool play", "text": "Greece on August 19, then Thailand and Mexico. The top two go on."},
+  {"when": "Aug 27", "city": "Omaha", "arena": "CHI Health Center", "round": "Round of 16", "text": "First or second, the US would come here to play Poland, Germany, Slovenia or Cuba."},
+  {"when": "Aug 30 and 31", "city": "Anaheim", "arena": "Honda Center", "round": "Quarterfinals", "text": "The last eight teams, all in one arena from here on."},
+  {"when": "Sept 2 to 5", "city": "Anaheim", "arena": "Honda Center", "round": "Semifinals and final", "text": "Semifinals September 2, bronze match September 4, final September 5."}
+ ],
+ "pools": [
+  {"p": "D", "city": "Orlando", "teams": ["United States", "Thailand", "Mexico", "Greece"]},
+  {"p": "B", "city": "Orlando", "teams": ["Brazil", "Czechia", "Kenya", "Korea"]},
+  {"p": "A", "city": "Omaha", "teams": ["Italy", "Belgium", "Colombia", "Puerto Rico"]},
+  {"p": "F", "city": "Omaha", "teams": ["Japan", "Russia", "Argentina", "Bulgaria"]},
+  {"p": "E", "city": "Montreal", "teams": ["Poland", "Germany", "Slovenia", "Cuba"]},
+  {"p": "G", "city": "Montreal", "teams": ["Canada", "Serbia", "Ukraine", "Cameroon"]},
+  {"p": "C", "city": "Quebec City", "teams": ["Türkiye", "Dominican Republic", "France", "Egypt"]},
+  {"p": "H", "city": "Quebec City", "teams": ["China", "Netherlands", "Sweden", "Switzerland"]}
+ ],
+ "watch": [
+  {"name": "World Cup in the US", "on": "ION", "link": "https://iontelevision.com/find-us", "cost": "Free", "text": "19 matches live on TV, free with an antenna. The other 45 will stream, and where to find them isn't announced yet."},
+  {"name": "World Cup in Canada", "on": "CBC", "text": "Canada's matches."},
+  {"name": "Nations League", "on": "VBTV", "link": "https://tv.volleyballworld.com/", "cost": "Subscription", "text": "Every match, live. No US TV channel is announced for 2027."},
+  {"name": "Pan American Games", "on": "To come", "text": "We haven't seen a US channel named yet."}
+ ],
+ "tickets": {
+  "link": "https://www.wvwc27.org/tickets",
+  "rows": [
+   {"name": "All-session pass, one pool city", "price": "From $290", "text": "All 14 matches in Orlando, Omaha, Montreal or Quebec City."},
+   {"name": "All-session pass, Anaheim", "price": "From $261", "text": "Quarterfinals through the final."},
+   {"name": "6-pack", "price": "From $22 a match", "text": "Any six matches in one pool city."},
+   {"name": "Single match, day and group tickets", "price": "In January", "text": "The day they go on sale isn't announced yet."},
+   {"name": "Nations League, US week", "price": "Not on sale", "text": "Waiting on the city and the arena."}
+  ],
+  "note": "Following the US? An Orlando pass doesn't cover the Round of 16, which would be in Omaha. World Cup tickets are non-refundable. Prices are in US dollars, as listed December 8."
+ },
+ "roster": {
+  "status": "The 2027 team isn't named yet.",
+  "line": "This is the most recent top US team, from the NORCECA Championship in August 2026.",
+  "groups": [
+   ["Setters", [["2", "Jordyn Poulter", "Illinois", "LOVB Salt Lake", "jordyn-poulter"], ["11", "Saige Ka'aha'aina-Torres", "Texas", "LOVB Atlanta", "saige-kaahaaina-torres"]]],
+   ["Outside hitters", [["3", "Avery Skinner", "Kentucky"], ["10", "Simone Lee-Wank", "Penn State"], ["25", "Kara Hallock", "Washington", "San Francisco Signal", "kara-hallock"], ["27", "Madi Kubik-Banks", "Nebraska", "LOVB Austin", "madi-banks"], ["33", "Logan Eggleston", "Texas", "", "logan-eggleston"]]],
+   ["Opposites", [["12", "Jordan Thompson", "Cincinnati", "LOVB Houston", "jordan-thompson"], ["34", "Stephanie Samedy", "Minnesota"]]],
+   ["Middle blockers", [["7", "Asjia O'Neal", "Texas", "LOVB Austin", "asjia-oneal"], ["16", "Dana Rettke", "Wisconsin"], ["24", "Chiaka Ogbogu", "Texas"]]],
+   ["Liberos", [["6", "Morgan Hentz", "Stanford"], ["8", "Lexi Rodriguez", "Nebraska", "LOVB Nebraska", "lexi-rodriguez"]]]
+  ],
+  "note": "Setter Micha Hancock and middle blocker Molly McCage were on the Nations League team in July. Tap a linked name for LOVB stats on our site.",
+  "second": {
+   "title": "The team that won gold in September",
+   "line": "A second US group won the NORCECA Final Six in Mexico on September 27, 2026, with seven wins in seven matches.",
+   "groups": [
+    ["Setters", [["7", "Ella Powell", "Washington", "San Francisco Signal", "ella-may-powell"], ["20", "Rachel Fairbanks", "Pitt", "LA Orbit", "rachel-fairbanks"]]],
+    ["Outside hitters", [["9", "Jess Mruzik", "Michigan, Penn State", "LOVB Houston", "jess-mruzik"], ["21", "Claire Hoffman", "Washington", "LOVB Salt Lake", "claire-hoffman"], ["25", "Callie Schwarzenbach", "Nebraska, Long Beach State", "LOVB Madison", "callie-schwarzenbach"], ["30", "Eva Hudson", "Purdue, Kentucky", "LOVB Atlanta", "eva-hudson"], ["99", "Caitie Baird", "Stanford"]]],
+    ["Opposites", [["12", "Temi Thomas-Ailara", "Northwestern, Wisconsin", "LOVB Madison", "temi-thomas-ailara"], ["77", "Sami Francis", "Stanford", "LA Orbit", "samantha-francis"]]],
+    ["Middle blockers", [["3", "Toyosi Onabanjo", "Kansas"], ["11", "Natalie Foster", "Wichita State, SMU"], ["13", "Onye Ofoegbu", "UC Irvine, Oregon", "LA Orbit", "onye-ofoegbu"]]],
+    ["Liberos", [["19", "Elena Oglivie", "Stanford", "LOVB Madison", "elena-oglivie"], ["22", "Elena Scott", "Louisville"]]]
+   ]
+  },
+  "coaches": [["Erik Sullivan", "Head coach"], ["Tayyiba Haneef-Park", "Assistant coach"], ["Brandon Taliaferro", "Assistant coach"]]
+ },
+ "last": [
+  ["Nations League", "Quarterfinal", "10-2 and the top seed, then a five-set loss to China."],
+  ["NORCECA Championship", "Silver", "Lost the final to Canada in five sets."],
+  ["Pan American Cup", "Gold", "Swept the Dominican Republic in the final."],
+  ["NORCECA Final Six", "Gold", "Swept Mexico in the final."]
+ ],
+ "stories": [
+  ["lovb-nebraska-beats-san-francisco-home-opener", "Rutherford, Nebraska Stay Unbeaten With Four-Set Win Over San Francisco", "Dec. 24, with Lexi Rodriguez"],
+  ["lovb-la-orbit-sweeps-houston-debut", "LA Orbit Sweep LOVB Houston in Franchise Debut", "Dec. 19, with Jordan Thompson"],
+  ["lovb-nebraska-sweeps-austin-opener", "Nebraska Sweeps Two-Time Champ Austin in LOVB Opener", "Dec. 17, with Madi Banks"]
+ ],
+ "sources": "Sources: USA Volleyball, the FIVB, the World Cup organizing committee, Volleyball Canada, Scripps, NORCECA and Panam Sports."
+}
