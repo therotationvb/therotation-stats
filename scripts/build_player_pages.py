@@ -1,4 +1,4 @@
-"""Builds site/lovb_players.json, the data behind therotationvb.com/players: one entry per LOVB player, from our own files
+"""Builds site/lovb_players.json, the data behind therotationvb.com/players (and lovb_player_links.json, which names have a page): one entry per LOVB player, from our own files
 (pro_scores.json, pro_scores_2026.json, pro_leaders*.json, lovb_home.json) plus lovb_player_facts.json, which is kept by hand
 (colleges, positions, name changes, 2027 roster spots, stories, videos). It reads no website.
 
@@ -176,3 +176,7 @@ for k_,v in gaps.items():
 if bad: sys.exit('Totals differ from the leader lists; nothing written.')
 o=R/'site';o.mkdir(exist_ok=True)
 (o/'lovb_players.json').write_text(json.dumps(dict(through=THRU,players=OUT),ensure_ascii=False,separators=(',',':')))
+# lovb_player_links.json: every name used in our stats that has a page, so the Stats page, box scores and home page can link it.
+# Set "links" to false in lovb_player_facts.json to turn every such link back into plain text.
+LINKS={n:slug(n) for n in P};LINKS.update({a:slug(n) for a,n in SAME.items() if n in P})
+(o/'lovb_player_links.json').write_text(json.dumps(LINKS if F.get('links',True) else {},ensure_ascii=False,separators=(',',':'),sort_keys=True))
