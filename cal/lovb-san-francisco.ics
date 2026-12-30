@@ -1,0 +1,329 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:San Francisco Signal
+X-WR-CALNAME:San Francisco Signal
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261219-sf-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261220T000000Z
+DTEND:20261220T023000Z
+SUMMARY:LOVB: San Francisco at Atlanta (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:San Francisco Signal at LOVB Atlanta\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:261223-sf-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261224T010000Z
+DTEND:20261224T033000Z
+SUMMARY:LOVB: San Francisco at Nebraska (USA Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:San Francisco Signal at LOVB Nebraska\n\nWatch: USA Network (TV
+  package)\n\nScore after the match: https://www.therotationvb.com/pro-scor
+ es\n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in t
+ he United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270107-sf-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T020000Z
+DTEND:20270108T043000Z
+SUMMARY:LOVB: San Francisco at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:San Francisco Signal at LOVB Salt Lake\n\nWatch: Yahoo Sports N
+ etwork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www
+ .therotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Ch
+ annels are for viewers in the United States. Times and channels can change
+ .
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270110-atl-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270111T010000Z
+DTEND:20270111T033000Z
+SUMMARY:LOVB: Atlanta at San Francisco (ESPN+)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Atlanta at San Francisco Signal\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270114-sf-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270115T030000Z
+DTEND:20270115T053000Z
+SUMMARY:LOVB: San Francisco at Los Angeles (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:San Francisco Signal at Los Angeles Orbit\n\nWatch: ESPN+ (subs
+ cription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270122-mad-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T053000Z
+SUMMARY:LOVB: Madison at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Madison at San Francisco Signal\n\nWatch: Fandango Stream 
+ (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/
+ 410\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\n
+ From the Rotation\, therotationvb.com. Channels are for viewers in the Uni
+ ted States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270128-atx-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270129T030000Z
+DTEND:20270129T053000Z
+SUMMARY:LOVB: Austin at San Francisco (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Austin at San Francisco Signal\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270130-sf-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T010000Z
+DTEND:20270131T033000Z
+SUMMARY:LOVB: San Francisco at Houston (Yahoo Sports Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:San Francisco Signal at LOVB Houston\n\nWatch: Yahoo Sports Net
+ work (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.t
+ herotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270204-sl-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270205T030000Z
+DTEND:20270205T053000Z
+SUMMARY:LOVB: Salt Lake at San Francisco (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Salt Lake at San Francisco Signal\n\nWatch: Yahoo Sports N
+ etwork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www
+ .therotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Ch
+ annels are for viewers in the United States. Times and channels can change
+ .
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270209-mia-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270210T030000Z
+DTEND:20270210T053000Z
+SUMMARY:LOVB: Miami at San Francisco (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Miami at San Francisco Signal\n\nWatch: Yahoo Sports Netwo
+ rk (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.the
+ rotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270221-sf-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T230000Z
+DTEND:20270222T013000Z
+SUMMARY:LOVB: San Francisco at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:San Francisco Signal at LOVB Austin\n\nWatch: ESPN+ (subscripti
+ on)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270226-la-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270227T030000Z
+DTEND:20270227T053000Z
+SUMMARY:LOVB: Los Angeles at San Francisco (Fandango Stream)
+DESCRIPTION:Los Angeles Orbit at San Francisco Signal\n\nWatch: Fandango St
+ ream (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volley
+ ball/410\n\nScore after the match: https://www.therotationvb.com/pro-score
+ s\n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in th
+ e United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270228-sf-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T230000Z
+DTEND:20270301T013000Z
+SUMMARY:LOVB: San Francisco at Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:San Francisco Signal at LOVB Madison\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270305-min-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270306T030000Z
+DTEND:20270306T053000Z
+SUMMARY:LOVB: Minnesota at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Minnesota at San Francisco Signal\n\nWatch: Fandango Strea
+ m (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleybal
+ l/410\n\nScore after the match: https://www.therotationvb.com/pro-scores\n
+ \nFrom the Rotation\, therotationvb.com. Channels are for viewers in the U
+ nited States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270310-sl-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270311T030000Z
+DTEND:20270311T053000Z
+SUMMARY:LOVB: Salt Lake at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Salt Lake at San Francisco Signal\n\nWatch: Fandango Strea
+ m (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleybal
+ l/410\n\nScore after the match: https://www.therotationvb.com/pro-scores\n
+ \nFrom the Rotation\, therotationvb.com. Channels are for viewers in the U
+ nited States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270313-sf-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270313T230000Z
+DTEND:20270314T013000Z
+SUMMARY:LOVB: San Francisco at Houston (Yahoo Sports Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:San Francisco Signal at LOVB Houston\n\nWatch: Yahoo Sports Net
+ work (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.t
+ herotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270319-neb-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:LOVB: Nebraska at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Nebraska at San Francisco Signal\n\nWatch: Fandango Stream
+  (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball
+ /410\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\
+ nFrom the Rotation\, therotationvb.com. Channels are for viewers in the Un
+ ited States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270324-la-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T020000Z
+DTEND:20270325T043000Z
+SUMMARY:LOVB: Los Angeles at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:Los Angeles Orbit at San Francisco Signal\n\nWatch: Fandango St
+ ream (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volley
+ ball/410\n\nScore after the match: https://www.therotationvb.com/pro-score
+ s\n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in th
+ e United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270328-sf-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270328T220000Z
+DTEND:20270329T003000Z
+SUMMARY:LOVB: San Francisco at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:San Francisco Signal at LOVB Austin\n\nWatch: ESPN+ (subscripti
+ on)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270401-sf-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270401T230000Z
+DTEND:20270402T013000Z
+SUMMARY:LOVB: San Francisco at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:San Francisco Signal at LOVB Miami\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270407-htx-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270408T020000Z
+DTEND:20270408T043000Z
+SUMMARY:LOVB: Houston at San Francisco (USA Network)
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:LOVB Houston at San Francisco Signal\n\nWatch: USA Network (TV 
+ package)\n\nScore after the match: https://www.therotationvb.com/pro-score
+ s\n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in th
+ e United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270411-sf-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:LOVB: San Francisco at Minnesota (ESPN+)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:San Francisco Signal at LOVB Minnesota\n\nWatch: ESPN+ (subscri
+ ption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.thero
+ tationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

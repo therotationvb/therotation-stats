@@ -1,0 +1,392 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Vegas Thrill
+X-WR-CALNAME:Vegas Thrill
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-741@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:MLV: Omaha at Vegas (Peacock)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Omaha Supernovas at Vegas Thrill\n\nWatch: Peacock (subscriptio
+ n)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-743@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270111T020000Z
+DTEND:20270111T043000Z
+SUMMARY:MLV: Minnesota at Vegas (CBS Sports Network)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Minnesota Forge at Vegas Thrill\n\nWatch: CBS Sports Network (T
+ V package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match
+ : https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotat
+ ionvb.com. Channels are for viewers in the United States. Times and channe
+ ls can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-745@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Vegas at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Vegas Thrill at DC Flight\n\nThe start time is not set yet. Thi
+ s entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-710@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T200000Z
+DTEND:20270117T223000Z
+SUMMARY:MLV: Vegas at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Vegas Thrill at Indy Ignite\n\nWatch: ESPN+ (subscription)\nhtt
+ ps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.co
+ m/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vi
+ ewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-775@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270122T030000Z
+DTEND:20270122T053000Z
+SUMMARY:MLV: Vegas at Los Angeles (YouTube)
+LOCATION:Honda Center
+DESCRIPTION:Vegas Thrill at Los Angeles Thunder\n\nWatch: YouTube (free)\nh
+ ttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: ht
+ tps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationv
+ b.com. Channels are for viewers in the United States. Times and channels c
+ an change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-678@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270127T030000Z
+DTEND:20270127T053000Z
+SUMMARY:MLV: Vegas at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Vegas Thrill at NorCal Rumble\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-752@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270201T010000Z
+DTEND:20270201T033000Z
+SUMMARY:MLV: Dallas at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Dallas Pulse at Vegas Thrill\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-748@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270204T000000Z
+DTEND:20270204T023000Z
+SUMMARY:MLV: Vegas at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Vegas Thrill at Minnesota Forge\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-694@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270206T010000Z
+DTEND:20270206T033000Z
+SUMMARY:MLV: Vegas at Omaha (Scripps Sports Network)
+LOCATION:CHI Health Center
+DESCRIPTION:Vegas Thrill at Omaha Supernovas\n\nWatch: Scripps Sports Netwo
+ rk (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: htt
+ ps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb
+ .com. Channels are for viewers in the United States. Times and channels ca
+ n change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-757@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270212T023000Z
+DTEND:20270212T050000Z
+SUMMARY:MLV: Orlando at Vegas (YouTube)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Orlando Valkyries at Vegas Thrill\n\nWatch: YouTube (free)\nhtt
+ ps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: http
+ s://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.
+ com. Channels are for viewers in the United States. Times and channels can
+  change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-759@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270214T023000Z
+DTEND:20270214T050000Z
+SUMMARY:MLV: NorCal at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:NorCal Rumble at Vegas Thrill\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-761@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T023000Z
+DTEND:20270220T050000Z
+SUMMARY:MLV: DC at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:DC Flight at Vegas Thrill\n\nWatch: ESPN+ (subscription)\nhttps
+ ://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com/
+ mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for view
+ ers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-762@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270222T030000Z
+DTEND:20270222T053000Z
+SUMMARY:MLV: Indy at Vegas (CBS Sports Network)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Indy Ignite at Vegas Thrill\n\nWatch: CBS Sports Network (TV pa
+ ckage)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match: ht
+ tps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationv
+ b.com. Channels are for viewers in the United States. Times and channels c
+ an change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-702@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270226T000000Z
+DTEND:20270226T023000Z
+SUMMARY:MLV: Vegas at Atlanta (YouTube)
+LOCATION:Gas South Arena
+DESCRIPTION:Vegas Thrill at Atlanta Vibe\n\nWatch: YouTube (free)\nhttps://
+ www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https://w
+ ww.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. 
+ Channels are for viewers in the United States. Times and channels can chan
+ ge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-811@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T200000Z
+DTEND:20270228T223000Z
+SUMMARY:MLV: Vegas at Orlando (ESPN+)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Vegas Thrill at Orlando Valkyries\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-765@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270305T023000Z
+DTEND:20270305T050000Z
+SUMMARY:MLV: Minnesota at Vegas (YouTube)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Minnesota Forge at Vegas Thrill\n\nWatch: YouTube (free)\nhttps
+ ://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https:
+ //www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.co
+ m. Channels are for viewers in the United States. Times and channels can c
+ hange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-767@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270308T010000Z
+DTEND:20270308T033000Z
+SUMMARY:MLV: Atlanta at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Atlanta Vibe at Vegas Thrill\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-735@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T190000Z
+DTEND:20270314T213000Z
+SUMMARY:MLV: Vegas at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Vegas Thrill at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-794@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T200000Z
+DTEND:20270321T223000Z
+SUMMARY:MLV: Vegas at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Vegas Thrill at Columbus Fury\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-769@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270326T013000Z
+DTEND:20270326T040000Z
+SUMMARY:MLV: Grand Rapids at Vegas (YouTube)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Grand Rapids Rise at Vegas Thrill\n\nWatch: YouTube (free)\nhtt
+ ps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: http
+ s://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.
+ com. Channels are for viewers in the United States. Times and channels can
+  change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-770@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270402T013000Z
+DTEND:20270402T040000Z
+SUMMARY:MLV: Columbus at Vegas (YouTube)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Columbus Fury at Vegas Thrill\n\nWatch: YouTube (free)\nhttps:/
+ /www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https://
+ www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com.
+  Channels are for viewers in the United States. Times and channels can cha
+ nge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-784@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Vegas at Los Angeles (time TBA\, ESPN+)
+LOCATION:Crypto.com Arena
+DESCRIPTION:Vegas Thrill at Los Angeles Thunder\n\nThe start time is not se
+ t yet. This entry gets the time once the league gives one.\n\nWatch: ESPN+
+  (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https://
+ www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com.
+  Channels are for viewers in the United States. Times and channels can cha
+ nge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-822@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270410T230000Z
+DTEND:20270411T013000Z
+SUMMARY:MLV: Vegas at Grand Rapids (ESPN+)
+LOCATION:Van Andel Arena
+DESCRIPTION:Vegas Thrill at Grand Rapids Rise\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-771@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270416T020000Z
+DTEND:20270416T043000Z
+SUMMARY:MLV: NorCal at Vegas (Peacock)
+LOCATION:Lee's Family Forum
+DESCRIPTION:NorCal Rumble at Vegas Thrill\n\nWatch: Peacock (subscription)\
+ nhttps://www.peacocktv.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-705@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270417T230000Z
+DTEND:20270418T013000Z
+SUMMARY:MLV: Vegas at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Vegas Thrill at Omaha Supernovas\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-772@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270424T013000Z
+DTEND:20270424T040000Z
+SUMMARY:MLV: Los Angeles at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Los Angeles Thunder at Vegas Thrill\n\nWatch: ESPN+ (subscripti
+ on)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

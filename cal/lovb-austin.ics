@@ -1,0 +1,325 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:LOVB Austin
+X-WR-CALNAME:LOVB Austin
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261216-neb-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261217T010000Z
+DTEND:20261217T033000Z
+SUMMARY:LOVB: Nebraska vs. Austin (ESPNU)
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:LOVB Nebraska vs. LOVB Austin\n\nLOVB First Serve\n\nWatch: ESP
+ NU (TV package)\n\nScore after the match: https://www.therotationvb.com/pr
+ o-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for viewer
+ s in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:261219-atx-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261220T020000Z
+DTEND:20261220T043000Z
+SUMMARY:LOVB: Austin at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Austin at LOVB Salt Lake\n\nWatch: Yahoo Sports Network (f
+ ree)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:261230-atx-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261231T010000Z
+DTEND:20261231T033000Z
+SUMMARY:LOVB: Austin at Madison (USA Network)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Austin at LOVB Madison\n\nWatch: USA Network (TV package)\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270106-atx-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270107T010000Z
+DTEND:20270107T033000Z
+SUMMARY:LOVB: Austin at Miami (USA Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Austin at LOVB Miami\n\nWatch: USA Network (TV package)\n\
+ nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom t
+ he Rotation\, therotationvb.com. Channels are for viewers in the United St
+ ates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270110-min-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T230000Z
+DTEND:20270111T013000Z
+SUMMARY:LOVB: Minnesota at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Minnesota at LOVB Austin\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270116-atx-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T000000Z
+DTEND:20270117T023000Z
+SUMMARY:LOVB: Austin at Atlanta (Yahoo Sports Network)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:LOVB Austin at LOVB Atlanta\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270121-la-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270122T010000Z
+DTEND:20270122T033000Z
+SUMMARY:LOVB: Los Angeles at Austin (Yahoo Sports Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:Los Angeles Orbit at LOVB Austin\n\nWatch: Yahoo Sports Network
+  (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.thero
+ tationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270128-atx-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270129T030000Z
+DTEND:20270129T053000Z
+SUMMARY:LOVB: Austin at San Francisco (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Austin at San Francisco Signal\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270203-atl-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270204T010000Z
+DTEND:20270204T033000Z
+SUMMARY:LOVB: Atlanta at Austin (USA Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Atlanta at LOVB Austin\n\nWatch: USA Network (TV package)\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270206-atx-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270206T230000Z
+DTEND:20270207T013000Z
+SUMMARY:LOVB: Austin at Houston (ESPN+)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:LOVB Austin at LOVB Houston\n\nWatch: ESPN+ (subscription)\nhtt
+ ps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.co
+ m/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vi
+ ewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270221-sf-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T230000Z
+DTEND:20270222T013000Z
+SUMMARY:LOVB: San Francisco at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:San Francisco Signal at LOVB Austin\n\nWatch: ESPN+ (subscripti
+ on)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270224-atx-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270225T010000Z
+DTEND:20270225T033000Z
+SUMMARY:LOVB: Austin at Minnesota (USA Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Austin at LOVB Minnesota\n\nWatch: USA Network (TV package
+ )\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFr
+ om the Rotation\, therotationvb.com. Channels are for viewers in the Unite
+ d States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270228-atx-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T210000Z
+DTEND:20270228T233000Z
+SUMMARY:LOVB: Austin at Nebraska (ESPN+)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Austin at LOVB Nebraska\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270307-atx-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270308T010000Z
+DTEND:20270308T033000Z
+SUMMARY:LOVB: Austin at Los Angeles (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Austin at Los Angeles Orbit\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270312-mad-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270313T010000Z
+DTEND:20270313T033000Z
+SUMMARY:LOVB: Madison at Austin (Fandango Stream)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Madison at LOVB Austin\n\nWatch: Fandango Stream (free)\nh
+ ttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\nSc
+ ore after the match: https://www.therotationvb.com/pro-scores\n\nFrom the 
+ Rotation\, therotationvb.com. Channels are for viewers in the United State
+ s. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270317-atx-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270318T000000Z
+DTEND:20270318T023000Z
+SUMMARY:LOVB: Austin at Houston (USA Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:LOVB Austin at LOVB Houston\n\nWatch: USA Network (TV package)\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270321-mia-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T220000Z
+DTEND:20270322T003000Z
+SUMMARY:LOVB: Miami at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Miami at LOVB Austin\n\nWatch: ESPN+ (subscription)\nhttps
+ ://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com/
+ pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for view
+ ers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270324-sl-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T000000Z
+DTEND:20270325T023000Z
+SUMMARY:LOVB: Salt Lake at Austin (USA Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Salt Lake at LOVB Austin\n\nWatch: USA Network (TV package
+ )\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFr
+ om the Rotation\, therotationvb.com. Channels are for viewers in the Unite
+ d States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270328-sf-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270328T220000Z
+DTEND:20270329T003000Z
+SUMMARY:LOVB: San Francisco at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:San Francisco Signal at LOVB Austin\n\nWatch: ESPN+ (subscripti
+ on)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270402-htx-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270403T000000Z
+DTEND:20270403T023000Z
+SUMMARY:LOVB: Houston at Austin (Fandango Stream)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Houston at LOVB Austin\n\nWatch: Fandango Stream (free)\nh
+ ttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\nSc
+ ore after the match: https://www.therotationvb.com/pro-scores\n\nFrom the 
+ Rotation\, therotationvb.com. Channels are for viewers in the United State
+ s. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270407-atx-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270408T000000Z
+DTEND:20270408T023000Z
+SUMMARY:LOVB: Austin at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Austin at Los Angeles Orbit\n\nWatch: Fandango Stream (fre
+ e)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270410-sl-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270410T220000Z
+DTEND:20270411T003000Z
+SUMMARY:LOVB: Salt Lake at Austin (Yahoo Sports Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Salt Lake at LOVB Austin\n\nWatch: Yahoo Sports Network (f
+ ree)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

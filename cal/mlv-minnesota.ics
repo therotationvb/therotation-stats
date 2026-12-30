@@ -1,0 +1,390 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Minnesota Forge
+X-WR-CALNAME:Minnesota Forge
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-773@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:MLV: Minnesota at Los Angeles (YouTube)
+LOCATION:Honda Center
+DESCRIPTION:Minnesota Forge at Los Angeles Thunder\n\nWatch: YouTube (free)
+ \nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match:
+  https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotati
+ onvb.com. Channels are for viewers in the United States. Times and channel
+ s can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-743@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270111T020000Z
+DTEND:20270111T043000Z
+SUMMARY:MLV: Minnesota at Vegas (CBS Sports Network)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Minnesota Forge at Vegas Thrill\n\nWatch: CBS Sports Network (T
+ V package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match
+ : https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotat
+ ionvb.com. Channels are for viewers in the United States. Times and channe
+ ls can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-740@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T000000Z
+DTEND:20270117T023000Z
+SUMMARY:MLV: Grand Rapids at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Grand Rapids Rise at Minnesota Forge\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-742@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270118T210000Z
+DTEND:20270118T233000Z
+SUMMARY:MLV: Orlando at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Orlando Valkyries at Minnesota Forge\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-744@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:MLV: NorCal at Minnesota (Scripps Sports Network)
+LOCATION:Grand Casino Arena
+DESCRIPTION:NorCal Rumble at Minnesota Forge\n\nWatch: Scripps Sports Netwo
+ rk (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: htt
+ ps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb
+ .com. Channels are for viewers in the United States. Times and channels ca
+ n change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-802@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270129T000000Z
+DTEND:20270129T023000Z
+SUMMARY:MLV: Minnesota at Grand Rapids (Peacock)
+LOCATION:Van Andel Arena
+DESCRIPTION:Minnesota Forge at Grand Rapids Rise\n\nWatch: Peacock (subscri
+ ption)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.t
+ herotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-746@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T190000Z
+DTEND:20270131T213000Z
+SUMMARY:MLV: Indy at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Indy Ignite at Minnesota Forge\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-748@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270204T000000Z
+DTEND:20270204T023000Z
+SUMMARY:MLV: Vegas at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Vegas Thrill at Minnesota Forge\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-730@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270206T010000Z
+DTEND:20270206T033000Z
+SUMMARY:MLV: Minnesota at Dallas (CBS Sports Network)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Minnesota Forge at Dallas Pulse\n\nWatch: CBS Sports Network (T
+ V package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match
+ : https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotat
+ ionvb.com. Channels are for viewers in the United States. Times and channe
+ ls can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-750@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270211T000000Z
+DTEND:20270211T023000Z
+SUMMARY:MLV: Columbus at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Columbus Fury at Minnesota Forge\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-698@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:MLV: Minnesota at Omaha (Scripps Sports Network)
+LOCATION:CHI Health Center
+DESCRIPTION:Minnesota Forge at Omaha Supernovas\n\nWatch: Scripps Sports Ne
+ twork (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-753@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270217T000000Z
+DTEND:20270217T023000Z
+SUMMARY:MLV: Atlanta at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Atlanta Vibe at Minnesota Forge\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-824@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T010000Z
+DTEND:20270220T033000Z
+SUMMARY:MLV: Los Angeles at Minnesota (Scripps Sports Network)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Los Angeles Thunder at Minnesota Forge\n\nWatch: Scripps Sports
+  Network (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the matc
+ h: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therota
+ tionvb.com. Channels are for viewers in the United States. Times and chann
+ els can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-755@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Minnesota at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Minnesota Forge at DC Flight\n\nThe start time is not set yet. 
+ This entry gets the time once the league gives one.\n\nWatch: ESPN+ (subsc
+ ription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-765@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270305T023000Z
+DTEND:20270305T050000Z
+SUMMARY:MLV: Minnesota at Vegas (YouTube)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Minnesota Forge at Vegas Thrill\n\nWatch: YouTube (free)\nhttps
+ ://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https:
+ //www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.co
+ m. Channels are for viewers in the United States. Times and channels can c
+ hange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-825@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270309T000000Z
+DTEND:20270309T023000Z
+SUMMARY:MLV: Dallas at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Dallas Pulse at Minnesota Forge\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-814@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T190000Z
+DTEND:20270314T213000Z
+SUMMARY:MLV: Minnesota at Orlando (ESPN+)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Minnesota Forge at Orlando Valkyries\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-826@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270318T230000Z
+DTEND:20270319T013000Z
+SUMMARY:MLV: Omaha at Minnesota (Peacock)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Omaha Supernovas at Minnesota Forge\n\nWatch: Peacock (subscrip
+ tion)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.th
+ erotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-721@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T190000Z
+DTEND:20270321T213000Z
+SUMMARY:MLV: Minnesota at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Minnesota Forge at Indy Ignite\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-795@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270324T230000Z
+DTEND:20270325T013000Z
+SUMMARY:MLV: Minnesota at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Minnesota Forge at Columbus Fury\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-714@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T190000Z
+DTEND:20270404T213000Z
+SUMMARY:MLV: Minnesota at Atlanta (ESPN+)
+LOCATION:Georgia State Convocation Center
+DESCRIPTION:Minnesota Forge at Atlanta Vibe\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-827@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270408T230000Z
+DTEND:20270409T013000Z
+SUMMARY:MLV: DC at Minnesota (Peacock)
+LOCATION:Grand Casino Arena
+DESCRIPTION:DC Flight at Minnesota Forge\n\nWatch: Peacock (subscription)\n
+ https://www.peacocktv.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-831@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270411T163000Z
+DTEND:20270411T190000Z
+SUMMARY:MLV: Dallas at Minnesota (NBC)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Dallas Pulse at Minnesota Forge\n\nWatch: NBC (free over the ai
+ r\, or on Peacock with a subscription)\n\nScore after the match: https://w
+ ww.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. 
+ Channels are for viewers in the United States. Times and channels can chan
+ ge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-829@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270415T230000Z
+DTEND:20270416T013000Z
+SUMMARY:MLV: Los Angeles at Minnesota (YouTube)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Los Angeles Thunder at Minnesota Forge\n\nWatch: YouTube (free)
+ \nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match:
+  https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotati
+ onvb.com. Channels are for viewers in the United States. Times and channel
+ s can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-686@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270418T220000Z
+DTEND:20270419T003000Z
+SUMMARY:MLV: Minnesota at NorCal (CBS Sports Network)
+DESCRIPTION:Minnesota Forge at NorCal Rumble\n\nWatch: CBS Sports Network (
+ TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the matc
+ h: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therota
+ tionvb.com. Channels are for viewers in the United States. Times and chann
+ els can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-706@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270424T213000Z
+DTEND:20270425T000000Z
+SUMMARY:MLV: Minnesota at Omaha (CBS Sports Network)
+LOCATION:CHI Health Center
+DESCRIPTION:Minnesota Forge at Omaha Supernovas\n\nWatch: CBS Sports Networ
+ k (TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the m
+ atch: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, ther
+ otationvb.com. Channels are for viewers in the United States. Times and ch
+ annels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

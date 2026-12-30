@@ -1,0 +1,385 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Omaha Supernovas
+X-WR-CALNAME:Omaha Supernovas
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-741@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:MLV: Omaha at Vegas (Peacock)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Omaha Supernovas at Vegas Thrill\n\nWatch: Peacock (subscriptio
+ n)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-688@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T000000Z
+DTEND:20270110T023000Z
+SUMMARY:MLV: Grand Rapids at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Grand Rapids Rise at Omaha Supernovas\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-676@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270116T030000Z
+DTEND:20270116T053000Z
+SUMMARY:MLV: Omaha at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Omaha Supernovas at NorCal Rumble\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-689@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T230000Z
+DTEND:20270118T013000Z
+SUMMARY:MLV: Columbus at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Columbus Fury at Omaha Supernovas\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-728@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:MLV: Omaha at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Omaha Supernovas at Dallas Pulse\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-691@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270124T220000Z
+DTEND:20270125T003000Z
+SUMMARY:MLV: Atlanta at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Atlanta Vibe at Omaha Supernovas\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-693@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270130T010000Z
+DTEND:20270130T033000Z
+SUMMARY:MLV: DC at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:DC Flight at Omaha Supernovas\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-789@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T230000Z
+DTEND:20270201T013000Z
+SUMMARY:MLV: Omaha at Columbus (CBS Sports Network)
+LOCATION:Nationwide Arena
+DESCRIPTION:Omaha Supernovas at Columbus Fury\n\nWatch: CBS Sports Network 
+ (TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the mat
+ ch: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therot
+ ationvb.com. Channels are for viewers in the United States. Times and chan
+ nels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-694@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270206T010000Z
+DTEND:20270206T033000Z
+SUMMARY:MLV: Vegas at Omaha (Scripps Sports Network)
+LOCATION:CHI Health Center
+DESCRIPTION:Vegas Thrill at Omaha Supernovas\n\nWatch: Scripps Sports Netwo
+ rk (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: htt
+ ps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb
+ .com. Channels are for viewers in the United States. Times and channels ca
+ n change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-696@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270207T220000Z
+DTEND:20270208T003000Z
+SUMMARY:MLV: Los Angeles at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Los Angeles Thunder at Omaha Supernovas\n\nWatch: ESPN+ (subscr
+ iption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.ther
+ otationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channel
+ s are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-698@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:MLV: Minnesota at Omaha (Scripps Sports Network)
+LOCATION:CHI Health Center
+DESCRIPTION:Minnesota Forge at Omaha Supernovas\n\nWatch: Scripps Sports Ne
+ twork (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-809@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270214T190000Z
+DTEND:20270214T213000Z
+SUMMARY:MLV: Omaha at Grand Rapids (ESPN+)
+LOCATION:Van Andel Arena
+DESCRIPTION:Omaha Supernovas at Grand Rapids Rise\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-732@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T010000Z
+DTEND:20270220T033000Z
+SUMMARY:MLV: Omaha at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Omaha Supernovas at Dallas Pulse\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-699@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T200000Z
+DTEND:20270221T223000Z
+SUMMARY:MLV: Omaha at Atlanta (ESPN+)
+LOCATION:Gas South Arena
+DESCRIPTION:Omaha Supernovas at Atlanta Vibe\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-779@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T230000Z
+DTEND:20270301T013000Z
+SUMMARY:MLV: Omaha vs. Los Angeles (ESPN2)
+LOCATION:John Cook Arena
+DESCRIPTION:Omaha Supernovas vs. Los Angeles Thunder\n\nWatch: ESPN2 (TV pa
+ ckage)\n\nScore after the match: https://www.therotationvb.com/mlv-scores\
+ n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in the 
+ United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-700@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270305T000000Z
+DTEND:20270305T023000Z
+SUMMARY:MLV: Indy at Omaha (Peacock)
+LOCATION:CHI Health Center
+DESCRIPTION:Indy Ignite at Omaha Supernovas\n\nWatch: Peacock (subscription
+ )\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-701@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270307T230000Z
+DTEND:20270308T013000Z
+SUMMARY:MLV: Orlando at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Orlando Valkyries at Omaha Supernovas\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-720@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T000000Z
+DTEND:20270314T023000Z
+SUMMARY:MLV: Omaha at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Omaha Supernovas at Indy Ignite\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-826@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270318T230000Z
+DTEND:20270319T013000Z
+SUMMARY:MLV: Omaha at Minnesota (Peacock)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Omaha Supernovas at Minnesota Forge\n\nWatch: Peacock (subscrip
+ tion)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.th
+ erotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-682@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270326T020000Z
+DTEND:20270326T043000Z
+SUMMARY:MLV: Omaha at NorCal (YouTube)
+LOCATION:Tech CU Arena
+DESCRIPTION:Omaha Supernovas at NorCal Rumble\n\nWatch: YouTube (free)\nhtt
+ ps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: http
+ s://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.
+ com. Channels are for viewers in the United States. Times and channels can
+  change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-816@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270403T000000Z
+DTEND:20270403T023000Z
+SUMMARY:MLV: Omaha at Orlando (ION)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Omaha Supernovas at Orlando Valkyries\n\nWatch: ION (free over 
+ the air)\nhttps://iontelevision.com/find-us\n\nScore after the match: http
+ s://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.
+ com. Channels are for viewers in the United States. Times and channels can
+  change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-703@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T210000Z
+DTEND:20270404T233000Z
+SUMMARY:MLV: Dallas at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Dallas Pulse at Omaha Supernovas\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-704@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270410T230000Z
+DTEND:20270411T013000Z
+SUMMARY:MLV: NorCal at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:NorCal Rumble at Omaha Supernovas\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-766@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270414T230000Z
+DTEND:20270415T013000Z
+SUMMARY:MLV: Omaha at DC (CBS Sports Network)
+LOCATION:The Anthem
+DESCRIPTION:Omaha Supernovas at DC Flight\n\nWatch: CBS Sports Network (TV 
+ package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-705@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270417T230000Z
+DTEND:20270418T013000Z
+SUMMARY:MLV: Vegas at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Vegas Thrill at Omaha Supernovas\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-706@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270424T213000Z
+DTEND:20270425T000000Z
+SUMMARY:MLV: Minnesota at Omaha (CBS Sports Network)
+LOCATION:CHI Health Center
+DESCRIPTION:Minnesota Forge at Omaha Supernovas\n\nWatch: CBS Sports Networ
+ k (TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the m
+ atch: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, ther
+ otationvb.com. Channels are for viewers in the United States. Times and ch
+ annels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,410 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Los Angeles Thunder
+X-WR-CALNAME:Los Angeles Thunder
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-773@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:MLV: Minnesota at Los Angeles (YouTube)
+LOCATION:Honda Center
+DESCRIPTION:Minnesota Forge at Los Angeles Thunder\n\nWatch: YouTube (free)
+ \nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match:
+  https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotati
+ onvb.com. Channels are for viewers in the United States. Times and channel
+ s can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-675@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270111T000000Z
+DTEND:20270111T023000Z
+SUMMARY:MLV: Los Angeles at NorCal (ESPN2)
+LOCATION:Tech CU Arena
+DESCRIPTION:Los Angeles Thunder at NorCal Rumble\n\nWatch: ESPN2 (TV packag
+ e)\n\nScore after the match: https://www.therotationvb.com/mlv-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-774@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270116T030000Z
+DTEND:20270116T053000Z
+SUMMARY:MLV: Dallas at Los Angeles (Scripps Sports Network)
+LOCATION:Honda Center
+DESCRIPTION:Dallas Pulse at Los Angeles Thunder\n\nWatch: Scripps Sports Ne
+ twork (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-775@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270122T030000Z
+DTEND:20270122T053000Z
+SUMMARY:MLV: Vegas at Los Angeles (YouTube)
+LOCATION:Honda Center
+DESCRIPTION:Vegas Thrill at Los Angeles Thunder\n\nWatch: YouTube (free)\nh
+ ttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: ht
+ tps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationv
+ b.com. Channels are for viewers in the United States. Times and channels c
+ an change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-692@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+DTEND:20270128T183000Z
+SUMMARY:MLV: Los Angeles at Atlanta (YouTube)
+LOCATION:Gas South Arena
+DESCRIPTION:Los Angeles Thunder at Atlanta Vibe\n\nWatch: YouTube (free)\nh
+ ttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: ht
+ tps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationv
+ b.com. Channels are for viewers in the United States. Times and channels c
+ an change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-805@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T000000Z
+DTEND:20270131T023000Z
+SUMMARY:MLV: Los Angeles at Orlando (ESPN+)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Los Angeles Thunder at Orlando Valkyries\n\nWatch: ESPN+ (subsc
+ ription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-776@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Dallas at Los Angeles (time TBA\, ESPN+)
+LOCATION:Honda Center
+DESCRIPTION:Dallas Pulse at Los Angeles Thunder\n\nThe start time is not se
+ t yet. This entry gets the time once the league gives one.\n\nWatch: ESPN+
+  (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https://
+ www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com.
+  Channels are for viewers in the United States. Times and channels can cha
+ nge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-696@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270207T220000Z
+DTEND:20270208T003000Z
+SUMMARY:MLV: Los Angeles at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Los Angeles Thunder at Omaha Supernovas\n\nWatch: ESPN+ (subscr
+ iption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.ther
+ otationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channel
+ s are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-791@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270214T000000Z
+DTEND:20270214T023000Z
+SUMMARY:MLV: Los Angeles at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Los Angeles Thunder at Columbus Fury\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-777@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:MLV: DC at Los Angeles (time TBA\, ESPN+)
+LOCATION:Crypto.com Arena
+DESCRIPTION:DC Flight at Los Angeles Thunder\n\nThe start time is not set y
+ et. This entry gets the time once the league gives one.\n\nWatch: ESPN+ (s
+ ubscription)\nhttps://plus.espn.com/\n\nScore after the match: https://www
+ .therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Ch
+ annels are for viewers in the United States. Times and channels can change
+ .
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-824@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T010000Z
+DTEND:20270220T033000Z
+SUMMARY:MLV: Los Angeles at Minnesota (Scripps Sports Network)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Los Angeles Thunder at Minnesota Forge\n\nWatch: Scripps Sports
+  Network (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the matc
+ h: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therota
+ tionvb.com. Channels are for viewers in the United States. Times and chann
+ els can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-778@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Indy at Los Angeles (time TBA\, ESPN+)
+LOCATION:Honda Center
+DESCRIPTION:Indy Ignite at Los Angeles Thunder\n\nThe start time is not set
+  yet. This entry gets the time once the league gives one.\n\nWatch: ESPN+ 
+ (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https://w
+ ww.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. 
+ Channels are for viewers in the United States. Times and channels can chan
+ ge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-779@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T230000Z
+DTEND:20270301T013000Z
+SUMMARY:MLV: Omaha vs. Los Angeles (ESPN2)
+LOCATION:John Cook Arena
+DESCRIPTION:Omaha Supernovas vs. Los Angeles Thunder\n\nWatch: ESPN2 (TV pa
+ ckage)\n\nScore after the match: https://www.therotationvb.com/mlv-scores\
+ n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in the 
+ United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-780@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Grand Rapids at Los Angeles (time TBA\, YouTube)
+LOCATION:Honda Center
+DESCRIPTION:Grand Rapids Rise at Los Angeles Thunder\n\nThe start time is n
+ ot set yet. This entry gets the time once the league gives one.\n\nWatch: 
+ YouTube (free)\nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore af
+ ter the match: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotati
+ on\, therotationvb.com. Channels are for viewers in the United States. Tim
+ es and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-781@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Columbus at Los Angeles (time TBA\, ESPN+)
+LOCATION:Crypto.com Arena
+DESCRIPTION:Columbus Fury at Los Angeles Thunder\n\nThe start time is not s
+ et yet. This entry gets the time once the league gives one.\n\nWatch: ESPN
+ + (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https:/
+ /www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com
+ . Channels are for viewers in the United States. Times and channels can ch
+ ange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-734@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270312T000000Z
+DTEND:20270312T023000Z
+SUMMARY:MLV: Los Angeles at Dallas (Peacock)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Los Angeles Thunder at Dallas Pulse\n\nWatch: Peacock (subscrip
+ tion)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.th
+ erotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-782@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T200000Z
+DTEND:20270314T223000Z
+SUMMARY:MLV: NorCal at Los Angeles (CBS Sports Network)
+LOCATION:Crypto.com Arena
+DESCRIPTION:NorCal Rumble at Los Angeles Thunder\n\nWatch: CBS Sports Netwo
+ rk (TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the 
+ match: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, the
+ rotationvb.com. Channels are for viewers in the United States. Times and c
+ hannels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-763@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Los Angeles at DC (time TBA\, YouTube)
+LOCATION:The Anthem
+DESCRIPTION:Los Angeles Thunder at DC Flight\n\nThe start time is not set y
+ et. This entry gets the time once the league gives one.\n\nWatch: YouTube 
+ (free)\nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the 
+ match: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, the
+ rotationvb.com. Channels are for viewers in the United States. Times and c
+ hannels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-817@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T180000Z
+DTEND:20270321T203000Z
+SUMMARY:MLV: Los Angeles at Grand Rapids (ESPN+)
+LOCATION:Van Andel Arena
+DESCRIPTION:Los Angeles Thunder at Grand Rapids Rise\n\nWatch: ESPN+ (subsc
+ ription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-783@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T020000Z
+DTEND:20270325T043000Z
+SUMMARY:MLV: Orlando at Los Angeles (Scripps Sports Network)
+LOCATION:Honda Center
+DESCRIPTION:Orlando Valkyries at Los Angeles Thunder\n\nWatch: Scripps Spor
+ ts Network (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the ma
+ tch: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, thero
+ tationvb.com. Channels are for viewers in the United States. Times and cha
+ nnels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-683@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270402T020000Z
+DTEND:20270402T043000Z
+SUMMARY:MLV: Los Angeles at NorCal (Peacock)
+LOCATION:Tech CU Arena
+DESCRIPTION:Los Angeles Thunder at NorCal Rumble\n\nWatch: Peacock (subscri
+ ption)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.t
+ herotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-784@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Vegas at Los Angeles (time TBA\, ESPN+)
+LOCATION:Crypto.com Arena
+DESCRIPTION:Vegas Thrill at Los Angeles Thunder\n\nThe start time is not se
+ t yet. This entry gets the time once the league gives one.\n\nWatch: ESPN+
+  (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https://
+ www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com.
+  Channels are for viewers in the United States. Times and channels can cha
+ nge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-785@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Atlanta at Los Angeles (time TBA\, YouTube)
+LOCATION:Honda Center
+DESCRIPTION:Atlanta Vibe at Los Angeles Thunder\n\nThe start time is not se
+ t yet. This entry gets the time once the league gives one.\n\nWatch: YouTu
+ be (free)\nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after t
+ he match: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, 
+ therotationvb.com. Channels are for viewers in the United States. Times an
+ d channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-829@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270415T230000Z
+DTEND:20270416T013000Z
+SUMMARY:MLV: Los Angeles at Minnesota (YouTube)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Los Angeles Thunder at Minnesota Forge\n\nWatch: YouTube (free)
+ \nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match:
+  https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotati
+ onvb.com. Channels are for viewers in the United States. Times and channel
+ s can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-725@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270417T230000Z
+DTEND:20270418T013000Z
+SUMMARY:MLV: Los Angeles at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Los Angeles Thunder at Indy Ignite\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-772@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270424T013000Z
+DTEND:20270424T040000Z
+SUMMARY:MLV: Los Angeles at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Los Angeles Thunder at Vegas Thrill\n\nWatch: ESPN+ (subscripti
+ on)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

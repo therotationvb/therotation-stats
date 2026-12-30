@@ -1,0 +1,326 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:LOVB Nebraska
+X-WR-CALNAME:LOVB Nebraska
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261216-neb-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261217T010000Z
+DTEND:20261217T033000Z
+SUMMARY:LOVB: Nebraska vs. Austin (ESPNU)
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:LOVB Nebraska vs. LOVB Austin\n\nLOVB First Serve\n\nWatch: ESP
+ NU (TV package)\n\nScore after the match: https://www.therotationvb.com/pr
+ o-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for viewer
+ s in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:261221-neb-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261222T010000Z
+DTEND:20261222T033000Z
+SUMMARY:LOVB: Nebraska at Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Nebraska at LOVB Madison\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:261223-sf-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261224T010000Z
+DTEND:20261224T033000Z
+SUMMARY:LOVB: San Francisco at Nebraska (USA Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:San Francisco Signal at LOVB Nebraska\n\nWatch: USA Network (TV
+  package)\n\nScore after the match: https://www.therotationvb.com/pro-scor
+ es\n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in t
+ he United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270106-neb-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270107T030000Z
+DTEND:20270107T053000Z
+SUMMARY:LOVB: Nebraska at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Nebraska at Los Angeles Orbit\n\nWatch: Fandango Stream (f
+ ree)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/41
+ 0\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFr
+ om the Rotation\, therotationvb.com. Channels are for viewers in the Unite
+ d States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270112-neb-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270113T000000Z
+DTEND:20270113T023000Z
+SUMMARY:LOVB: Nebraska at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Nebraska at LOVB Miami\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270117-mad-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T210000Z
+DTEND:20270117T233000Z
+SUMMARY:LOVB: Madison at Nebraska (ESPN+)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Madison at LOVB Nebraska\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270123-atl-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270124T010000Z
+DTEND:20270124T033000Z
+SUMMARY:LOVB: Atlanta at Nebraska (ESPN+)
+LOCATION:BigIron Events Center\, Grand Island\, NE
+DESCRIPTION:LOVB Atlanta at LOVB Nebraska\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270127-sl-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270128T010000Z
+DTEND:20270128T033000Z
+SUMMARY:LOVB: Salt Lake at Nebraska (USA Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Salt Lake at LOVB Nebraska\n\nWatch: USA Network (TV packa
+ ge)\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\n
+ From the Rotation\, therotationvb.com. Channels are for viewers in the Uni
+ ted States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270131-neb-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T230000Z
+DTEND:20270201T013000Z
+SUMMARY:LOVB: Nebraska at Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Nebraska at LOVB Madison\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270206-neb-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270207T010000Z
+DTEND:20270207T033000Z
+SUMMARY:LOVB: Nebraska at Minnesota (Yahoo Sports Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Nebraska at LOVB Minnesota\n\nWatch: Yahoo Sports Network 
+ (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therot
+ ationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270209-la-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270210T003000Z
+DTEND:20270210T030000Z
+SUMMARY:LOVB: Los Angeles at Nebraska (Yahoo Sports Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:Los Angeles Orbit at LOVB Nebraska\n\nWatch: Yahoo Sports Netwo
+ rk (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.the
+ rotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270216-neb-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270217T000000Z
+DTEND:20270217T023000Z
+SUMMARY:LOVB: Nebraska at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Nebraska at LOVB Miami\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270226-htx-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270227T010000Z
+DTEND:20270227T033000Z
+SUMMARY:LOVB: Houston at Nebraska (Fandango Stream)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Houston at LOVB Nebraska\n\nWatch: Fandango Stream (free)\
+ nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\n
+ Score after the match: https://www.therotationvb.com/pro-scores\n\nFrom th
+ e Rotation\, therotationvb.com. Channels are for viewers in the United Sta
+ tes. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270228-atx-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T210000Z
+DTEND:20270228T233000Z
+SUMMARY:LOVB: Austin at Nebraska (ESPN+)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Austin at LOVB Nebraska\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270305-neb-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270306T003000Z
+DTEND:20270306T030000Z
+SUMMARY:LOVB: Nebraska at Atlanta (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Nebraska at LOVB Atlanta\n\nWatch: Fandango Stream (free)\
+ nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\n
+ Score after the match: https://www.therotationvb.com/pro-scores\n\nFrom th
+ e Rotation\, therotationvb.com. Channels are for viewers in the United Sta
+ tes. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270313-min-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T010000Z
+DTEND:20270314T033000Z
+SUMMARY:LOVB: Minnesota at Nebraska (Yahoo Sports Network)
+LOCATION:BigIron Events Center\, Grand Island\, NE
+DESCRIPTION:LOVB Minnesota at LOVB Nebraska\n\nWatch: Yahoo Sports Network 
+ (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therot
+ ationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270319-neb-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:LOVB: Nebraska at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Nebraska at San Francisco Signal\n\nWatch: Fandango Stream
+  (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball
+ /410\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\
+ nFrom the Rotation\, therotationvb.com. Channels are for viewers in the Un
+ ited States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270321-neb-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T230000Z
+DTEND:20270322T013000Z
+SUMMARY:LOVB: Nebraska at Houston (ESPN+)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:LOVB Nebraska at LOVB Houston\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270327-mia-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270328T000000Z
+DTEND:20270328T023000Z
+SUMMARY:LOVB: Miami at Nebraska (Yahoo Sports Network)
+LOCATION:Devaney Center\, Lincoln\, NE
+DESCRIPTION:LOVB Miami at LOVB Nebraska\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270331-min-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270401T000000Z
+DTEND:20270401T023000Z
+SUMMARY:LOVB: Minnesota at Nebraska (USA Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Minnesota at LOVB Nebraska\n\nWatch: USA Network (TV packa
+ ge)\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\n
+ From the Rotation\, therotationvb.com. Channels are for viewers in the Uni
+ ted States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270403-neb-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T010000Z
+DTEND:20270404T033000Z
+SUMMARY:LOVB: Nebraska at Salt Lake (ESPN+)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Nebraska at LOVB Salt Lake\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270408-atl-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270408T233000Z
+DTEND:20270409T020000Z
+SUMMARY:LOVB: Atlanta at Nebraska (Yahoo Sports Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Atlanta at LOVB Nebraska\n\nWatch: Yahoo Sports Network (f
+ ree)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

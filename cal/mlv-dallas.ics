@@ -1,0 +1,392 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Dallas Pulse
+X-WR-CALNAME:Dallas Pulse
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-727@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270109T010000Z
+DTEND:20270109T033000Z
+SUMMARY:MLV: Atlanta at Dallas (Scripps Sports Network)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Atlanta Vibe at Dallas Pulse\n\nWatch: Scripps Sports Network (
+ free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: https:/
+ /www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com
+ . Channels are for viewers in the United States. Times and channels can ch
+ ange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-774@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270116T030000Z
+DTEND:20270116T053000Z
+SUMMARY:MLV: Dallas at Los Angeles (Scripps Sports Network)
+LOCATION:Honda Center
+DESCRIPTION:Dallas Pulse at Los Angeles Thunder\n\nWatch: Scripps Sports Ne
+ twork (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-677@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T230000Z
+DTEND:20270118T013000Z
+SUMMARY:MLV: Dallas at NorCal (CBS Sports Network)
+LOCATION:Tech CU Arena
+DESCRIPTION:Dallas Pulse at NorCal Rumble\n\nWatch: CBS Sports Network (TV 
+ package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-728@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:MLV: Omaha at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Omaha Supernovas at Dallas Pulse\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-729@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270129T010000Z
+DTEND:20270129T033000Z
+SUMMARY:MLV: Orlando at Dallas (YouTube)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Orlando Valkyries at Dallas Pulse\n\nWatch: YouTube (free)\nhtt
+ ps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: http
+ s://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.
+ com. Channels are for viewers in the United States. Times and channels can
+  change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-752@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270201T010000Z
+DTEND:20270201T033000Z
+SUMMARY:MLV: Dallas at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Dallas Pulse at Vegas Thrill\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-776@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Dallas at Los Angeles (time TBA\, ESPN+)
+LOCATION:Honda Center
+DESCRIPTION:Dallas Pulse at Los Angeles Thunder\n\nThe start time is not se
+ t yet. This entry gets the time once the league gives one.\n\nWatch: ESPN+
+  (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https://
+ www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com.
+  Channels are for viewers in the United States. Times and channels can cha
+ nge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-730@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270206T010000Z
+DTEND:20270206T033000Z
+SUMMARY:MLV: Minnesota at Dallas (CBS Sports Network)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Minnesota Forge at Dallas Pulse\n\nWatch: CBS Sports Network (T
+ V package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match
+ : https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotat
+ ionvb.com. Channels are for viewers in the United States. Times and channe
+ ls can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-731@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:MLV: Grand Rapids at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Grand Rapids Rise at Dallas Pulse\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-754@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Dallas at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Dallas Pulse at DC Flight\n\nThe start time is not set yet. Thi
+ s entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-732@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T010000Z
+DTEND:20270220T033000Z
+SUMMARY:MLV: Omaha at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Omaha Supernovas at Dallas Pulse\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-813@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270227T010000Z
+DTEND:20270227T033000Z
+SUMMARY:MLV: Dallas at Grand Rapids (Scripps Sports Network)
+LOCATION:Van Andel Arena
+DESCRIPTION:Dallas Pulse at Grand Rapids Rise\n\nWatch: Scripps Sports Netw
+ ork (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: ht
+ tps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationv
+ b.com. Channels are for viewers in the United States. Times and channels c
+ an change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-733@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T230000Z
+DTEND:20270301T013000Z
+SUMMARY:MLV: NorCal at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:NorCal Rumble at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-812@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270306T010000Z
+DTEND:20270306T033000Z
+SUMMARY:MLV: Dallas at Orlando (Scripps Sports Network)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Dallas Pulse at Orlando Valkyries\n\nWatch: Scripps Sports Netw
+ ork (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: ht
+ tps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationv
+ b.com. Channels are for viewers in the United States. Times and channels c
+ an change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-825@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270309T000000Z
+DTEND:20270309T023000Z
+SUMMARY:MLV: Dallas at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Dallas Pulse at Minnesota Forge\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-734@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270312T000000Z
+DTEND:20270312T023000Z
+SUMMARY:MLV: Los Angeles at Dallas (Peacock)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Los Angeles Thunder at Dallas Pulse\n\nWatch: Peacock (subscrip
+ tion)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.th
+ erotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-735@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T190000Z
+DTEND:20270314T213000Z
+SUMMARY:MLV: Vegas at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Vegas Thrill at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-736@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T000000Z
+DTEND:20270320T023000Z
+SUMMARY:MLV: NorCal at Dallas (Scripps Sports Network)
+LOCATION:Fifth Third Arena
+DESCRIPTION:NorCal Rumble at Dallas Pulse\n\nWatch: Scripps Sports Network 
+ (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: https:
+ //www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.co
+ m. Channels are for viewers in the United States. Times and channels can c
+ hange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-723@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T230000Z
+DTEND:20270326T013000Z
+SUMMARY:MLV: Dallas at Indy (Peacock)
+LOCATION:Fishers Event Center
+DESCRIPTION:Dallas Pulse at Indy Ignite\n\nWatch: Peacock (subscription)\nh
+ ttps://www.peacocktv.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-737@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270402T000000Z
+DTEND:20270402T023000Z
+SUMMARY:MLV: DC at Dallas (YouTube)
+LOCATION:Fifth Third Arena
+DESCRIPTION:DC Flight at Dallas Pulse\n\nWatch: YouTube (free)\nhttps://www
+ .youtube.com/@majorleaguevolleyball\n\nScore after the match: https://www.
+ therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Cha
+ nnels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-703@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T210000Z
+DTEND:20270404T233000Z
+SUMMARY:MLV: Dallas at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Dallas Pulse at Omaha Supernovas\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-796@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+SUMMARY:MLV: Dallas at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Dallas Pulse at Columbus Fury\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-831@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270411T163000Z
+DTEND:20270411T190000Z
+SUMMARY:MLV: Dallas at Minnesota (NBC)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Dallas Pulse at Minnesota Forge\n\nWatch: NBC (free over the ai
+ r\, or on Peacock with a subscription)\n\nScore after the match: https://w
+ ww.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. 
+ Channels are for viewers in the United States. Times and channels can chan
+ ge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-719@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270417T000000Z
+DTEND:20270417T023000Z
+SUMMARY:MLV: Dallas at Atlanta (ION)
+LOCATION:Gas South Arena
+DESCRIPTION:Dallas Pulse at Atlanta Vibe\n\nWatch: ION (free over the air)\
+ nhttps://iontelevision.com/find-us\n\nScore after the match: https://www.t
+ herotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-738@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270418T220000Z
+DTEND:20270419T003000Z
+SUMMARY:MLV: Columbus at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Columbus Fury at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-739@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270425T000000Z
+DTEND:20270425T023000Z
+SUMMARY:MLV: Indy at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Indy Ignite at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nhtt
+ ps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.co
+ m/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vi
+ ewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

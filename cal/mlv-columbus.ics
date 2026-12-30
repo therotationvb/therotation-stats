@@ -1,0 +1,389 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Columbus Fury
+X-WR-CALNAME:Columbus Fury
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-786@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+SUMMARY:MLV: NorCal at Columbus (YouTube)
+LOCATION:Nationwide Arena
+DESCRIPTION:NorCal Rumble at Columbus Fury\n\nWatch: YouTube (free)\nhttps:
+ //www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https:/
+ /www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com
+ . Channels are for viewers in the United States. Times and channels can ch
+ ange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-787@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T000000Z
+DTEND:20270110T023000Z
+SUMMARY:MLV: DC at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:DC Flight at Columbus Fury\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-800@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270115T000000Z
+DTEND:20270115T023000Z
+SUMMARY:MLV: Columbus at Grand Rapids (Peacock)
+LOCATION:Van Andel Arena
+DESCRIPTION:Columbus Fury at Grand Rapids Rise\n\nWatch: Peacock (subscript
+ ion)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-689@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T230000Z
+DTEND:20270118T013000Z
+SUMMARY:MLV: Columbus at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:Columbus Fury at Omaha Supernovas\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-790@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270124T000000Z
+DTEND:20270124T023000Z
+SUMMARY:MLV: Indy at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Indy Ignite at Columbus Fury\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-789@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T230000Z
+DTEND:20270201T013000Z
+SUMMARY:MLV: Omaha at Columbus (CBS Sports Network)
+LOCATION:Nationwide Arena
+DESCRIPTION:Omaha Supernovas at Columbus Fury\n\nWatch: CBS Sports Network 
+ (TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the mat
+ ch: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therot
+ ationvb.com. Channels are for viewers in the United States. Times and chan
+ nels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-695@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270205T000000Z
+DTEND:20270205T023000Z
+SUMMARY:MLV: Columbus at Atlanta (Peacock)
+LOCATION:Gas South Arena
+DESCRIPTION:Columbus Fury at Atlanta Vibe\n\nWatch: Peacock (subscription)\
+ nhttps://www.peacocktv.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-806@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270207T000000Z
+DTEND:20270207T023000Z
+SUMMARY:MLV: Columbus at Orlando (ESPN+)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Columbus Fury at Orlando Valkyries\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-750@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270211T000000Z
+DTEND:20270211T023000Z
+SUMMARY:MLV: Columbus at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Columbus Fury at Minnesota Forge\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-791@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270214T000000Z
+DTEND:20270214T023000Z
+SUMMARY:MLV: Los Angeles at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Los Angeles Thunder at Columbus Fury\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-788@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T000000Z
+DTEND:20270220T023000Z
+SUMMARY:MLV: Grand Rapids at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Grand Rapids Rise at Columbus Fury\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-808@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270226T000000Z
+DTEND:20270226T023000Z
+SUMMARY:MLV: Columbus at Orlando (Peacock)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Columbus Fury at Orlando Valkyries\n\nWatch: Peacock (subscript
+ ion)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-717@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T200000Z
+DTEND:20270228T223000Z
+SUMMARY:MLV: Columbus at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Columbus Fury at Indy Ignite\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-756@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Columbus at DC (time TBA\, YouTube)
+LOCATION:The Anthem
+DESCRIPTION:Columbus Fury at DC Flight\n\nThe start time is not set yet. Th
+ is entry gets the time once the league gives one.\n\nWatch: YouTube (free)
+ \nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match:
+  https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotati
+ onvb.com. Channels are for viewers in the United States. Times and channel
+ s can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-781@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Columbus at Los Angeles (time TBA\, ESPN+)
+LOCATION:Crypto.com Arena
+DESCRIPTION:Columbus Fury at Los Angeles Thunder\n\nThe start time is not s
+ et yet. This entry gets the time once the league gives one.\n\nWatch: ESPN
+ + (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https:/
+ /www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com
+ . Channels are for viewers in the United States. Times and channels can ch
+ ange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-792@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270315T230000Z
+DTEND:20270316T013000Z
+SUMMARY:MLV: Atlanta at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Atlanta Vibe at Columbus Fury\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-793@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270317T230000Z
+DTEND:20270318T013000Z
+SUMMARY:MLV: Indy at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Indy Ignite at Columbus Fury\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-794@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T200000Z
+DTEND:20270321T223000Z
+SUMMARY:MLV: Vegas at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Vegas Thrill at Columbus Fury\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-795@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270324T230000Z
+DTEND:20270325T013000Z
+SUMMARY:MLV: Minnesota at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Minnesota Forge at Columbus Fury\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-770@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270402T013000Z
+DTEND:20270402T040000Z
+SUMMARY:MLV: Columbus at Vegas (YouTube)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Columbus Fury at Vegas Thrill\n\nWatch: YouTube (free)\nhttps:/
+ /www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https://
+ www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com.
+  Channels are for viewers in the United States. Times and channels can cha
+ nge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-684@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T020000Z
+DTEND:20270404T043000Z
+SUMMARY:MLV: Columbus at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Columbus Fury at NorCal Rumble\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-796@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+SUMMARY:MLV: Dallas at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Dallas Pulse at Columbus Fury\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-764@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Columbus at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Columbus Fury at DC Flight\n\nThe start time is not set yet. Th
+ is entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscri
+ ption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-797@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270416T230000Z
+DTEND:20270417T013000Z
+SUMMARY:MLV: Grand Rapids at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Grand Rapids Rise at Columbus Fury\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-738@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270418T220000Z
+DTEND:20270419T003000Z
+SUMMARY:MLV: Columbus at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Columbus Fury at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-798@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270423T230000Z
+DTEND:20270424T013000Z
+SUMMARY:MLV: Orlando at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Orlando Valkyries at Columbus Fury\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

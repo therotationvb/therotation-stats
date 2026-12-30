@@ -1,0 +1,407 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:DC Flight
+X-WR-CALNAME:DC Flight
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-787@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T000000Z
+DTEND:20270110T023000Z
+SUMMARY:MLV: DC at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:DC Flight at Columbus Fury\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-745@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Vegas at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Vegas Thrill at DC Flight\n\nThe start time is not set yet. Thi
+ s entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-690@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270122T000000Z
+DTEND:20270122T023000Z
+SUMMARY:MLV: DC at Atlanta (Peacock)
+LOCATION:Gas South Arena
+DESCRIPTION:DC Flight at Atlanta Vibe\n\nWatch: Peacock (subscription)\nhtt
+ ps://www.peacocktv.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-693@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270130T010000Z
+DTEND:20270130T033000Z
+SUMMARY:MLV: DC at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:DC Flight at Omaha Supernovas\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-747@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Orlando at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Orlando Valkyries at DC Flight\n\nThe start time is not set yet
+ . This entry gets the time once the league gives one.\n\nWatch: ESPN+ (sub
+ scription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.t
+ herotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-749@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:MLV: NorCal at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:NorCal Rumble at DC Flight\n\nThe start time is not set yet. Th
+ is entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscri
+ ption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-751@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270212T000000Z
+DTEND:20270212T023000Z
+SUMMARY:MLV: Indy at DC (Peacock)
+LOCATION:The Anthem
+DESCRIPTION:Indy Ignite at DC Flight\n\nWatch: Peacock (subscription)\nhttp
+ s://www.peacocktv.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-754@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Dallas at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Dallas Pulse at DC Flight\n\nThe start time is not set yet. Thi
+ s entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-777@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:MLV: DC at Los Angeles (time TBA\, ESPN+)
+LOCATION:Crypto.com Arena
+DESCRIPTION:DC Flight at Los Angeles Thunder\n\nThe start time is not set y
+ et. This entry gets the time once the league gives one.\n\nWatch: ESPN+ (s
+ ubscription)\nhttps://plus.espn.com/\n\nScore after the match: https://www
+ .therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Ch
+ annels are for viewers in the United States. Times and channels can change
+ .
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-761@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T023000Z
+DTEND:20270220T050000Z
+SUMMARY:MLV: DC at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:DC Flight at Vegas Thrill\n\nWatch: ESPN+ (subscription)\nhttps
+ ://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com/
+ mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for view
+ ers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-810@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270225T000000Z
+DTEND:20270225T023000Z
+SUMMARY:MLV: DC at Grand Rapids (ESPN+)
+LOCATION:Van Andel Arena
+DESCRIPTION:DC Flight at Grand Rapids Rise\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-755@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Minnesota at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Minnesota Forge at DC Flight\n\nThe start time is not set yet. 
+ This entry gets the time once the league gives one.\n\nWatch: ESPN+ (subsc
+ ription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-756@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Columbus at DC (time TBA\, YouTube)
+LOCATION:The Anthem
+DESCRIPTION:Columbus Fury at DC Flight\n\nThe start time is not set yet. Th
+ is entry gets the time once the league gives one.\n\nWatch: YouTube (free)
+ \nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match:
+  https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotati
+ onvb.com. Channels are for viewers in the United States. Times and channel
+ s can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-718@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270307T000000Z
+DTEND:20270307T023000Z
+SUMMARY:MLV: DC at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:DC Flight at Indy Ignite\n\nWatch: ESPN+ (subscription)\nhttps:
+ //plus.espn.com/\n\nScore after the match: https://www.therotationvb.com/m
+ lv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for viewe
+ rs in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-758@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Orlando at DC (time TBA\, YouTube)
+LOCATION:The Anthem
+DESCRIPTION:Orlando Valkyries at DC Flight\n\nThe start time is not set yet
+ . This entry gets the time once the league gives one.\n\nWatch: YouTube (f
+ ree)\nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the ma
+ tch: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, thero
+ tationvb.com. Channels are for viewers in the United States. Times and cha
+ nnels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-760@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Grand Rapids at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Grand Rapids Rise at DC Flight\n\nThe start time is not set yet
+ . This entry gets the time once the league gives one.\n\nWatch: ESPN+ (sub
+ scription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.t
+ herotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-763@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Los Angeles at DC (time TBA\, YouTube)
+LOCATION:The Anthem
+DESCRIPTION:Los Angeles Thunder at DC Flight\n\nThe start time is not set y
+ et. This entry gets the time once the league gives one.\n\nWatch: YouTube 
+ (free)\nhttps://www.youtube.com/@majorleaguevolleyball\n\nScore after the 
+ match: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, the
+ rotationvb.com. Channels are for viewers in the United States. Times and c
+ hannels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-709@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T230000Z
+DTEND:20270326T013000Z
+SUMMARY:MLV: DC at Atlanta (YouTube)
+LOCATION:Georgia State Convocation Center
+DESCRIPTION:DC Flight at Atlanta Vibe\n\nWatch: YouTube (free)\nhttps://www
+ .youtube.com/@majorleaguevolleyball\n\nScore after the match: https://www.
+ therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Cha
+ nnels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-737@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270402T000000Z
+DTEND:20270402T023000Z
+SUMMARY:MLV: DC at Dallas (YouTube)
+LOCATION:Fifth Third Arena
+DESCRIPTION:DC Flight at Dallas Pulse\n\nWatch: YouTube (free)\nhttps://www
+ .youtube.com/@majorleaguevolleyball\n\nScore after the match: https://www.
+ therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Cha
+ nnels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-818@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T190000Z
+DTEND:20270404T213000Z
+SUMMARY:MLV: DC at Orlando (ESPN+)
+LOCATION:Addition Financial Arena
+DESCRIPTION:DC Flight at Orlando Valkyries\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-827@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270408T230000Z
+DTEND:20270409T013000Z
+SUMMARY:MLV: DC at Minnesota (Peacock)
+LOCATION:Grand Casino Arena
+DESCRIPTION:DC Flight at Minnesota Forge\n\nWatch: Peacock (subscription)\n
+ https://www.peacocktv.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-764@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Columbus at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Columbus Fury at DC Flight\n\nThe start time is not set yet. Th
+ is entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscri
+ ption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-766@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270414T230000Z
+DTEND:20270415T013000Z
+SUMMARY:MLV: Omaha at DC (CBS Sports Network)
+LOCATION:The Anthem
+DESCRIPTION:Omaha Supernovas at DC Flight\n\nWatch: CBS Sports Network (TV 
+ package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-823@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270418T180000Z
+DTEND:20270418T203000Z
+SUMMARY:MLV: DC at Grand Rapids (ESPN+)
+LOCATION:Van Andel Arena
+DESCRIPTION:DC Flight at Grand Rapids Rise\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-768@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Atlanta at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:Atlanta Vibe at DC Flight\n\nThe start time is not set yet. Thi
+ s entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscrip
+ tion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-687@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270424T000000Z
+DTEND:20270424T023000Z
+SUMMARY:MLV: DC at NorCal (ION)
+LOCATION:Tech CU Arena
+DESCRIPTION:DC Flight at NorCal Rumble\n\nWatch: ION (free over the air)\nh
+ ttps://iontelevision.com/find-us\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+# Team calendars (cal/*.ics) that fans subscribe to.
+# Runs after a hand edit to a schedule file, and after "Update LOVB" and "Update MLV" (a commit made by
+# those jobs doesn't start other jobs by itself). Commits only when a match changed. Contacts no outside site.
+name: Update calendars
+
+on:
+  push:
+    branches: [main]
+    paths: [lovb_home.json, mlv_schedule.json, mlv_tv.json, scripts/build_calendars.py]
+  workflow_run:
+    workflows: ["Update LOVB", "Update MLV"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calendars
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/build_calendars.py . cal
+      - name: Publish
+        run: |
+          if [ -z "$(git status --porcelain -- cal)" ]; then echo "No match changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add cal
+          git commit -m "Update team calendars"
+          git pull --rebase
+          git push

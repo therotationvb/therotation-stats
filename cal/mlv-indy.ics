@@ -1,0 +1,385 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Indy Ignite
+X-WR-CALNAME:Indy Ignite
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-799@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T000000Z
+DTEND:20270110T023000Z
+SUMMARY:MLV: Indy at Orlando (ESPN+)
+LOCATION:Addition Financial Arena
+DESCRIPTION:Indy Ignite at Orlando Valkyries\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-710@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T200000Z
+DTEND:20270117T223000Z
+SUMMARY:MLV: Vegas at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Vegas Thrill at Indy Ignite\n\nWatch: ESPN+ (subscription)\nhtt
+ ps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.co
+ m/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vi
+ ewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-790@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270124T000000Z
+DTEND:20270124T023000Z
+SUMMARY:MLV: Indy at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Indy Ignite at Columbus Fury\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-712@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270130T010000Z
+DTEND:20270130T033000Z
+SUMMARY:MLV: NorCal at Indy (Scripps Sports Network)
+LOCATION:Fishers Event Center
+DESCRIPTION:NorCal Rumble at Indy Ignite\n\nWatch: Scripps Sports Network (
+ free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: https:/
+ /www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com
+ . Channels are for viewers in the United States. Times and channels can ch
+ ange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-746@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T190000Z
+DTEND:20270131T213000Z
+SUMMARY:MLV: Indy at Minnesota (ESPN+)
+LOCATION:Grand Casino Arena
+DESCRIPTION:Indy Ignite at Minnesota Forge\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-713@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270207T000000Z
+DTEND:20270207T023000Z
+SUMMARY:MLV: Grand Rapids at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Grand Rapids Rise at Indy Ignite\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-751@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270212T000000Z
+DTEND:20270212T023000Z
+SUMMARY:MLV: Indy at DC (Peacock)
+LOCATION:The Anthem
+DESCRIPTION:Indy Ignite at DC Flight\n\nWatch: Peacock (subscription)\nhttp
+ s://www.peacocktv.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-715@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270214T000000Z
+DTEND:20270214T023000Z
+SUMMARY:MLV: Atlanta at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Atlanta Vibe at Indy Ignite\n\nWatch: ESPN+ (subscription)\nhtt
+ ps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.co
+ m/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vi
+ ewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-716@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270219T000000Z
+DTEND:20270219T023000Z
+SUMMARY:MLV: Orlando at Indy (Peacock)
+LOCATION:Fishers Event Center
+DESCRIPTION:Orlando Valkyries at Indy Ignite\n\nWatch: Peacock (subscriptio
+ n)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-762@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270222T030000Z
+DTEND:20270222T053000Z
+SUMMARY:MLV: Indy at Vegas (CBS Sports Network)
+LOCATION:Lee's Family Forum
+DESCRIPTION:Indy Ignite at Vegas Thrill\n\nWatch: CBS Sports Network (TV pa
+ ckage)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match: ht
+ tps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationv
+ b.com. Channels are for viewers in the United States. Times and channels c
+ an change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-778@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:MLV: Indy at Los Angeles (time TBA\, ESPN+)
+LOCATION:Honda Center
+DESCRIPTION:Indy Ignite at Los Angeles Thunder\n\nThe start time is not set
+  yet. This entry gets the time once the league gives one.\n\nWatch: ESPN+ 
+ (subscription)\nhttps://plus.espn.com/\n\nScore after the match: https://w
+ ww.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. 
+ Channels are for viewers in the United States. Times and channels can chan
+ ge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-717@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T200000Z
+DTEND:20270228T223000Z
+SUMMARY:MLV: Columbus at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Columbus Fury at Indy Ignite\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-700@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270305T000000Z
+DTEND:20270305T023000Z
+SUMMARY:MLV: Indy at Omaha (Peacock)
+LOCATION:CHI Health Center
+DESCRIPTION:Indy Ignite at Omaha Supernovas\n\nWatch: Peacock (subscription
+ )\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.therot
+ ationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-718@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270307T000000Z
+DTEND:20270307T023000Z
+SUMMARY:MLV: DC at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:DC Flight at Indy Ignite\n\nWatch: ESPN+ (subscription)\nhttps:
+ //plus.espn.com/\n\nScore after the match: https://www.therotationvb.com/m
+ lv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for viewe
+ rs in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-707@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270312T000000Z
+DTEND:20270312T023000Z
+SUMMARY:MLV: Indy at Atlanta (YouTube)
+LOCATION:Gas South Arena
+DESCRIPTION:Indy Ignite at Atlanta Vibe\n\nWatch: YouTube (free)\nhttps://w
+ ww.youtube.com/@majorleaguevolleyball\n\nScore after the match: https://ww
+ w.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. C
+ hannels are for viewers in the United States. Times and channels can chang
+ e.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-720@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T000000Z
+DTEND:20270314T023000Z
+SUMMARY:MLV: Omaha at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Omaha Supernovas at Indy Ignite\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-793@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270317T230000Z
+DTEND:20270318T013000Z
+SUMMARY:MLV: Indy at Columbus (ESPN+)
+LOCATION:Nationwide Arena
+DESCRIPTION:Indy Ignite at Columbus Fury\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-721@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T190000Z
+DTEND:20270321T213000Z
+SUMMARY:MLV: Minnesota at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Minnesota Forge at Indy Ignite\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-723@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T230000Z
+DTEND:20270326T013000Z
+SUMMARY:MLV: Dallas at Indy (Peacock)
+LOCATION:Fishers Event Center
+DESCRIPTION:Dallas Pulse at Indy Ignite\n\nWatch: Peacock (subscription)\nh
+ ttps://www.peacocktv.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-711@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270402T230000Z
+DTEND:20270403T013000Z
+SUMMARY:MLV: Indy at Atlanta (ESPN+)
+LOCATION:Georgia State Convocation Center
+DESCRIPTION:Indy Ignite at Atlanta Vibe\n\nWatch: ESPN+ (subscription)\nhtt
+ ps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.co
+ m/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vi
+ ewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-820@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T180000Z
+DTEND:20270404T203000Z
+SUMMARY:MLV: Indy at Grand Rapids (ESPN+)
+LOCATION:Van Andel Arena
+DESCRIPTION:Indy Ignite at Grand Rapids Rise\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-724@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270410T000000Z
+DTEND:20270410T023000Z
+SUMMARY:MLV: Orlando at Indy (ION)
+LOCATION:Fishers Event Center
+DESCRIPTION:Orlando Valkyries at Indy Ignite\n\nWatch: ION (free over the a
+ ir)\nhttps://iontelevision.com/find-us\n\nScore after the match: https://w
+ ww.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. 
+ Channels are for viewers in the United States. Times and channels can chan
+ ge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-685@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270413T020000Z
+DTEND:20270413T043000Z
+SUMMARY:MLV: Indy at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Indy Ignite at NorCal Rumble\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-725@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270417T230000Z
+DTEND:20270418T013000Z
+SUMMARY:MLV: Los Angeles at Indy (ESPN+)
+LOCATION:Fishers Event Center
+DESCRIPTION:Los Angeles Thunder at Indy Ignite\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-726@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270422T230000Z
+DTEND:20270423T013000Z
+SUMMARY:MLV: Grand Rapids at Indy (Peacock)
+LOCATION:Fishers Event Center
+DESCRIPTION:Grand Rapids Rise at Indy Ignite\n\nWatch: Peacock (subscriptio
+ n)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-739@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270425T000000Z
+DTEND:20270425T023000Z
+SUMMARY:MLV: Indy at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:Indy Ignite at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nhtt
+ ps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.co
+ m/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vi
+ ewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

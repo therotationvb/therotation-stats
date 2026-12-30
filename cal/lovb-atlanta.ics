@@ -1,0 +1,327 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:LOVB Atlanta
+X-WR-CALNAME:LOVB Atlanta
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261219-sf-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261220T000000Z
+DTEND:20261220T023000Z
+SUMMARY:LOVB: San Francisco at Atlanta (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:San Francisco Signal at LOVB Atlanta\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270101-atl-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270102T010000Z
+DTEND:20270102T033000Z
+SUMMARY:LOVB: Atlanta at Madison (Fandango Stream)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Atlanta at LOVB Madison\n\nWatch: Fandango Stream (free)\n
+ https://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\nS
+ core after the match: https://www.therotationvb.com/pro-scores\n\nFrom the
+  Rotation\, therotationvb.com. Channels are for viewers in the United Stat
+ es. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270108-min-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270109T003000Z
+DTEND:20270109T030000Z
+SUMMARY:LOVB: Minnesota at Atlanta (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Minnesota at LOVB Atlanta\n\nWatch: Fandango Stream (free)
+ \nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\
+ nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom t
+ he Rotation\, therotationvb.com. Channels are for viewers in the United St
+ ates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270110-atl-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270111T010000Z
+DTEND:20270111T033000Z
+SUMMARY:LOVB: Atlanta at San Francisco (ESPN+)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Atlanta at San Francisco Signal\n\nWatch: ESPN+ (subscript
+ ion)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270116-atx-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T000000Z
+DTEND:20270117T023000Z
+SUMMARY:LOVB: Austin at Atlanta (Yahoo Sports Network)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:LOVB Austin at LOVB Atlanta\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270120-htx-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270121T010000Z
+DTEND:20270121T033000Z
+SUMMARY:LOVB: Houston at Atlanta (USA Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Houston at LOVB Atlanta\n\nWatch: USA Network (TV package)
+ \n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFro
+ m the Rotation\, therotationvb.com. Channels are for viewers in the United
+  States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270123-atl-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270124T010000Z
+DTEND:20270124T033000Z
+SUMMARY:LOVB: Atlanta at Nebraska (ESPN+)
+LOCATION:BigIron Events Center\, Grand Island\, NE
+DESCRIPTION:LOVB Atlanta at LOVB Nebraska\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270129-mad-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270130T003000Z
+DTEND:20270130T030000Z
+SUMMARY:LOVB: Madison at Atlanta (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Madison at LOVB Atlanta\n\nWatch: Fandango Stream (free)\n
+ https://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\nS
+ core after the match: https://www.therotationvb.com/pro-scores\n\nFrom the
+  Rotation\, therotationvb.com. Channels are for viewers in the United Stat
+ es. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270203-atl-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270204T010000Z
+DTEND:20270204T033000Z
+SUMMARY:LOVB: Atlanta at Austin (USA Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Atlanta at LOVB Austin\n\nWatch: USA Network (TV package)\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270205-atl-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270206T030000Z
+DTEND:20270206T053000Z
+SUMMARY:LOVB: Atlanta at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Atlanta at Los Angeles Orbit\n\nWatch: Fandango Stream (fr
+ ee)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410
+ \n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFro
+ m the Rotation\, therotationvb.com. Channels are for viewers in the United
+  States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270217-atl-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270218T010000Z
+DTEND:20270218T033000Z
+SUMMARY:LOVB: Atlanta at Houston (USA Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:LOVB Atlanta at LOVB Houston\n\nWatch: USA Network (TV package)
+ \n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFro
+ m the Rotation\, therotationvb.com. Channels are for viewers in the United
+  States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270221-mia-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T220000Z
+DTEND:20270222T003000Z
+SUMMARY:LOVB: Miami at Atlanta (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Miami at LOVB Atlanta\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270225-sl-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270226T003000Z
+DTEND:20270226T030000Z
+SUMMARY:LOVB: Salt Lake at Atlanta (Yahoo Sports Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Salt Lake at LOVB Atlanta\n\nWatch: Yahoo Sports Network (
+ free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270227-atl-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T010000Z
+DTEND:20270228T033000Z
+SUMMARY:LOVB: Atlanta at Minnesota (ESPN+)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Atlanta at LOVB Minnesota\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270305-neb-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270306T003000Z
+DTEND:20270306T030000Z
+SUMMARY:LOVB: Nebraska at Atlanta (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Nebraska at LOVB Atlanta\n\nWatch: Fandango Stream (free)\
+ nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\n
+ Score after the match: https://www.therotationvb.com/pro-scores\n\nFrom th
+ e Rotation\, therotationvb.com. Channels are for viewers in the United Sta
+ tes. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270313-atl-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270313T200000Z
+DTEND:20270313T223000Z
+SUMMARY:LOVB: Atlanta at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Atlanta at LOVB Miami\n\nWatch: Yahoo Sports Network (free
+ )\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotation
+ vb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270318-atl-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270319T010000Z
+DTEND:20270319T033000Z
+SUMMARY:LOVB: Atlanta at Salt Lake (ESPN+)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Atlanta at LOVB Salt Lake\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270320-min-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T230000Z
+DTEND:20270321T013000Z
+SUMMARY:LOVB: Minnesota at Atlanta (Yahoo Sports Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Minnesota at LOVB Atlanta\n\nWatch: Yahoo Sports Network (
+ free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270327-la-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270327T210000Z
+DTEND:20270327T233000Z
+SUMMARY:LOVB: Los Angeles at Atlanta (ESPN+)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:Los Angeles Orbit at LOVB Atlanta\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270401-mad-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270401T233000Z
+DTEND:20270402T020000Z
+SUMMARY:LOVB: Madison at Atlanta (Yahoo Sports Network)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:LOVB Madison at LOVB Atlanta\n\nWatch: Yahoo Sports Network (fr
+ ee)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotati
+ onvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270404-atl-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T210000Z
+DTEND:20270404T233000Z
+SUMMARY:LOVB: Atlanta at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Atlanta at LOVB Miami\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270408-atl-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270408T233000Z
+DTEND:20270409T020000Z
+SUMMARY:LOVB: Atlanta at Nebraska (Yahoo Sports Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Atlanta at LOVB Nebraska\n\nWatch: Yahoo Sports Network (f
+ ree)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

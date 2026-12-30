@@ -1,0 +1,388 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:NorCal Rumble
+X-WR-CALNAME:NorCal Rumble
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:mlv-786@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+SUMMARY:MLV: NorCal at Columbus (YouTube)
+LOCATION:Nationwide Arena
+DESCRIPTION:NorCal Rumble at Columbus Fury\n\nWatch: YouTube (free)\nhttps:
+ //www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https:/
+ /www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com
+ . Channels are for viewers in the United States. Times and channels can ch
+ ange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-675@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270111T000000Z
+DTEND:20270111T023000Z
+SUMMARY:MLV: Los Angeles at NorCal (ESPN2)
+LOCATION:Tech CU Arena
+DESCRIPTION:Los Angeles Thunder at NorCal Rumble\n\nWatch: ESPN2 (TV packag
+ e)\n\nScore after the match: https://www.therotationvb.com/mlv-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-676@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270116T030000Z
+DTEND:20270116T053000Z
+SUMMARY:MLV: Omaha at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Omaha Supernovas at NorCal Rumble\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-677@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T230000Z
+DTEND:20270118T013000Z
+SUMMARY:MLV: Dallas at NorCal (CBS Sports Network)
+LOCATION:Tech CU Arena
+DESCRIPTION:Dallas Pulse at NorCal Rumble\n\nWatch: CBS Sports Network (TV 
+ package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the match: 
+ https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotatio
+ nvb.com. Channels are for viewers in the United States. Times and channels
+  can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-744@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:MLV: NorCal at Minnesota (Scripps Sports Network)
+LOCATION:Grand Casino Arena
+DESCRIPTION:NorCal Rumble at Minnesota Forge\n\nWatch: Scripps Sports Netwo
+ rk (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: htt
+ ps://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb
+ .com. Channels are for viewers in the United States. Times and channels ca
+ n change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-678@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270127T030000Z
+DTEND:20270127T053000Z
+SUMMARY:MLV: Vegas at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Vegas Thrill at NorCal Rumble\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-712@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270130T010000Z
+DTEND:20270130T033000Z
+SUMMARY:MLV: NorCal at Indy (Scripps Sports Network)
+LOCATION:Fishers Event Center
+DESCRIPTION:NorCal Rumble at Indy Ignite\n\nWatch: Scripps Sports Network (
+ free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: https:/
+ /www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com
+ . Channels are for viewers in the United States. Times and channels can ch
+ ange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-749@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:MLV: NorCal at DC (time TBA\, ESPN+)
+LOCATION:The Anthem
+DESCRIPTION:NorCal Rumble at DC Flight\n\nThe start time is not set yet. Th
+ is entry gets the time once the league gives one.\n\nWatch: ESPN+ (subscri
+ ption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.thero
+ tationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-679@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270210T030000Z
+DTEND:20270210T053000Z
+SUMMARY:MLV: Orlando at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Orlando Valkyries at NorCal Rumble\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-759@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270214T023000Z
+DTEND:20270214T050000Z
+SUMMARY:MLV: NorCal at Vegas (ESPN+)
+LOCATION:Lee's Family Forum
+DESCRIPTION:NorCal Rumble at Vegas Thrill\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-697@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270220T000000Z
+DTEND:20270220T023000Z
+SUMMARY:MLV: NorCal at Atlanta (ESPN+)
+LOCATION:Gas South Arena
+DESCRIPTION:NorCal Rumble at Atlanta Vibe\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-807@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T200000Z
+DTEND:20270221T223000Z
+SUMMARY:MLV: NorCal at Orlando (ESPN+)
+LOCATION:Addition Financial Arena
+DESCRIPTION:NorCal Rumble at Orlando Valkyries\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-733@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T230000Z
+DTEND:20270301T013000Z
+SUMMARY:MLV: NorCal at Dallas (ESPN+)
+LOCATION:Fifth Third Arena
+DESCRIPTION:NorCal Rumble at Dallas Pulse\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-680@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270305T030000Z
+DTEND:20270305T053000Z
+SUMMARY:MLV: Atlanta at NorCal (YouTube)
+LOCATION:Tech CU Arena
+DESCRIPTION:Atlanta Vibe at NorCal Rumble\n\nWatch: YouTube (free)\nhttps:/
+ /www.youtube.com/@majorleaguevolleyball\n\nScore after the match: https://
+ www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com.
+  Channels are for viewers in the United States. Times and channels can cha
+ nge.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-681@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270307T000000Z
+DTEND:20270307T023000Z
+SUMMARY:MLV: Grand Rapids at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Grand Rapids Rise at NorCal Rumble\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-782@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T200000Z
+DTEND:20270314T223000Z
+SUMMARY:MLV: NorCal at Los Angeles (CBS Sports Network)
+LOCATION:Crypto.com Arena
+DESCRIPTION:NorCal Rumble at Los Angeles Thunder\n\nWatch: CBS Sports Netwo
+ rk (TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the 
+ match: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, the
+ rotationvb.com. Channels are for viewers in the United States. Times and c
+ hannels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-736@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T000000Z
+DTEND:20270320T023000Z
+SUMMARY:MLV: NorCal at Dallas (Scripps Sports Network)
+LOCATION:Fifth Third Arena
+DESCRIPTION:NorCal Rumble at Dallas Pulse\n\nWatch: Scripps Sports Network 
+ (free)\nhttps://scrippssportsnetwork.com/\n\nScore after the match: https:
+ //www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.co
+ m. Channels are for viewers in the United States. Times and channels can c
+ hange.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-682@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270326T020000Z
+DTEND:20270326T043000Z
+SUMMARY:MLV: Omaha at NorCal (YouTube)
+LOCATION:Tech CU Arena
+DESCRIPTION:Omaha Supernovas at NorCal Rumble\n\nWatch: YouTube (free)\nhtt
+ ps://www.youtube.com/@majorleaguevolleyball\n\nScore after the match: http
+ s://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.
+ com. Channels are for viewers in the United States. Times and channels can
+  change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-683@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270402T020000Z
+DTEND:20270402T043000Z
+SUMMARY:MLV: Los Angeles at NorCal (Peacock)
+LOCATION:Tech CU Arena
+DESCRIPTION:Los Angeles Thunder at NorCal Rumble\n\nWatch: Peacock (subscri
+ ption)\nhttps://www.peacocktv.com/\n\nScore after the match: https://www.t
+ herotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Chan
+ nels are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-684@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T020000Z
+DTEND:20270404T043000Z
+SUMMARY:MLV: Columbus at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Columbus Fury at NorCal Rumble\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-821@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270407T230000Z
+DTEND:20270408T013000Z
+SUMMARY:MLV: NorCal at Grand Rapids (ESPN+)
+LOCATION:Van Andel Arena
+DESCRIPTION:NorCal Rumble at Grand Rapids Rise\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-704@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270410T230000Z
+DTEND:20270411T013000Z
+SUMMARY:MLV: NorCal at Omaha (ESPN+)
+LOCATION:CHI Health Center
+DESCRIPTION:NorCal Rumble at Omaha Supernovas\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-685@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270413T020000Z
+DTEND:20270413T043000Z
+SUMMARY:MLV: Indy at NorCal (ESPN+)
+LOCATION:Tech CU Arena
+DESCRIPTION:Indy Ignite at NorCal Rumble\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-771@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270416T020000Z
+DTEND:20270416T043000Z
+SUMMARY:MLV: NorCal at Vegas (Peacock)
+LOCATION:Lee's Family Forum
+DESCRIPTION:NorCal Rumble at Vegas Thrill\n\nWatch: Peacock (subscription)\
+ nhttps://www.peacocktv.com/\n\nScore after the match: https://www.therotat
+ ionvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-686@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270418T220000Z
+DTEND:20270419T003000Z
+SUMMARY:MLV: Minnesota at NorCal (CBS Sports Network)
+DESCRIPTION:Minnesota Forge at NorCal Rumble\n\nWatch: CBS Sports Network (
+ TV package)\nhttps://www.cbssportsnetwork.com/faqs\n\nScore after the matc
+ h: https://www.therotationvb.com/mlv-scores\n\nFrom the Rotation\, therota
+ tionvb.com. Channels are for viewers in the United States. Times and chann
+ els can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:mlv-687@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270424T000000Z
+DTEND:20270424T023000Z
+SUMMARY:MLV: DC at NorCal (ION)
+LOCATION:Tech CU Arena
+DESCRIPTION:DC Flight at NorCal Rumble\n\nWatch: ION (free over the air)\nh
+ ttps://iontelevision.com/find-us\n\nScore after the match: https://www.the
+ rotationvb.com/mlv-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

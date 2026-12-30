@@ -1,0 +1,324 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:LOVB Miami
+X-WR-CALNAME:LOVB Miami
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261222-mia-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261223T010000Z
+DTEND:20261223T033000Z
+SUMMARY:LOVB: Miami at Minnesota (Yahoo Sports Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Miami at LOVB Minnesota\n\nWatch: Yahoo Sports Network (fr
+ ee)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotati
+ onvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270103-mia-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270103T230000Z
+DTEND:20270104T013000Z
+SUMMARY:LOVB: Miami at Houston (ESPN+)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:LOVB Miami at LOVB Houston\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270106-atx-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270107T010000Z
+DTEND:20270107T033000Z
+SUMMARY:LOVB: Austin at Miami (USA Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Austin at LOVB Miami\n\nWatch: USA Network (TV package)\n\
+ nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom t
+ he Rotation\, therotationvb.com. Channels are for viewers in the United St
+ ates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270112-neb-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270113T000000Z
+DTEND:20270113T023000Z
+SUMMARY:LOVB: Nebraska at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Nebraska at LOVB Miami\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270114-mia-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270115T010000Z
+DTEND:20270115T033000Z
+SUMMARY:LOVB: Miami at Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Miami at LOVB Madison\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270122-mia-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:LOVB: Miami at Minnesota (Fandango Stream)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:LOVB Miami at LOVB Minnesota\n\nWatch: Fandango Stream (free)\n
+ https://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\nS
+ core after the match: https://www.therotationvb.com/pro-scores\n\nFrom the
+  Rotation\, therotationvb.com. Channels are for viewers in the United Stat
+ es. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270124-min-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270124T220000Z
+DTEND:20270125T003000Z
+SUMMARY:LOVB: Minnesota at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Minnesota at LOVB Miami\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270130-mia-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270130T220000Z
+DTEND:20270131T003000Z
+SUMMARY:LOVB: Miami at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Miami at LOVB Salt Lake\n\nWatch: Yahoo Sports Network (fr
+ ee)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotati
+ onvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270202-la-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270203T000000Z
+DTEND:20270203T023000Z
+SUMMARY:LOVB: Los Angeles at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:Los Angeles Orbit at LOVB Miami\n\nWatch: Yahoo Sports Network 
+ (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therot
+ ationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270209-mia-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270210T030000Z
+DTEND:20270210T053000Z
+SUMMARY:LOVB: Miami at San Francisco (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Miami at San Francisco Signal\n\nWatch: Yahoo Sports Netwo
+ rk (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.the
+ rotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270216-neb-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270217T000000Z
+DTEND:20270217T023000Z
+SUMMARY:LOVB: Nebraska at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Nebraska at LOVB Miami\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270221-mia-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T220000Z
+DTEND:20270222T003000Z
+SUMMARY:LOVB: Miami at Atlanta (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Miami at LOVB Atlanta\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270223-mad-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270224T000000Z
+DTEND:20270224T023000Z
+SUMMARY:LOVB: Madison at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Madison at LOVB Miami\n\nWatch: Yahoo Sports Network (free
+ )\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotation
+ vb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270303-htx-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270304T010000Z
+DTEND:20270304T033000Z
+SUMMARY:LOVB: Houston at Miami (USA Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Houston at LOVB Miami\n\nWatch: USA Network (TV package)\n
+ \nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom 
+ the Rotation\, therotationvb.com. Channels are for viewers in the United S
+ tates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270306-sl-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270307T000000Z
+DTEND:20270307T023000Z
+SUMMARY:LOVB: Salt Lake at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Salt Lake at LOVB Miami\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270313-atl-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270313T200000Z
+DTEND:20270313T223000Z
+SUMMARY:LOVB: Atlanta at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Atlanta at LOVB Miami\n\nWatch: Yahoo Sports Network (free
+ )\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotation
+ vb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270319-mia-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:LOVB: Miami at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Miami at Los Angeles Orbit\n\nWatch: Fandango Stream (free
+ )\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n
+ \nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom 
+ the Rotation\, therotationvb.com. Channels are for viewers in the United S
+ tates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270321-mia-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T220000Z
+DTEND:20270322T003000Z
+SUMMARY:LOVB: Miami at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Miami at LOVB Austin\n\nWatch: ESPN+ (subscription)\nhttps
+ ://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com/
+ pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for view
+ ers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270327-mia-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270328T000000Z
+DTEND:20270328T023000Z
+SUMMARY:LOVB: Miami at Nebraska (Yahoo Sports Network)
+LOCATION:Devaney Center\, Lincoln\, NE
+DESCRIPTION:LOVB Miami at LOVB Nebraska\n\nWatch: Yahoo Sports Network (fre
+ e)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270401-sf-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270401T230000Z
+DTEND:20270402T013000Z
+SUMMARY:LOVB: San Francisco at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:San Francisco Signal at LOVB Miami\n\nWatch: ESPN+ (subscriptio
+ n)\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotati
+ onvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270404-atl-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T210000Z
+DTEND:20270404T233000Z
+SUMMARY:LOVB: Atlanta at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Atlanta at LOVB Miami\n\nWatch: ESPN+ (subscription)\nhttp
+ s://plus.espn.com/\n\nScore after the match: https://www.therotationvb.com
+ /pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for vie
+ wers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270410-mia-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270411T000000Z
+DTEND:20270411T023000Z
+SUMMARY:LOVB: Miami at Madison (Yahoo Sports Network)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Miami at LOVB Madison\n\nWatch: Yahoo Sports Network (free
+ )\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotation
+ vb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

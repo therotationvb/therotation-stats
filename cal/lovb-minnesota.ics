@@ -1,0 +1,327 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:LOVB Minnesota
+X-WR-CALNAME:LOVB Minnesota
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261222-mia-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261223T010000Z
+DTEND:20261223T033000Z
+SUMMARY:LOVB: Miami at Minnesota (Yahoo Sports Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Miami at LOVB Minnesota\n\nWatch: Yahoo Sports Network (fr
+ ee)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotati
+ onvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:261230-sl-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261230T230000Z
+DTEND:20261231T013000Z
+SUMMARY:LOVB: Salt Lake at Minnesota (Fandango Stream)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Salt Lake at LOVB Minnesota\n\nWatch: Fandango Stream (fre
+ e)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270108-min-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270109T003000Z
+DTEND:20270109T030000Z
+SUMMARY:LOVB: Minnesota at Atlanta (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Minnesota at LOVB Atlanta\n\nWatch: Fandango Stream (free)
+ \nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\
+ nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom t
+ he Rotation\, therotationvb.com. Channels are for viewers in the United St
+ ates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270110-min-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T230000Z
+DTEND:20270111T013000Z
+SUMMARY:LOVB: Minnesota at Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Minnesota at LOVB Austin\n\nWatch: ESPN+ (subscription)\nh
+ ttps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.
+ com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for 
+ viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270113-htx-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270114T010000Z
+DTEND:20270114T033000Z
+SUMMARY:LOVB: Houston at Minnesota (USA Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Houston at LOVB Minnesota\n\nWatch: USA Network (TV packag
+ e)\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270122-mia-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:LOVB: Miami at Minnesota (Fandango Stream)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:LOVB Miami at LOVB Minnesota\n\nWatch: Fandango Stream (free)\n
+ https://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\nS
+ core after the match: https://www.therotationvb.com/pro-scores\n\nFrom the
+  Rotation\, therotationvb.com. Channels are for viewers in the United Stat
+ es. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270124-min-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270124T220000Z
+DTEND:20270125T003000Z
+SUMMARY:LOVB: Minnesota at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Minnesota at LOVB Miami\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270130-min-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T030000Z
+DTEND:20270131T053000Z
+SUMMARY:LOVB: Minnesota at Los Angeles (Yahoo Sports Network)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Minnesota at Los Angeles Orbit\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270204-min-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270205T010000Z
+DTEND:20270205T033000Z
+SUMMARY:LOVB: Minnesota at Houston (ESPN+)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:LOVB Minnesota at LOVB Houston\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270206-neb-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270207T010000Z
+DTEND:20270207T033000Z
+SUMMARY:LOVB: Nebraska at Minnesota (Yahoo Sports Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Nebraska at LOVB Minnesota\n\nWatch: Yahoo Sports Network 
+ (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therot
+ ationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270210-mad-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270211T000000Z
+DTEND:20270211T023000Z
+SUMMARY:LOVB: Madison at Minnesota (USA Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Madison at LOVB Minnesota\n\nWatch: USA Network (TV packag
+ e)\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270220-min-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T020000Z
+DTEND:20270221T043000Z
+SUMMARY:LOVB: Minnesota at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Minnesota at LOVB Salt Lake\n\nWatch: Yahoo Sports Network
+  (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.thero
+ tationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270224-atx-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270225T010000Z
+DTEND:20270225T033000Z
+SUMMARY:LOVB: Austin at Minnesota (USA Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Austin at LOVB Minnesota\n\nWatch: USA Network (TV package
+ )\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFr
+ om the Rotation\, therotationvb.com. Channels are for viewers in the Unite
+ d States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270227-atl-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270228T010000Z
+DTEND:20270228T033000Z
+SUMMARY:LOVB: Atlanta at Minnesota (ESPN+)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Atlanta at LOVB Minnesota\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270305-min-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270306T030000Z
+DTEND:20270306T053000Z
+SUMMARY:LOVB: Minnesota at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Minnesota at San Francisco Signal\n\nWatch: Fandango Strea
+ m (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleybal
+ l/410\n\nScore after the match: https://www.therotationvb.com/pro-scores\n
+ \nFrom the Rotation\, therotationvb.com. Channels are for viewers in the U
+ nited States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270310-la-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270311T010000Z
+DTEND:20270311T033000Z
+SUMMARY:LOVB: Los Angeles at Minnesota (Fandango Stream)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:Los Angeles Orbit at LOVB Minnesota\n\nWatch: Fandango Stream (
+ free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/4
+ 10\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270313-min-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270314T010000Z
+DTEND:20270314T033000Z
+SUMMARY:LOVB: Minnesota at Nebraska (Yahoo Sports Network)
+LOCATION:BigIron Events Center\, Grand Island\, NE
+DESCRIPTION:LOVB Minnesota at LOVB Nebraska\n\nWatch: Yahoo Sports Network 
+ (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therot
+ ationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270320-min-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T230000Z
+DTEND:20270321T013000Z
+SUMMARY:LOVB: Minnesota at Atlanta (Yahoo Sports Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Minnesota at LOVB Atlanta\n\nWatch: Yahoo Sports Network (
+ free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270328-min-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270328T200000Z
+DTEND:20270328T223000Z
+SUMMARY:LOVB: Minnesota at Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Minnesota at LOVB Madison\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270331-min-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270401T000000Z
+DTEND:20270401T023000Z
+SUMMARY:LOVB: Minnesota at Nebraska (USA Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Minnesota at LOVB Nebraska\n\nWatch: USA Network (TV packa
+ ge)\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\n
+ From the Rotation\, therotationvb.com. Channels are for viewers in the Uni
+ ted States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270408-mad-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270409T000000Z
+DTEND:20270409T023000Z
+SUMMARY:LOVB: Madison at Minnesota (ESPN+)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Madison at LOVB Minnesota\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270411-sf-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:LOVB: San Francisco at Minnesota (ESPN+)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:San Francisco Signal at LOVB Minnesota\n\nWatch: ESPN+ (subscri
+ ption)\nhttps://plus.espn.com/\n\nScore after the match: https://www.thero
+ tationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

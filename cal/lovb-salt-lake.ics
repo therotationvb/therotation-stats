@@ -1,0 +1,328 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:LOVB Salt Lake
+X-WR-CALNAME:LOVB Salt Lake
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261219-atx-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261220T020000Z
+DTEND:20261220T043000Z
+SUMMARY:LOVB: Austin at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Austin at LOVB Salt Lake\n\nWatch: Yahoo Sports Network (f
+ ree)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:261230-sl-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261230T230000Z
+DTEND:20261231T013000Z
+SUMMARY:LOVB: Salt Lake at Minnesota (Fandango Stream)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:LOVB Salt Lake at LOVB Minnesota\n\nWatch: Fandango Stream (fre
+ e)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270107-sf-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270108T020000Z
+DTEND:20270108T043000Z
+SUMMARY:LOVB: San Francisco at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:San Francisco Signal at LOVB Salt Lake\n\nWatch: Yahoo Sports N
+ etwork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www
+ .therotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Ch
+ annels are for viewers in the United States. Times and channels can change
+ .
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270109-htx-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T020000Z
+DTEND:20270110T043000Z
+SUMMARY:LOVB: Houston at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Houston at LOVB Salt Lake\n\nWatch: Yahoo Sports Network (
+ free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270117-sl-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270117T230000Z
+DTEND:20270118T013000Z
+SUMMARY:LOVB: Salt Lake at Houston (ESPN+)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:LOVB Salt Lake at LOVB Houston\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270123-la-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T220000Z
+DTEND:20270124T003000Z
+SUMMARY:LOVB: Los Angeles at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:Los Angeles Orbit at LOVB Salt Lake\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270127-sl-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270128T010000Z
+DTEND:20270128T033000Z
+SUMMARY:LOVB: Salt Lake at Nebraska (USA Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:LOVB Salt Lake at LOVB Nebraska\n\nWatch: USA Network (TV packa
+ ge)\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\n
+ From the Rotation\, therotationvb.com. Channels are for viewers in the Uni
+ ted States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270130-mia-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270130T220000Z
+DTEND:20270131T003000Z
+SUMMARY:LOVB: Miami at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Miami at LOVB Salt Lake\n\nWatch: Yahoo Sports Network (fr
+ ee)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotati
+ onvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are
+  for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270204-sl-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270205T030000Z
+DTEND:20270205T053000Z
+SUMMARY:LOVB: Salt Lake at San Francisco (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Salt Lake at San Francisco Signal\n\nWatch: Yahoo Sports N
+ etwork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www
+ .therotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Ch
+ annels are for viewers in the United States. Times and channels can change
+ .
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270210-htx-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270211T020000Z
+DTEND:20270211T043000Z
+SUMMARY:LOVB: Houston at Salt Lake (Fandango Stream)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Houston at LOVB Salt Lake\n\nWatch: Fandango Stream (free)
+ \nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n\
+ nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom t
+ he Rotation\, therotationvb.com. Channels are for viewers in the United St
+ ates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270218-sl-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270219T010000Z
+DTEND:20270219T033000Z
+SUMMARY:LOVB: Salt Lake at Madison (Yahoo Sports Network)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:LOVB Salt Lake at LOVB Madison\n\nWatch: Yahoo Sports Network (
+ free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270220-min-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270221T020000Z
+DTEND:20270221T043000Z
+SUMMARY:LOVB: Minnesota at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Minnesota at LOVB Salt Lake\n\nWatch: Yahoo Sports Network
+  (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.thero
+ tationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270225-sl-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270226T003000Z
+DTEND:20270226T030000Z
+SUMMARY:LOVB: Salt Lake at Atlanta (Yahoo Sports Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:LOVB Salt Lake at LOVB Atlanta\n\nWatch: Yahoo Sports Network (
+ free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therota
+ tionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels a
+ re for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270303-la-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270304T023000Z
+DTEND:20270304T050000Z
+SUMMARY:LOVB: Los Angeles at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:Los Angeles Orbit at LOVB Salt Lake\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270306-sl-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270307T000000Z
+DTEND:20270307T023000Z
+SUMMARY:LOVB: Salt Lake at Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:LOVB Salt Lake at LOVB Miami\n\nWatch: ESPN+ (subscription)\nht
+ tps://plus.espn.com/\n\nScore after the match: https://www.therotationvb.c
+ om/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for v
+ iewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270310-sl-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270311T030000Z
+DTEND:20270311T053000Z
+SUMMARY:LOVB: Salt Lake at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:LOVB Salt Lake at San Francisco Signal\n\nWatch: Fandango Strea
+ m (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleybal
+ l/410\n\nScore after the match: https://www.therotationvb.com/pro-scores\n
+ \nFrom the Rotation\, therotationvb.com. Channels are for viewers in the U
+ nited States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270318-atl-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270319T010000Z
+DTEND:20270319T033000Z
+SUMMARY:LOVB: Atlanta at Salt Lake (ESPN+)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Atlanta at LOVB Salt Lake\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270320-mad-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270321T010000Z
+DTEND:20270321T033000Z
+SUMMARY:LOVB: Madison at Salt Lake (ESPN+)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Madison at LOVB Salt Lake\n\nWatch: ESPN+ (subscription)\n
+ https://plus.espn.com/\n\nScore after the match: https://www.therotationvb
+ .com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are for
+  viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270324-sl-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T000000Z
+DTEND:20270325T023000Z
+SUMMARY:LOVB: Salt Lake at Austin (USA Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Salt Lake at LOVB Austin\n\nWatch: USA Network (TV package
+ )\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFr
+ om the Rotation\, therotationvb.com. Channels are for viewers in the Unite
+ d States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270331-sl-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270401T020000Z
+DTEND:20270401T043000Z
+SUMMARY:LOVB: Salt Lake at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Salt Lake at Los Angeles Orbit\n\nWatch: Fandango Stream (
+ free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/4
+ 10\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270403-neb-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270404T010000Z
+DTEND:20270404T033000Z
+SUMMARY:LOVB: Nebraska at Salt Lake (ESPN+)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:LOVB Nebraska at LOVB Salt Lake\n\nWatch: ESPN+ (subscription)\
+ nhttps://plus.espn.com/\n\nScore after the match: https://www.therotationv
+ b.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are fo
+ r viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270410-sl-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270410T220000Z
+DTEND:20270411T003000Z
+SUMMARY:LOVB: Salt Lake at Austin (Yahoo Sports Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:LOVB Salt Lake at LOVB Austin\n\nWatch: Yahoo Sports Network (f
+ ree)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therotat
+ ionvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels ar
+ e for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR

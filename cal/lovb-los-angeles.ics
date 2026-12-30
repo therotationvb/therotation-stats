@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//the Rotation//Team calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Los Angeles Orbit
+X-WR-CALNAME:Los Angeles Orbit
+X-WR-CALDESC:Every match with its start time and US channel\, from the Rota
+ tion. It updates when a match moves.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+COLOR:chocolate
+X-APPLE-CALENDAR-COLOR:#B04B17
+BEGIN:VEVENT
+UID:261218-la-htx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20261219T010000Z
+DTEND:20261219T033000Z
+SUMMARY:LOVB: Los Angeles at Houston (Fandango Stream)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:Los Angeles Orbit at LOVB Houston\n\nWatch: Fandango Stream (fr
+ ee)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410
+ \n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFro
+ m the Rotation\, therotationvb.com. Channels are for viewers in the United
+  States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270106-neb-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270107T030000Z
+DTEND:20270107T053000Z
+SUMMARY:LOVB: Nebraska at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Nebraska at Los Angeles Orbit\n\nWatch: Fandango Stream (f
+ ree)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/41
+ 0\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFr
+ om the Rotation\, therotationvb.com. Channels are for viewers in the Unite
+ d States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270109-la-mad@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270110T010000Z
+DTEND:20270110T033000Z
+SUMMARY:LOVB: Los Angeles at Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:Los Angeles Orbit at LOVB Madison\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270114-sf-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270115T030000Z
+DTEND:20270115T053000Z
+SUMMARY:LOVB: San Francisco at Los Angeles (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:San Francisco Signal at Los Angeles Orbit\n\nWatch: ESPN+ (subs
+ cription)\nhttps://plus.espn.com/\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270121-la-atx@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270122T010000Z
+DTEND:20270122T033000Z
+SUMMARY:LOVB: Los Angeles at Austin (Yahoo Sports Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:Los Angeles Orbit at LOVB Austin\n\nWatch: Yahoo Sports Network
+  (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.thero
+ tationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels
+  are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270123-la-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270123T220000Z
+DTEND:20270124T003000Z
+SUMMARY:LOVB: Los Angeles at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:Los Angeles Orbit at LOVB Salt Lake\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270130-min-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270131T030000Z
+DTEND:20270131T053000Z
+SUMMARY:LOVB: Minnesota at Los Angeles (Yahoo Sports Network)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Minnesota at Los Angeles Orbit\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270202-la-mia@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270203T000000Z
+DTEND:20270203T023000Z
+SUMMARY:LOVB: Los Angeles at Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:Los Angeles Orbit at LOVB Miami\n\nWatch: Yahoo Sports Network 
+ (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.therot
+ ationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels 
+ are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270205-atl-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270206T030000Z
+DTEND:20270206T053000Z
+SUMMARY:LOVB: Atlanta at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Atlanta at Los Angeles Orbit\n\nWatch: Fandango Stream (fr
+ ee)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410
+ \n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFro
+ m the Rotation\, therotationvb.com. Channels are for viewers in the United
+  States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270209-la-neb@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270210T003000Z
+DTEND:20270210T030000Z
+SUMMARY:LOVB: Los Angeles at Nebraska (Yahoo Sports Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:Los Angeles Orbit at LOVB Nebraska\n\nWatch: Yahoo Sports Netwo
+ rk (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.the
+ rotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channe
+ ls are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270221-htx-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270222T010000Z
+DTEND:20270222T033000Z
+SUMMARY:LOVB: Houston at Los Angeles (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Houston at Los Angeles Orbit\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270226-la-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270227T030000Z
+DTEND:20270227T053000Z
+SUMMARY:LOVB: Los Angeles at San Francisco (Fandango Stream)
+DESCRIPTION:Los Angeles Orbit at San Francisco Signal\n\nWatch: Fandango St
+ ream (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volley
+ ball/410\n\nScore after the match: https://www.therotationvb.com/pro-score
+ s\n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in th
+ e United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270303-la-sl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270304T023000Z
+DTEND:20270304T050000Z
+SUMMARY:LOVB: Los Angeles at Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:Los Angeles Orbit at LOVB Salt Lake\n\nWatch: Yahoo Sports Netw
+ ork (free)\nhttp://yahoosports.tv\n\nScore after the match: https://www.th
+ erotationvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Chann
+ els are for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270307-atx-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270308T010000Z
+DTEND:20270308T033000Z
+SUMMARY:LOVB: Austin at Los Angeles (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Austin at Los Angeles Orbit\n\nWatch: ESPN+ (subscription)
+ \nhttps://plus.espn.com/\n\nScore after the match: https://www.therotation
+ vb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are f
+ or viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270310-la-min@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270311T010000Z
+DTEND:20270311T033000Z
+SUMMARY:LOVB: Los Angeles at Minnesota (Fandango Stream)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:Los Angeles Orbit at LOVB Minnesota\n\nWatch: Fandango Stream (
+ free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/4
+ 10\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270314-mad-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270315T000000Z
+DTEND:20270315T023000Z
+SUMMARY:LOVB: Madison at Los Angeles (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Madison at Los Angeles Orbit\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270319-mia-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:LOVB: Miami at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Miami at Los Angeles Orbit\n\nWatch: Fandango Stream (free
+ )\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\n
+ \nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom 
+ the Rotation\, therotationvb.com. Channels are for viewers in the United S
+ tates. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270324-la-sf@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270325T020000Z
+DTEND:20270325T043000Z
+SUMMARY:LOVB: Los Angeles at San Francisco (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:Los Angeles Orbit at San Francisco Signal\n\nWatch: Fandango St
+ ream (free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volley
+ ball/410\n\nScore after the match: https://www.therotationvb.com/pro-score
+ s\n\nFrom the Rotation\, therotationvb.com. Channels are for viewers in th
+ e United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270327-la-atl@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270327T210000Z
+DTEND:20270327T233000Z
+SUMMARY:LOVB: Los Angeles at Atlanta (ESPN+)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:Los Angeles Orbit at LOVB Atlanta\n\nWatch: ESPN+ (subscription
+ )\nhttps://plus.espn.com/\n\nScore after the match: https://www.therotatio
+ nvb.com/pro-scores\n\nFrom the Rotation\, therotationvb.com. Channels are 
+ for viewers in the United States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270331-sl-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270401T020000Z
+DTEND:20270401T043000Z
+SUMMARY:LOVB: Salt Lake at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Salt Lake at Los Angeles Orbit\n\nWatch: Fandango Stream (
+ free)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/4
+ 10\n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nF
+ rom the Rotation\, therotationvb.com. Channels are for viewers in the Unit
+ ed States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270407-atx-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270408T000000Z
+DTEND:20270408T023000Z
+SUMMARY:LOVB: Austin at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Austin at Los Angeles Orbit\n\nWatch: Fandango Stream (fre
+ e)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410\
+ n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFrom
+  the Rotation\, therotationvb.com. Channels are for viewers in the United 
+ States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+BEGIN:VEVENT
+UID:270409-htx-la@therotationvb.com
+DTSTAMP:20261230T033105Z
+SEQUENCE:0
+DTSTART:20270410T020000Z
+DTEND:20270410T043000Z
+SUMMARY:LOVB: Houston at Los Angeles (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:LOVB Houston at Los Angeles Orbit\n\nWatch: Fandango Stream (fr
+ ee)\nhttps://athome.fandango.com/content/browse/uxpage/LOVB-Volleyball/410
+ \n\nScore after the match: https://www.therotationvb.com/pro-scores\n\nFro
+ m the Rotation\, therotationvb.com. Channels are for viewers in the United
+  States. Times and channels can change.
+URL:https://www.therotationvb.com/where-to-watch
+END:VEVENT
+END:VCALENDAR
