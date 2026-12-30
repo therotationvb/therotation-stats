@@ -1,0 +1,429 @@
+{
+ "_how": "Kept by hand for the LOVB team pages (/teams, and /teams#nebraska for one team). Everything else on a team page comes from files we already keep: lovb_home.json (schedule, channels, finals), lovb_players.json (roster and stats), lovb_player_facts.json (story titles) and story_links.json (which match a story and a video belong to). teams: keyed by the team's name in lovb_home.json. town and tz: for the local start time of the next match. coach: name. photo: only one we may use, with its credit; pos is which part of the picture shows. more: address endings of our stories that aren't about one match. joining: on the roster, no LOVB match yet; drops off by itself once the player has a page with a match. notes: replaces the college line under a player's name. moves: newest first, [date, text]. last: the season before, one sentence. src: sources for the hand-kept lines.",
+ "checked": "Dec. 29, 2026",
+ "teams": {
+  "Atlanta": {
+   "town": "Atlanta",
+   "tz": "America/New_York",
+   "coach": "Carlo Parisi",
+   "more": [
+    "rotation-weekly-pitt-first-title-five-straight-aces"
+   ],
+   "joining": [
+    [
+     "Laney Choboy",
+     "L",
+     "Nebraska"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 17",
+     "Libero Laney Choboy signed."
+    ],
+    [
+     "Offseason",
+     "Carlo Parisi became head coach."
+    ]
+   ],
+   "last": "Atlanta went 11-9 in 2026 and lost in the semifinals.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "10/11 NOW, Dec. 17",
+     "https://www.1011now.com/2026/12/17/nebraskas-laney-choboy-signs-with-lovb-atlanta/"
+    ],
+    [
+     "LOVB Atlanta’s coach release",
+     "https://www.oursportscentral.com/services/releases/carlo-parisi-joins-lovb-atlanta-from-serie-a1/n-6379228"
+    ]
+   ]
+  },
+  "Austin": {
+   "town": "Austin",
+   "tz": "America/Chicago",
+   "coach": "Erik Sullivan",
+   "more": [
+    "lovb-season-3-preview"
+   ],
+   "joining": [
+    [
+     "Alexis Stucky",
+     "S",
+     "Penn State, Florida"
+    ],
+    [
+     "Aniya Clinton",
+     "OH",
+     "Arizona"
+    ],
+    [
+     "Skyy Howard",
+     "MB",
+     "Colorado, North Carolina"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 21",
+     "Setter Alexis Stucky and outside hitter Aniya Clinton signed."
+    ]
+   ],
+   "last": "Austin went 10-10 in 2026 and won the championship.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "Volleyball on SI’s roster story",
+     "https://www.si.com/onsi/volleyball/news/reigning-champion-lovb-austin-introduces-2027-roster"
+    ],
+    [
+     "LOVB Austin’s roster release",
+     "https://www.oursportscentral.com/services/releases/defending-champs-unveil-roster/n-6387737"
+    ]
+   ]
+  },
+  "Houston": {
+   "town": "Houston",
+   "tz": "America/Chicago",
+   "coach": "Sanja Tomašević",
+   "more": [
+    "lovb-season-3-preview"
+   ],
+   "joining": [
+    [
+     "Katie Dalton",
+     "S",
+     "Creighton"
+    ],
+    [
+     "Nasya Dimitrova",
+     "MB",
+     "Bulgaria"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 21",
+     "Setter Katie Dalton was named to the LOVB NEXT class and joins Houston."
+    ]
+   ],
+   "last": "Houston went 13-7 in 2026, the best record in the league, and lost in the semifinals.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "Cypress News Review’s roster story",
+     "https://www.cypressnewsreview.com/meet-lovb-houstons-2026-27-roster-from-bratislava-to-flower-mound/"
+    ]
+   ]
+  },
+  "Los Angeles": {
+   "town": "Los Angeles",
+   "tz": "America/Los_Angeles",
+   "coach": "José Roberto Guimarães",
+   "more": [
+    "rotation-weekly-pitt-first-title-five-straight-aces"
+   ],
+   "joining": [
+    [
+     "Rosemary Archer",
+     "S",
+     "TCU"
+    ],
+    [
+     "Lizzie Carr",
+     "MB",
+     "Kentucky"
+    ],
+    [
+     "Maggie Li",
+     "OH",
+     "UCLA"
+    ],
+    [
+     "Mychael Vernon",
+     "OH",
+     "Missouri, Oregon State"
+    ],
+    [
+     "Hannah Duchesneau",
+     "OH",
+     "Queen’s University"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 21",
+     "Setter Rosemary Archer, middle blocker Lizzie Carr and outside hitter Maggie Li were named to the LOVB NEXT class and join the Orbit."
+    ]
+   ],
+   "last": "This is the Orbit’s first season.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "Yahoo Sports’ roster story",
+     "https://sports.yahoo.com/articles/lovb-los-angeles-inaugural-roster-205100234.html"
+    ]
+   ]
+  },
+  "Madison": {
+   "town": "Madison",
+   "tz": "America/Chicago",
+   "coach": "Fernando Morales",
+   "photo": {
+    "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a04ccf08-fb74-40f9-a296-8b2c8c2f717c/eebc54fd-9f09-4a5f-a6c9-89c70470e407.jpeg",
+    "pos": "50% 74%",
+    "alt": "LOVB Madison players celebrate a point at Veterans Memorial Coliseum",
+    "credit": "Photo: LOVB"
+   },
+   "joining": [
+    [
+     "Caroline Kerr",
+     "S",
+     "Tennessee"
+    ],
+    [
+     "Sylvie Zgonc",
+     "OH",
+     "South Dakota State"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 28",
+     "Setter Caroline Kerr and outside hitter Sylvie Zgonc were added. Both can play from Dec. 30."
+    ],
+    [
+     "Offseason",
+     "Fernando Morales became head coach."
+    ]
+   ],
+   "last": "Madison went 6-14 in 2026 and missed the playoffs.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "Channel 3000, Dec. 28",
+     "https://www.channel3000.com/news/top-stories/lovb-madison-adds-2-rookies-ahead-of-midweek-match/article_13e4324e-ae28-4853-b651-df1f9e722070.html"
+    ],
+    [
+     "Madison365’s coach story",
+     "https://madison365.com/fernando-morales-named-head-coach-of-lovb-madison/"
+    ]
+   ]
+  },
+  "Miami": {
+   "town": "Miami",
+   "tz": "America/New_York",
+   "coach": "Paulo Coco",
+   "joining": [
+    [
+     "Adonia Faumuina",
+     "OH",
+     "USC"
+    ],
+    [
+     "Michelle Ohwobete",
+     "OH",
+     "UC Santa Barbara, Oregon"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 21",
+     "Outside hitter Adonia Faumuina was named to the LOVB NEXT class and joins Miami."
+    ],
+    [
+     "Offseason",
+     "Paulo Coco came from Atlanta to be head coach."
+    ]
+   ],
+   "last": "This is Miami’s first season.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "LOVB Miami’s roster release",
+     "https://www.oursportscentral.com/services/releases/lovb-miami-volleyball-unveils-roster-full-of-global-talent/n-6388977"
+    ],
+    [
+     "LOVB Miami’s coach release",
+     "https://www.oursportscentral.com/services/releases/paulo-coco-to-serve-as-first-head-coach-of-lovb-miami/n-6373985"
+    ]
+   ]
+  },
+  "Minnesota": {
+   "town": "Minneapolis",
+   "tz": "America/Chicago",
+   "coach": "César Hernández González",
+   "more": [
+    "rotation-weekly-pitt-first-title-five-straight-aces"
+   ],
+   "photo": {
+    "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/eeb4017d-b307-44b4-9224-552a19a121ce/7c157626-6d61-4d3f-9c80-9703d1839d8f.jpeg",
+    "pos": "50% 77%",
+    "alt": "LOVB Minnesota players and staff celebrate the team’s first win",
+    "credit": "Photo: LOVB"
+   },
+   "joining": [
+    [
+     "Zeynep Palabiyik",
+     "L",
+     "Minnesota"
+    ],
+    [
+     "McKenna Wucherer",
+     "OH",
+     "Minnesota"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 21",
+     "Libero Zeynep Palabiyik and outside hitter McKenna Wucherer were named to the LOVB NEXT class and join Minnesota."
+    ]
+   ],
+   "last": "This is Minnesota’s first season.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "Volleyball on SI’s roster story",
+     "https://www.si.com/onsi/volleyball/news/league-one-volleyball-minnesota-announces-inaugural-roster-2027"
+    ]
+   ]
+  },
+  "Nebraska": {
+   "town": "Omaha",
+   "tz": "America/Chicago",
+   "coach": "Giannis Athanasopoulos",
+   "photo": {
+    "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9c392519-129e-4b5a-9e83-d73b0cacfb44/c1019f9a-eb90-4276-9c47-e15e3c1fc71d.jpeg",
+    "pos": "50% 50%",
+    "alt": "LOVB Nebraska players celebrate during the win at Madison",
+    "credit": "Photo: LOVB"
+   },
+   "more": [
+    "rotation-weekly-pitt-first-title-five-straight-aces"
+   ],
+   "joining": [
+    [
+     "Bergen Reilly",
+     "S",
+     "Nebraska"
+    ],
+    [
+     "Nicole Drewnick",
+     "S",
+     "Nebraska, Georgia Tech, Notre Dame"
+    ]
+   ],
+   "notes": {
+    "ella-foti": "Temporary contract through Dec. 31"
+   },
+   "moves": [
+    [
+     "Jan. 1",
+     "Setter Bergen Reilly, who signed Dec. 16, reports to the team and can play from Jan. 6."
+    ],
+    [
+     "Dec. 31",
+     "Setter Ella Foti's temporary contract ends."
+    ],
+    [
+     "Dec. 15",
+     "Setter Jennifer Nogueras Seilhamer signed."
+    ],
+    [
+     "November",
+     "Setter Nicole Drewnick signed."
+    ]
+   ],
+   "last": "Nebraska went 10-10 in 2026 and missed the playoffs.",
+   "src": [
+    [
+     "Volleyball on SI, Dec. 16",
+     "https://www.si.com/college/nebraska/volleyball/reilly-signs-to-play-professionally-with-lovb-nebraska-01m9ymregf3j"
+    ],
+    [
+     "Grow Omaha",
+     "https://growomaha.com/lovb-nebraska-signs-three-time-all-american-bergen-reilly/"
+    ],
+    [
+     "LOVB Nebraska roster release, July 15",
+     "https://www.oursportscentral.com/services/releases/lovb-nebraska-announces-2026-27-roster/n-6388437"
+    ]
+   ]
+  },
+  "Salt Lake": {
+   "town": "Salt Lake City",
+   "tz": "America/Denver",
+   "joining": [
+    [
+     "Abby Walker",
+     "MB",
+     "Cincinnati"
+    ]
+   ],
+   "last": "Salt Lake went 10-10 in 2026 and lost the championship match to Austin.",
+   "src": [
+    [
+     "LOVB Salt Lake’s roster release",
+     "https://www.oursportscentral.com/services/releases/lovb-salt-lake-announces-2026-27-roster/n-6387818"
+    ]
+   ]
+  },
+  "San Francisco": {
+   "town": "San Francisco",
+   "tz": "America/Los_Angeles",
+   "coach": "Alfee Reft",
+   "photo": {
+    "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6cca6388-13b2-43fa-917d-8002c40f5c2d/373e0bf9-ff00-4df4-98b0-d5db8b6ed8fb.jpeg",
+    "pos": "50% 42%",
+    "alt": "San Francisco Signal players huddle during the match at LOVB Nebraska",
+    "credit": "Photo: LOVB"
+   },
+   "joining": [
+    [
+     "Samantha Wunsch",
+     "OPP",
+     "Vanderbilt"
+    ]
+   ],
+   "moves": [
+    [
+     "Dec. 21",
+     "Opposite Samantha Wunsch was named to the LOVB NEXT class and joins the Signal."
+    ]
+   ],
+   "last": "This is the Signal’s first season.",
+   "src": [
+    [
+     "LOVB NEXT class, Dec. 21",
+     "https://www.oursportscentral.com/services/releases/league-one-volleyball-unveils-2026-27-lovb-next-class/n-6431128"
+    ],
+    [
+     "LOVB’s coach release",
+     "https://www.oursportscentral.com/services/releases/lovb-announces-uclas-alfee-reft-as-head-coach-of-lovb-san-francisco/n-6319686"
+    ]
+   ]
+  }
+ }
+}
