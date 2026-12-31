@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "window": "Dec. 7-21, 2026",
  "players": [
   {
@@ -47,16 +47,16 @@
   {
    "name": "Taylor de Boer",
    "pos": "OH",
-   "year": "Sr.",
+   "year": "5th yr",
    "from": "Illinois",
    "to": "LSU",
    "status": "committed",
    "entered": null,
    "committed": null,
    "note": "Starting outside hitter",
-   "source": "https://sports.yahoo.com/college-sports/articles/illinois-volleyball-adds-two-transfers-135049169.html",
-   "sourceType": "news",
-   "sourceName": "The Champaign Room (SB Nation)"
+   "source": "https://lsusports.net/sports/vb/roster/player/taylor-de-boer",
+   "sourceType": "school",
+   "sourceName": "LSU Athletics"
   },
   {
    "name": "Taryn Kirsch",
@@ -1013,16 +1013,16 @@
   {
    "name": "Mina Benucci",
    "pos": "MB",
-   "year": null,
+   "year": "Jr.",
    "from": "Albany",
    "to": "North Dakota",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-30",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://fightinghawks.com/news/2026/12/30/womens-volleyball-north-dakota-volleyball-adds-four-transfers-for-2027-season.aspx",
+   "sourceType": "school",
+   "sourceName": "North Dakota Athletics"
   },
   {
    "name": "McKenna Collins",
@@ -1771,8 +1771,8 @@
    "pos": "OPP",
    "year": null,
    "from": "Cal Baptist University",
-   "to": null,
-   "status": "entered",
+   "to": "UNC Asheville",
+   "status": "committed",
    "entered": null,
    "committed": null,
    "note": null,
@@ -2499,8 +2499,8 @@
    "pos": "OH",
    "year": null,
    "from": "Colorado State",
-   "to": null,
-   "status": "entered",
+   "to": "Pacific",
+   "status": "committed",
    "entered": null,
    "committed": null,
    "note": null,
@@ -7341,16 +7341,16 @@
   {
    "name": "Lexi Jones",
    "pos": "MB",
-   "year": null,
+   "year": "So.",
    "from": "Seattle",
-   "to": null,
-   "status": "entered",
+   "to": "North Dakota",
+   "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-30",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://fightinghawks.com/news/2026/12/30/womens-volleyball-north-dakota-volleyball-adds-four-transfers-for-2027-season.aspx",
+   "sourceType": "school",
+   "sourceName": "North Dakota Athletics"
   },
   {
    "name": "Rylee Nelson",
@@ -7927,18 +7927,18 @@
    "sourceName": "Volleyball on SI"
   },
   {
-   "name": "Samantha Lloyd",
-   "pos": "L",
-   "year": null,
+   "name": "Sam Loyd",
+   "pos": "OH",
+   "year": "Jr.",
    "from": "Stonehill",
    "to": "North Dakota",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-30",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://fightinghawks.com/news/2026/12/30/womens-volleyball-north-dakota-volleyball-adds-four-transfers-for-2027-season.aspx",
+   "sourceType": "school",
+   "sourceName": "North Dakota Athletics"
   },
   {
    "name": "Leila Paraoan",
@@ -8755,16 +8755,16 @@
   {
    "name": "Caleigh King",
    "pos": "L",
-   "year": null,
+   "year": "Gr.",
    "from": "UNLV",
    "to": "Virginia",
    "status": "committed",
    "entered": null,
-   "committed": null,
-   "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "committed": "2026-12-30",
+   "note": "1,359 digs in four seasons at UNLV",
+   "source": "https://virginiasports.com/news/2026/12/30/hoos-add-graduate-transfer-libero-caleigh-king",
+   "sourceType": "school",
+   "sourceName": "Virginia Athletics"
   },
   {
    "name": "Cami Christiansen",
@@ -9933,14 +9933,14 @@
    "pos": "OPP",
    "year": null,
    "from": "Wisconsin",
-   "to": null,
-   "status": "entered",
+   "to": "Baylor",
+   "status": "committed",
    "entered": "2026-12-18",
-   "committed": null,
+   "committed": "2026-12-30",
    "note": "Announced on Instagram; played two years at Miami before Wisconsin",
-   "source": "https://sports.yahoo.com/college-sports/articles/grace-lopez-enters-transfer-portal-211243396.html",
-   "sourceType": "news",
-   "sourceName": "Milwaukee Journal Sentinel"
+   "source": "https://baylorbears.com/news/2026/12/30/volleyball-baylor-vbs-signs-right-side-grace-lopez",
+   "sourceType": "school",
+   "sourceName": "Baylor Athletics"
   },
   {
    "name": "Taryn Morris",
@@ -12479,16 +12479,16 @@
   {
    "name": "Peyton Neal",
    "pos": "L",
-   "year": null,
+   "year": "Sr.",
    "from": "Colorado",
    "to": "North Dakota",
    "status": "committed",
    "entered": null,
-   "committed": null,
+   "committed": "2026-12-30",
    "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "source": "https://fightinghawks.com/news/2026/12/30/womens-volleyball-north-dakota-volleyball-adds-four-transfers-for-2027-season.aspx",
+   "sourceType": "school",
+   "sourceName": "North Dakota Athletics"
   },
   {
    "name": "Hayden Grimes",
@@ -12708,11 +12708,11 @@
    "to": "Creighton",
    "status": "committed",
    "entered": null,
-   "committed": null,
-   "note": null,
-   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
-   "sourceType": "tracker",
-   "sourceName": "Volleyball on SI"
+   "committed": "2026-12-30",
+   "note": "Three seasons of eligibility remaining",
+   "source": "https://gocreighton.com/news/2026/12/30/volleyball-picks-up-sasha-godey-from-georgia-tech",
+   "sourceType": "school",
+   "sourceName": "Creighton Athletics"
   },
   {
    "name": "Beatriz Braga",
@@ -14007,6 +14007,62 @@
    "pos": "OH",
    "year": null,
    "from": "UMBC",
+   "to": null,
+   "status": "entered",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
+   "sourceType": "tracker",
+   "sourceName": "Volleyball on SI"
+  },
+  {
+   "name": "Sophia Stallworth",
+   "pos": "OH",
+   "year": null,
+   "from": "Miami (OH)",
+   "to": null,
+   "status": "entered",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
+   "sourceType": "tracker",
+   "sourceName": "Volleyball on SI"
+  },
+  {
+   "name": "Brooke Rooney",
+   "pos": "L",
+   "year": null,
+   "from": "Gardner-Webb",
+   "to": "Niagara",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
+   "sourceType": "tracker",
+   "sourceName": "Volleyball on SI"
+  },
+  {
+   "name": "Bojana Ambulija",
+   "pos": "OH",
+   "year": null,
+   "from": "SMU",
+   "to": "Texas Tech",
+   "status": "committed",
+   "entered": null,
+   "committed": null,
+   "note": null,
+   "source": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
+   "sourceType": "tracker",
+   "sourceName": "Volleyball on SI"
+  },
+  {
+   "name": "Cansu Kornosor",
+   "pos": "L",
+   "year": null,
+   "from": "Rhode Island",
    "to": null,
    "status": "entered",
    "entered": null,
