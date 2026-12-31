@@ -9,6 +9,7 @@ doesn't match the published leader lists.
 import json,os,re,sys,unicodedata
 from collections import defaultdict
 from datetime import datetime,timedelta
+from decimal import Decimal,ROUND_HALF_UP
 from pathlib import Path
 from zoneinfo import ZoneInfo
 R=Path(__file__).resolve().parent.parent
@@ -42,7 +43,7 @@ def tot(rows):
     t={k:sum(r[k] for r in rows) for k in KEYS};t['m']=len(rows);return t
 def pct(v): return re.sub(r'^(-?)0\.',r'\1.','%.3f'%v)
 hit=lambda t:pct((t['k']-t['e'])/t['ta']) if t['ta'] else None
-per=lambda v,t:'%.2f'%(v/t['sets'])
+per=lambda v,t:str(Decimal(v/t['sets']).quantize(Decimal('0.01'),ROUND_HALF_UP))  # rounds like the Stats page (3.125 is 3.13)
 W=dict(k=('kill','kills'),a=('assist','assists'),d=('dig','digs'),b=('block','blocks'),sa=('ace','aces'))
 say=lambda k,v:'%d %s'%(v,W[k][v!=1])
 KEY={'OH':'k','OPP':'k','MB':'b','S':'a','L':'d','':'k'}
