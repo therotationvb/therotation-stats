@@ -104,6 +104,7 @@
  "Logan Lednicky",
  "Maddie Haynes",
  "Maddie Waak",
+ "Madeleine Gates",
  "Madi Banks",
  "Madi Bugg",
  "Madi Kingdon Rishel",
@@ -116,6 +117,7 @@
  "Mary Lake",
  "Maya Sands",
  "McKenzie Adams",
+ "Mckenna Wucherer",
  "Meliha Diken",
  "Mengjie Wang",
  "Micha Hancock",
@@ -184,6 +186,18 @@
  "Brie Fransen": "Brie O'Reilly"
 },
 "college": {
+ "Madeleine Gates": [
+  "X",
+  "Stanford, UCLA",
+  "USA Volleyball",
+  "https://usavolleyball.org/athlete/madeleine-gates/"
+ ],
+ "Mckenna Wucherer": [
+  "X",
+  "Minnesota",
+  "Minnesota Athletics",
+  "https://gophersports.com/sports/womens-volleyball/roster/mckenna-wucherer/23927"
+ ],
  "Malaya Jones": [
   "S",
   "SMU, Colorado State, USC"
