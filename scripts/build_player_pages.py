@@ -35,7 +35,7 @@ for season,ms in (('2027',S27),('2026',S26)):
                 if p['pos']: POS.setdefault(n,p['pos'])
 THRU=day(max(m['date'] for m in S27))
 WAIT=sorted(n for n in P if n not in CLEARED)
-if WAIT: print('NOT CLEARED YET, left off:',', '.join(WAIT))
+if WAIT: print('::warning::New in the box scores, no player page until checked:',', '.join(WAIT))
 ALL=P;P={n:v for n,v in P.items() if n in CLEARED}
 KEYS=('sets','k','e','ta','a','sa','d','b')
 def tot(rows):
@@ -161,14 +161,14 @@ for n,rows in sorted(P.items()):
 assert len(OUT)==len(P)
 for n,x in F['extra'].items():  # height, honors and a fuller timeline, where kept by hand
     if slug(n) in OUT: OUT[slug(n)].update(x)
-# checks: totals against the published leader lists
+# checks: totals against the published leader lists. ALL, not P: the leader lists also hold players who have no page yet.
 bad=0;n0=0
 for season,d in LEAD.items():
     seen=defaultdict(int)
     for s_,m in d['boards'].items():
         for x in m['total']: seen[(SAME.get(x['name'],x['name']),s_)]+=x['v']
     for (n,s_),v in seen.items():
-        mine=sum(r_[STAT[s_]] for r_ in P[n] if r_['season']==season and r_['stage']=='regular');n0+=1
+        mine=sum(r_[STAT[s_]] for r_ in ALL.get(n,()) if r_['season']==season and r_['stage']=='regular');n0+=1
         if mine!=v: bad+=1;print('DIFF',season,n,s_,'list',v,'box scores',mine)
 print(len(OUT),'players;',n0,'season totals checked,',bad,'differ')
 for k_,v in gaps.items():
