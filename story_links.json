@@ -1,6 +1,7 @@
 {
 "_how": "One line per story: the last part of its address, then what it links to. t: pro or college. v: videos [YouTube id, label]. m: matches [id, label]; an LOVB id comes from pro_scores.json, a college id from bracket.json, or give a page such as /mlv-scores. Leave v or m out when there is none.",
 "stories": {
+"lovb-madison-beats-atlanta-four-sets": {"t":"pro","m":[["270101-atl-mad","Madison 3, Atlanta 1"]]},
 "skyler-pierce-fresh-start-minnesota": {"t":"college"},
 "lovb-nebraska-beats-san-francisco-home-opener": {"t":"pro","v":[["lm8mzcwjji0","Nebraska rolls on, 28 min"]],"m":[["261223-sf-neb","Nebraska 3, San Francisco 1"]]},
 "lovb-minnesota-beats-miami-home-opener": {"t":"pro","v":[["gnvsTcBkJCs","Minnesota wins the expansion clash, 6 min"]],"m":[["261222-mia-min","Minnesota 3, Miami 1"]]},
